@@ -1,0 +1,17 @@
+# Not uploaded to Vercel: local environments, dependencies and build output
+# (Vercel installs dependencies and builds the frontend itself).
+backend/.venv
+backend/.env
+backend/.pytest_cache
+frontend/node_modules
+frontend/dist
+**/__pycache__
+.claude
+*.zip
+
+.env
+.env.local
+.env.development
+.env.production
+.env.test
+.vercel

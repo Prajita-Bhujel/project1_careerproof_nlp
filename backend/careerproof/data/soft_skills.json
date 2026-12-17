@@ -1,0 +1,636 @@
+{
+ "_about": "Soft skills. aliases and re find the skill named in a job description or claimed in a CV. cues are activities that demonstrate the skill when they appear in practical CV sections (projects, experience, volunteering). w = 2 for a clear demonstration, 1 for a weaker indicator. Patterns are case-insensitive unless they start with (?-i).",
+ "skills": [
+  {
+   "id": "communication",
+   "name": "Communication",
+   "aliases": [
+    "communication",
+    "communication skills",
+    "verbal communication",
+    "written communication",
+    "oral communication",
+    "communicator",
+    "communicate effectively",
+    "communicating effectively",
+    "interpersonal communication"
+   ],
+   "re": [
+    "\\b(?:written|verbal|oral) and (?:written|verbal|oral) communication\\b",
+    "\\bcommunicat\\w* (?:clearly|effectively|well)\\b"
+   ],
+   "cues": [
+    {
+     "re": "\\bpresent(?:ed|ing)\\b",
+     "w": 2,
+     "label": "presented work"
+    },
+    {
+     "re": "\\b(?:public speaking|keynote|speaker at|spoke at|delivered a (?:talk|speech|presentation))\\b",
+     "w": 2,
+     "label": "public speaking"
+    },
+    {
+     "re": "\\bconduct(?:ed|ing) (?:a |an )?(?:\\w+ ){0,2}(?:workshop|session|training|seminar|webinar|orientation)s?\\b",
+     "w": 2,
+     "label": "ran a session"
+    },
+    {
+     "re": "\\b(?:taught|tutored|tutoring|mentored|mentoring)\\b",
+     "w": 2,
+     "label": "taught or mentored"
+    },
+    {
+     "re": "\\b(?:communicated|liaised|liaising|coordinated) with\\b",
+     "w": 2,
+     "label": "worked with others directly"
+    },
+    {
+     "re": "\\b(?:wrote|written|prepared|drafted|authored|published) (?:\\w+ ){0,3}(?:reports?|articles?|blogs?|documentation|proposals?|papers?|newsletters?|content|guides?)\\b",
+     "w": 1,
+     "label": "written work"
+    },
+    {
+     "re": "\\bexplain(?:ed|ing)\\b",
+     "w": 1,
+     "label": "explained to others"
+    },
+    {
+     "re": "\\b(?:debate|debating|emcee|anchor(?:ed|ing)?|hosted|moderated)\\b",
+     "w": 1,
+     "label": "speaking role"
+    }
+   ]
+  },
+  {
+   "id": "teamwork",
+   "name": "Teamwork",
+   "aliases": [
+    "teamwork",
+    "team work",
+    "team player",
+    "collaboration",
+    "collaborative",
+    "team-oriented",
+    "team oriented",
+    "collaboration skills"
+   ],
+   "re": [
+    "\\bwork(?:ing)? (?:collaboratively|well|effectively)?\\s?(?:in|within|as part of) (?:a )?teams?\\b",
+    "\\bwork(?:ing)? collaboratively\\b",
+    "\\bcollaborat\\w* with (?:the |our )?(?:team|others|colleagues)\\b",
+    "\\bcollaborat\\w* (?:closely )?with\\b"
+   ],
+   "cues": [
+    {
+     "re": "\\b(?:in |with |within )?(?:a |our )?team of (?:\\d+|two|three|four|five|six|seven|eight|nine|ten)\\b",
+     "w": 2,
+     "label": "worked in a team of a stated size"
+    },
+    {
+     "re": "\\bcollaborat(?:ed|ing|ion)\\b",
+     "w": 2,
+     "label": "collaborated"
+    },
+    {
+     "re": "\\bco-?(?:developed|founded|authored|organi[sz]ed|led|created)\\b",
+     "w": 2,
+     "label": "co-created"
+    },
+    {
+     "re": "\\bworked (?:closely )?(?:with|alongside) (?:\\w+ ){0,2}(?:team|teammates|developers|designers|members|colleagues|engineers|peers|classmates|stakeholders|volunteers)\\b",
+     "w": 2,
+     "label": "worked alongside others"
+    },
+    {
+     "re": "\\b(?:group|team) (?:project|assignment|work)\\b",
+     "w": 1,
+     "label": "group project"
+    },
+    {
+     "re": "\\bcross-functional\\b",
+     "w": 2,
+     "label": "cross-functional work"
+    },
+    {
+     "re": "\\bpair[- ]programm\\w*\\b",
+     "w": 2,
+     "label": "pair programming"
+    }
+   ]
+  },
+  {
+   "id": "leadership",
+   "name": "Leadership",
+   "aliases": [
+    "leadership",
+    "leadership skills",
+    "leadership qualities",
+    "lead a team",
+    "leading teams",
+    "team leadership",
+    "ability to lead"
+   ],
+   "re": [],
+   "cues": [
+    {
+     "re": "(?-i)(?:^|[\\s,;(])(?:led|Led|leading|Leading)\\b",
+     "w": 2,
+     "label": "led people or work"
+    },
+    {
+     "re": "\\b(?:team lead|team leader|captain|president|vice[- ]president|head of|chairperson|club lead|project lead|group leader|class representative|coordinator)\\b",
+     "w": 2,
+     "label": "held a leadership role"
+    },
+    {
+     "re": "\\bmanag(?:ed|ing) (?:a |the )?(?:\\w+ ){0,2}(?:team|group|club|volunteers|members|interns)\\b",
+     "w": 2,
+     "label": "managed people"
+    },
+    {
+     "re": "\\b(?:mentored|mentoring|supervised|supervising|spearheaded|guided (?:a |the )?(?:team|juniors))\\b",
+     "w": 2,
+     "label": "mentored or supervised"
+    },
+    {
+     "re": "\\borgani[sz](?:ed|ing) (?:a |an |the )?(?:\\w+ ){0,3}(?:event|workshop|hackathon|competition|campaign|program|programme|seminar|fest|meetup|drive)s?\\b",
+     "w": 1,
+     "label": "organised an event"
+    }
+   ]
+  },
+  {
+   "id": "problem_solving",
+   "name": "Problem solving",
+   "aliases": [
+    "problem solving",
+    "problem-solving",
+    "problem solver",
+    "solve problems",
+    "solving problems",
+    "problem solving skills",
+    "troubleshooting skills"
+   ],
+   "re": [
+    "\\bsolv(?:e|ing) (?:complex |technical |real-world )?problems\\b"
+   ],
+   "cues": [
+    {
+     "re": "\\bsolv(?:ed|ing)\\b",
+     "w": 2,
+     "label": "solved a problem"
+    },
+    {
+     "re": "\\b(?:troubleshot|troubleshooting|debugged|debugging)\\b",
+     "w": 2,
+     "label": "troubleshooting"
+    },
+    {
+     "re": "\\b(?:resolved|fixed) (?:\\w+ ){0,3}(?:bugs?|issues?|errors?|problems?|defects?|tickets?)\\b",
+     "w": 2,
+     "label": "fixed issues"
+    },
+    {
+     "re": "\\b(?:optimi[sz]ed|improved (?:the )?(?:performance|efficiency|speed|accuracy))\\b",
+     "w": 1,
+     "label": "improved a solution"
+    },
+    {
+     "re": "\\b(?:competitive programming|leetcode|hackerrank|codeforces|codechef|icpc)\\b",
+     "w": 1,
+     "label": "competitive programming"
+    },
+    {
+     "re": "\\bhackathons?\\b",
+     "w": 1,
+     "label": "hackathon"
+    }
+   ]
+  },
+  {
+   "id": "time_management",
+   "name": "Time management",
+   "aliases": [
+    "time management",
+    "time-management",
+    "manage time",
+    "managing time",
+    "meet deadlines",
+    "meeting deadlines",
+    "prioritization",
+    "prioritisation",
+    "prioritize tasks",
+    "prioritise tasks",
+    "multitasking",
+    "multi-tasking",
+    "work under pressure",
+    "working under pressure"
+   ],
+   "re": [
+    "\\b(?:meet|meeting|met) (?:tight )?deadlines\\b"
+   ],
+   "cues": [
+    {
+     "re": "\\b(?:before|ahead of|within|on|by) (?:the )?(?:deadline|schedule)s?\\b",
+     "w": 2,
+     "label": "delivered to a deadline"
+    },
+    {
+     "re": "\\b(?:within|in) (?:\\d+|two|three|four|48|24) (?:hours|days|weeks)\\b",
+     "w": 1,
+     "label": "delivered in a fixed time"
+    },
+    {
+     "re": "\\bwhile (?:studying|pursuing|working|completing)\\b",
+     "w": 1,
+     "label": "balanced commitments"
+    },
+    {
+     "re": "\\bbalanc(?:ed|ing) (?:\\w+ ){0,3}(?:studies|work|responsibilities|commitments)\\b",
+     "w": 2,
+     "label": "balanced commitments"
+    }
+   ]
+  },
+  {
+   "id": "attention_to_detail",
+   "name": "Attention to detail",
+   "aliases": [
+    "attention to detail",
+    "detail-oriented",
+    "detail oriented",
+    "meticulous",
+    "eye for detail",
+    "attentive to detail",
+    "detail orientation"
+   ],
+   "re": [],
+   "cues": [
+    {
+     "re": "\\b(?:wrote|created|designed|executed|ran) (?:\\w+ ){0,2}test cases\\b",
+     "w": 2,
+     "label": "wrote test cases"
+    },
+    {
+     "re": "\\b(?:proofread|proof-read|reviewed|audited|reconciled|verified|validated|cross-checked)\\b",
+     "w": 2,
+     "label": "checked work for accuracy"
+    },
+    {
+     "re": "\\b(?:accuracy|accurate|error-free|zero errors|data quality)\\b",
+     "w": 1,
+     "label": "accuracy"
+    },
+    {
+     "re": "\\b(?:tested|testing)\\b",
+     "w": 1,
+     "label": "testing"
+    }
+   ]
+  },
+  {
+   "id": "analytical_thinking",
+   "name": "Analytical thinking",
+   "aliases": [
+    "analytical skills",
+    "analytical thinking",
+    "analytical mindset",
+    "analytical ability",
+    "analytical abilities",
+    "analytic skills",
+    "analytical",
+    "analytical and problem-solving skills"
+   ],
+   "re": [],
+   "cues": [
+    {
+     "re": "\\banaly[sz](?:ed|ing)\\b",
+     "w": 2,
+     "label": "analysed data or problems"
+    },
+    {
+     "re": "\\b(?:insights?|trends|patterns)\\b",
+     "w": 1,
+     "label": "drew insights"
+    },
+    {
+     "re": "\\b(?:evaluated|compared|interpreted|forecasted|measured|benchmarked)\\b",
+     "w": 1,
+     "label": "evaluated results"
+    }
+   ]
+  },
+  {
+   "id": "critical_thinking",
+   "name": "Critical thinking",
+   "aliases": [
+    "critical thinking",
+    "critical thinker",
+    "think critically",
+    "logical thinking",
+    "logical reasoning",
+    "reasoning skills"
+   ],
+   "re": [],
+   "cues": [
+    {
+     "re": "\\b(?:evaluated|assessed|critiqued|compared) (?:\\w+ ){0,3}(?:options|approaches|models|methods|alternatives|solutions|algorithms)\\b",
+     "w": 2,
+     "label": "weighed alternatives"
+    },
+    {
+     "re": "\\b(?:researched|investigated|literature review)\\b",
+     "w": 1,
+     "label": "investigated"
+    }
+   ]
+  },
+  {
+   "id": "adaptability",
+   "name": "Adaptability",
+   "aliases": [
+    "adaptability",
+    "adaptable",
+    "flexibility",
+    "flexible",
+    "adapt to change",
+    "adapt quickly",
+    "adapt to new",
+    "versatile",
+    "versatility"
+   ],
+   "re": [],
+   "cues": [
+    {
+     "re": "\\b(?:quickly|rapidly|swiftly) (?:learned|learnt|adapted|picked up|mastered)\\b",
+     "w": 2,
+     "label": "learned quickly on the job"
+    },
+    {
+     "re": "\\badapt(?:ed|ing) (?:to|the)\\b",
+     "w": 2,
+     "label": "adapted"
+    },
+    {
+     "re": "\\b(?:migrated|switched|transitioned) (?:from|to)\\b",
+     "w": 1,
+     "label": "changed tools or approach"
+    }
+   ]
+  },
+  {
+   "id": "willingness_to_learn",
+   "name": "Willingness to learn",
+   "aliases": [
+    "willingness to learn",
+    "willing to learn",
+    "eager to learn",
+    "eagerness to learn",
+    "quick learner",
+    "fast learner",
+    "learning attitude",
+    "passion for learning",
+    "desire to learn",
+    "continuous learning",
+    "growth mindset",
+    "curious",
+    "curiosity",
+    "keen to learn",
+    "learn new technologies",
+    "learn new skills",
+    "learning mindset"
+   ],
+   "re": [
+    "\\b(?:eager|keen|willing|ready|motivated) to (?:learn|grow)\\b"
+   ],
+   "cues": [
+    {
+     "re": "\\bself[- ]?(?:taught|learned|learnt|learning|study|studied)\\b",
+     "w": 2,
+     "label": "self-taught"
+    },
+    {
+     "re": "\\b(?:completed|finished|earned|pursuing|took) (?:an? |the )?(?:\\w+ ){0,3}(?:course|courses|certification|certificate|bootcamp|nanodegree|specialization|specialisation)\\b",
+     "w": 1,
+     "label": "completed courses"
+    },
+    {
+     "re": "\\b(?:coursera|udemy|edx|freecodecamp|linkedin learning|kaggle|datacamp|codecademy|great learning|simplilearn|nptel|google career certificate)\\b",
+     "w": 1,
+     "label": "online learning"
+    },
+    {
+     "re": "\\b(?:learned|learnt) (?:\\w+ ){0,3}(?:to|how|new)\\b",
+     "w": 1,
+     "label": "learned something new"
+    }
+   ]
+  },
+  {
+   "id": "creativity",
+   "name": "Creativity",
+   "aliases": [
+    "creativity",
+    "creative",
+    "creative thinking",
+    "innovative",
+    "innovation",
+    "creative mindset",
+    "out of the box",
+    "out-of-the-box"
+   ],
+   "re": [],
+   "cues": [
+    {
+     "re": "\\b(?:designed|created|illustrated|produced|crafted) (?:\\w+ ){0,3}(?:logos?|posters?|illustrations?|brand(?:ing)?|graphics?|videos?|animations?|campaigns?|artwork|banners?|mascots?|content)\\b",
+     "w": 2,
+     "label": "created original work"
+    },
+    {
+     "re": "\\b(?:innovat(?:ed|ive)|original idea|novel (?:idea|approach|solution|method))\\b",
+     "w": 2,
+     "label": "new idea"
+    },
+    {
+     "re": "\\b(?:conceptuali[sz]ed|ideated|brainstormed)\\b",
+     "w": 1,
+     "label": "came up with ideas"
+    }
+   ]
+  },
+  {
+   "id": "presentation_skills",
+   "name": "Presentation skills",
+   "aliases": [
+    "presentation skills",
+    "presenting skills",
+    "public speaking",
+    "pitching",
+    "present ideas",
+    "presenting ideas",
+    "deliver presentations",
+    "delivering presentations"
+   ],
+   "re": [],
+   "cues": [
+    {
+     "re": "\\bpresent(?:ed|ing) (?:\\w+ ){0,4}(?:to|at|before|in front of)\\b",
+     "w": 2,
+     "label": "presented to an audience"
+    },
+    {
+     "re": "\\b(?:pitched|demoed|demonstrated (?:the|our|a))\\b",
+     "w": 2,
+     "label": "pitched or demonstrated"
+    },
+    {
+     "re": "\\b(?:speaker|spoke at|keynote|seminar presentation|poster presentation|paper presentation)\\b",
+     "w": 2,
+     "label": "spoke at an event"
+    },
+    {
+     "re": "\\bpresentation\\b",
+     "w": 1,
+     "label": "presentation"
+    }
+   ]
+  },
+  {
+   "id": "interpersonal_skills",
+   "name": "Interpersonal skills",
+   "aliases": [
+    "interpersonal skills",
+    "interpersonal",
+    "people skills",
+    "relationship building",
+    "build relationships",
+    "building relationships",
+    "relationship management",
+    "customer-facing",
+    "client-facing"
+   ],
+   "re": [],
+   "cues": [
+    {
+     "re": "\\b(?:assisted|served|supported|helped|guided|handled|interacted with|engaged with|welcomed) (?:\\w+ ){0,3}(?:clients?|customers?|stakeholders?|guests?|patients?|visitors?|students?|community members|users)\\b",
+     "w": 2,
+     "label": "worked directly with people"
+    },
+    {
+     "re": "\\b(?:volunteered|volunteering)\\b",
+     "w": 1,
+     "label": "volunteering"
+    },
+    {
+     "re": "\\b(?:liaised|coordinated with|networked with|built relationships)\\b",
+     "w": 2,
+     "label": "built working relationships"
+    }
+   ]
+  },
+  {
+   "id": "work_independently",
+   "name": "Working independently",
+   "aliases": [
+    "work independently",
+    "working independently",
+    "independently",
+    "self-motivated",
+    "self motivated",
+    "self-starter",
+    "self starter",
+    "proactive",
+    "take initiative",
+    "taking initiative",
+    "show initiative",
+    "take ownership",
+    "minimal supervision",
+    "self-driven",
+    "self driven",
+    "autonomous"
+   ],
+   "re": [],
+   "cues": [
+    {
+     "re": "\\b(?:independently|single-handedly|on my own|solo|end-to-end|end to end|from scratch)\\b",
+     "w": 2,
+     "label": "worked independently"
+    },
+    {
+     "re": "\\b(?:self-initiated|own initiative|took the initiative|proposed and (?:built|implemented|developed))\\b",
+     "w": 2,
+     "label": "took initiative"
+    },
+    {
+     "re": "\\bfounded\\b",
+     "w": 1,
+     "label": "started something"
+    }
+   ]
+  },
+  {
+   "id": "organizational_skills",
+   "name": "Organisational skills",
+   "aliases": [
+    "organizational skills",
+    "organisational skills",
+    "organization skills",
+    "organisation skills",
+    "organized",
+    "organised",
+    "well-organized",
+    "well-organised",
+    "planning skills",
+    "planning and organizing",
+    "planning and organising"
+   ],
+   "re": [],
+   "cues": [
+    {
+     "re": "\\borgani[sz](?:ed|ing)\\b",
+     "w": 2,
+     "label": "organised"
+    },
+    {
+     "re": "\\b(?:planned|scheduled|coordinated|arranged)\\b",
+     "w": 2,
+     "label": "planned or coordinated"
+    },
+    {
+     "re": "\\bmanag(?:ed|ing) (?:\\w+ ){0,2}(?:event|schedules?|inventory|records|files|logistics|registrations?|budget)s?\\b",
+     "w": 1,
+     "label": "managed logistics"
+    }
+   ]
+  },
+  {
+   "id": "customer_focus",
+   "name": "Customer focus",
+   "aliases": [
+    "customer focus",
+    "customer-focused",
+    "customer focused",
+    "customer orientation",
+    "customer-centric",
+    "client focus",
+    "client-focused",
+    "service orientation",
+    "customer first"
+   ],
+   "re": [],
+   "cues": [
+    {
+     "re": "\\b(?:customer|client|user) (?:feedback|satisfaction|needs|requirements|experience)\\b",
+     "w": 2,
+     "label": "worked from customer needs"
+    },
+    {
+     "re": "\\b(?:assisted|served|supported|handled) (?:\\w+ ){0,3}(?:customers?|clients?|guests?)\\b",
+     "w": 2,
+     "label": "served customers"
+    }
+   ]
+  }
+ ]
+}

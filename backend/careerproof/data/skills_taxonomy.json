@@ -1,0 +1,2906 @@
+{
+ "_about": "CareerProof NP skill lexicon. aliases: case-insensitive equivalent names. cs: case-sensitive names (words that are also ordinary English). re: regular expressions. list_only: case-sensitive names matched only as a whole item in a comma-separated list. implies: using this skill is evidence of these (Django implies Python). related: similar but different skills (MySQL and PostgreSQL); related evidence is never treated as the same skill.",
+ "skills": [
+  {
+   "id": "python",
+   "name": "Python",
+   "cat": "language",
+   "aliases": [
+    "python",
+    "python3",
+    "python 3"
+   ]
+  },
+  {
+   "id": "java",
+   "name": "Java",
+   "cat": "language",
+   "aliases": [
+    "java",
+    "core java",
+    "java se",
+    "java ee",
+    "j2ee"
+   ],
+   "related": [
+    "kotlin",
+    "csharp"
+   ]
+  },
+  {
+   "id": "javascript",
+   "name": "JavaScript",
+   "cat": "language",
+   "aliases": [
+    "javascript",
+    "java script",
+    "es6",
+    "ecmascript",
+    "vanilla js",
+    "vanilla javascript"
+   ],
+   "re": [
+    "(?<![\\w.])JS(?![\\w])"
+   ],
+   "related": [
+    "typescript"
+   ]
+  },
+  {
+   "id": "typescript",
+   "name": "TypeScript",
+   "cat": "language",
+   "aliases": [
+    "typescript"
+   ],
+   "list_only": [
+    "TS"
+   ],
+   "implies": [
+    "javascript"
+   ]
+  },
+  {
+   "id": "c",
+   "name": "C",
+   "cat": "language",
+   "aliases": [
+    "c programming",
+    "c language",
+    "programming in c",
+    "ansi c"
+   ],
+   "list_only": [
+    "C"
+   ],
+   "related": [
+    "cpp"
+   ]
+  },
+  {
+   "id": "cpp",
+   "name": "C++",
+   "cat": "language",
+   "aliases": [
+    "c++",
+    "cpp",
+    "c plus plus"
+   ],
+   "related": [
+    "c"
+   ]
+  },
+  {
+   "id": "csharp",
+   "name": "C#",
+   "cat": "language",
+   "aliases": [
+    "c#",
+    "c sharp",
+    "csharp"
+   ],
+   "related": [
+    "java"
+   ]
+  },
+  {
+   "id": "php",
+   "name": "PHP",
+   "cat": "language",
+   "aliases": [
+    "php",
+    "php7",
+    "php 8"
+   ]
+  },
+  {
+   "id": "ruby",
+   "name": "Ruby",
+   "cat": "language",
+   "cs": [
+    "Ruby"
+   ]
+  },
+  {
+   "id": "go",
+   "name": "Go",
+   "cat": "language",
+   "aliases": [
+    "golang",
+    "go lang",
+    "go programming"
+   ],
+   "list_only": [
+    "Go"
+   ]
+  },
+  {
+   "id": "rust",
+   "name": "Rust",
+   "cat": "language",
+   "cs": [
+    "Rust"
+   ]
+  },
+  {
+   "id": "kotlin",
+   "name": "Kotlin",
+   "cat": "language",
+   "aliases": [
+    "kotlin"
+   ],
+   "related": [
+    "java"
+   ]
+  },
+  {
+   "id": "swift",
+   "name": "Swift",
+   "cat": "language",
+   "cs": [
+    "Swift",
+    "SwiftUI"
+   ],
+   "implies": [
+    "ios"
+   ]
+  },
+  {
+   "id": "dart",
+   "name": "Dart",
+   "cat": "language",
+   "cs": [
+    "Dart"
+   ]
+  },
+  {
+   "id": "r",
+   "name": "R",
+   "cat": "language",
+   "aliases": [
+    "r programming",
+    "r language",
+    "rstudio",
+    "r studio",
+    "tidyverse",
+    "ggplot2"
+   ],
+   "list_only": [
+    "R"
+   ]
+  },
+  {
+   "id": "matlab",
+   "name": "MATLAB",
+   "cat": "language",
+   "aliases": [
+    "matlab",
+    "simulink"
+   ]
+  },
+  {
+   "id": "sql",
+   "name": "SQL",
+   "cat": "language",
+   "aliases": [
+    "sql",
+    "structured query language",
+    "sql queries",
+    "pl/sql",
+    "t-sql",
+    "tsql"
+   ]
+  },
+  {
+   "id": "html",
+   "name": "HTML",
+   "cat": "web",
+   "aliases": [
+    "html",
+    "html5",
+    "html 5"
+   ]
+  },
+  {
+   "id": "css",
+   "name": "CSS",
+   "cat": "web",
+   "aliases": [
+    "css",
+    "css3",
+    "css 3"
+   ]
+  },
+  {
+   "id": "bash",
+   "name": "Bash / shell scripting",
+   "cat": "language",
+   "aliases": [
+    "bash",
+    "shell scripting",
+    "shell script",
+    "shell scripts",
+    "bash scripting",
+    "bash scripts",
+    "zsh"
+   ],
+   "implies": [
+    "linux"
+   ]
+  },
+  {
+   "id": "powershell",
+   "name": "PowerShell",
+   "cat": "language",
+   "aliases": [
+    "powershell"
+   ]
+  },
+  {
+   "id": "react",
+   "name": "React",
+   "cat": "framework",
+   "aliases": [
+    "react.js",
+    "reactjs",
+    "react js",
+    "react hooks"
+   ],
+   "cs": [
+    "React"
+   ],
+   "implies": [
+    "javascript",
+    "frontend"
+   ],
+   "related": [
+    "vue",
+    "angular",
+    "nextjs",
+    "react_native",
+    "svelte"
+   ]
+  },
+  {
+   "id": "react_native",
+   "name": "React Native",
+   "cat": "mobile",
+   "aliases": [
+    "react native",
+    "react-native"
+   ],
+   "implies": [
+    "javascript",
+    "mobile_development"
+   ],
+   "related": [
+    "react",
+    "flutter"
+   ]
+  },
+  {
+   "id": "nextjs",
+   "name": "Next.js",
+   "cat": "framework",
+   "aliases": [
+    "next.js",
+    "nextjs",
+    "next js"
+   ],
+   "implies": [
+    "react",
+    "javascript"
+   ],
+   "related": [
+    "react"
+   ]
+  },
+  {
+   "id": "vue",
+   "name": "Vue.js",
+   "cat": "framework",
+   "aliases": [
+    "vue",
+    "vue.js",
+    "vuejs",
+    "vue js",
+    "nuxt",
+    "nuxt.js"
+   ],
+   "implies": [
+    "javascript",
+    "frontend"
+   ],
+   "related": [
+    "react",
+    "angular"
+   ]
+  },
+  {
+   "id": "angular",
+   "name": "Angular",
+   "cat": "framework",
+   "aliases": [
+    "angular",
+    "angularjs",
+    "angular.js"
+   ],
+   "implies": [
+    "javascript",
+    "frontend"
+   ],
+   "related": [
+    "react",
+    "vue"
+   ]
+  },
+  {
+   "id": "svelte",
+   "name": "Svelte",
+   "cat": "framework",
+   "aliases": [
+    "svelte",
+    "sveltekit"
+   ],
+   "implies": [
+    "javascript"
+   ],
+   "related": [
+    "react",
+    "vue"
+   ]
+  },
+  {
+   "id": "nodejs",
+   "name": "Node.js",
+   "cat": "framework",
+   "aliases": [
+    "node.js",
+    "nodejs",
+    "node js"
+   ],
+   "list_only": [
+    "Node"
+   ],
+   "implies": [
+    "javascript",
+    "backend"
+   ]
+  },
+  {
+   "id": "express",
+   "name": "Express.js",
+   "cat": "framework",
+   "aliases": [
+    "express.js",
+    "expressjs",
+    "express js"
+   ],
+   "list_only": [
+    "Express"
+   ],
+   "implies": [
+    "nodejs",
+    "javascript",
+    "backend"
+   ],
+   "related": [
+    "nestjs"
+   ]
+  },
+  {
+   "id": "nestjs",
+   "name": "NestJS",
+   "cat": "framework",
+   "aliases": [
+    "nestjs",
+    "nest.js"
+   ],
+   "implies": [
+    "nodejs",
+    "typescript",
+    "backend"
+   ],
+   "related": [
+    "express"
+   ]
+  },
+  {
+   "id": "django",
+   "name": "Django",
+   "cat": "framework",
+   "aliases": [
+    "django"
+   ],
+   "implies": [
+    "python",
+    "backend",
+    "web_development"
+   ],
+   "related": [
+    "flask",
+    "fastapi"
+   ]
+  },
+  {
+   "id": "drf",
+   "name": "Django REST Framework",
+   "cat": "framework",
+   "aliases": [
+    "django rest framework",
+    "drf",
+    "django-rest-framework"
+   ],
+   "implies": [
+    "django",
+    "python",
+    "rest_api",
+    "backend"
+   ]
+  },
+  {
+   "id": "flask",
+   "name": "Flask",
+   "cat": "framework",
+   "aliases": [
+    "flask"
+   ],
+   "implies": [
+    "python",
+    "backend"
+   ],
+   "related": [
+    "django",
+    "fastapi"
+   ]
+  },
+  {
+   "id": "fastapi",
+   "name": "FastAPI",
+   "cat": "framework",
+   "aliases": [
+    "fastapi",
+    "fast api"
+   ],
+   "implies": [
+    "python",
+    "backend",
+    "rest_api"
+   ],
+   "related": [
+    "flask",
+    "django"
+   ]
+  },
+  {
+   "id": "spring_boot",
+   "name": "Spring Boot",
+   "cat": "framework",
+   "aliases": [
+    "spring boot",
+    "springboot",
+    "spring framework",
+    "spring mvc"
+   ],
+   "cs": [],
+   "implies": [
+    "java",
+    "backend"
+   ],
+   "re": [
+    "\\bSpring\\b(?!\\s+(?:\\d{4}|semester|term|session|intake|break|festival))"
+   ]
+  },
+  {
+   "id": "laravel",
+   "name": "Laravel",
+   "cat": "framework",
+   "aliases": [
+    "laravel"
+   ],
+   "implies": [
+    "php",
+    "backend"
+   ],
+   "related": [
+    "codeigniter"
+   ]
+  },
+  {
+   "id": "codeigniter",
+   "name": "CodeIgniter",
+   "cat": "framework",
+   "aliases": [
+    "codeigniter"
+   ],
+   "implies": [
+    "php",
+    "backend"
+   ],
+   "related": [
+    "laravel"
+   ]
+  },
+  {
+   "id": "dotnet",
+   "name": ".NET",
+   "cat": "framework",
+   "aliases": [
+    ".net",
+    ".net core",
+    "dotnet",
+    ".net framework",
+    "asp.net",
+    "asp.net core",
+    "asp.net mvc",
+    "entity framework"
+   ],
+   "implies": [
+    "csharp"
+   ]
+  },
+  {
+   "id": "rails",
+   "name": "Ruby on Rails",
+   "cat": "framework",
+   "aliases": [
+    "ruby on rails",
+    "rails"
+   ],
+   "implies": [
+    "ruby",
+    "backend"
+   ]
+  },
+  {
+   "id": "jquery",
+   "name": "jQuery",
+   "cat": "library",
+   "aliases": [
+    "jquery"
+   ],
+   "implies": [
+    "javascript"
+   ]
+  },
+  {
+   "id": "bootstrap",
+   "name": "Bootstrap",
+   "cat": "library",
+   "aliases": [
+    "bootstrap",
+    "bootstrap 5",
+    "bootstrap5"
+   ],
+   "implies": [
+    "css",
+    "html"
+   ],
+   "related": [
+    "tailwind"
+   ]
+  },
+  {
+   "id": "tailwind",
+   "name": "Tailwind CSS",
+   "cat": "library",
+   "aliases": [
+    "tailwind",
+    "tailwind css",
+    "tailwindcss"
+   ],
+   "implies": [
+    "css"
+   ],
+   "related": [
+    "bootstrap"
+   ]
+  },
+  {
+   "id": "sass",
+   "name": "Sass",
+   "cat": "library",
+   "aliases": [
+    "sass",
+    "scss"
+   ],
+   "implies": [
+    "css"
+   ]
+  },
+  {
+   "id": "redux",
+   "name": "Redux",
+   "cat": "library",
+   "aliases": [
+    "redux",
+    "redux toolkit"
+   ],
+   "implies": [
+    "javascript"
+   ]
+  },
+  {
+   "id": "graphql",
+   "name": "GraphQL",
+   "cat": "web",
+   "aliases": [
+    "graphql",
+    "apollo graphql"
+   ],
+   "implies": [
+    "apis"
+   ],
+   "related": [
+    "rest_api"
+   ]
+  },
+  {
+   "id": "rest_api",
+   "name": "REST APIs",
+   "cat": "web",
+   "aliases": [
+    "rest api",
+    "rest apis",
+    "restful api",
+    "restful apis",
+    "restful",
+    "restful services",
+    "rest services",
+    "restful web services",
+    "rest endpoints",
+    "restful endpoints"
+   ],
+   "cs": [
+    "REST"
+   ],
+   "implies": [
+    "apis"
+   ],
+   "related": [
+    "graphql"
+   ]
+  },
+  {
+   "id": "apis",
+   "name": "APIs",
+   "cat": "web",
+   "aliases": [
+    "api",
+    "apis",
+    "api development",
+    "api integration",
+    "web apis",
+    "web services",
+    "third-party apis",
+    "third party apis",
+    "api endpoints"
+   ]
+  },
+  {
+   "id": "microservices",
+   "name": "Microservices",
+   "cat": "concept",
+   "aliases": [
+    "microservices",
+    "microservice",
+    "micro-services",
+    "microservice architecture"
+   ]
+  },
+  {
+   "id": "wordpress",
+   "name": "WordPress",
+   "cat": "tool",
+   "aliases": [
+    "wordpress",
+    "woocommerce",
+    "elementor"
+   ]
+  },
+  {
+   "id": "flutter",
+   "name": "Flutter",
+   "cat": "mobile",
+   "aliases": [
+    "flutter"
+   ],
+   "implies": [
+    "dart",
+    "mobile_development"
+   ],
+   "related": [
+    "react_native"
+   ]
+  },
+  {
+   "id": "android",
+   "name": "Android development",
+   "cat": "mobile",
+   "aliases": [
+    "android",
+    "android development",
+    "android studio",
+    "android app",
+    "android apps",
+    "android application",
+    "jetpack compose"
+   ],
+   "implies": [
+    "mobile_development"
+   ],
+   "related": [
+    "ios"
+   ]
+  },
+  {
+   "id": "ios",
+   "name": "iOS development",
+   "cat": "mobile",
+   "aliases": [
+    "ios development",
+    "ios app",
+    "ios apps",
+    "xcode"
+   ],
+   "list_only": [
+    "iOS"
+   ],
+   "implies": [
+    "mobile_development"
+   ],
+   "related": [
+    "android"
+   ]
+  },
+  {
+   "id": "mobile_development",
+   "name": "Mobile app development",
+   "cat": "mobile",
+   "aliases": [
+    "mobile development",
+    "mobile app development",
+    "mobile application development",
+    "mobile apps",
+    "mobile app",
+    "mobile applications",
+    "app development",
+    "cross-platform apps"
+   ]
+  },
+  {
+   "id": "web_development",
+   "name": "Web development",
+   "cat": "web",
+   "aliases": [
+    "web development",
+    "web developer",
+    "web dev",
+    "website development",
+    "web applications",
+    "web application",
+    "web app",
+    "web apps",
+    "full stack",
+    "full-stack",
+    "fullstack",
+    "website",
+    "websites",
+    "mern",
+    "mern stack",
+    "mean stack",
+    "lamp stack"
+   ]
+  },
+  {
+   "id": "frontend",
+   "name": "Frontend development",
+   "cat": "web",
+   "aliases": [
+    "frontend",
+    "front-end",
+    "front end",
+    "frontend development",
+    "front-end development",
+    "user interfaces",
+    "client-side"
+   ],
+   "implies": [
+    "web_development"
+   ]
+  },
+  {
+   "id": "backend",
+   "name": "Backend development",
+   "cat": "web",
+   "aliases": [
+    "backend",
+    "back-end",
+    "back end",
+    "backend development",
+    "back-end development",
+    "server-side",
+    "server side"
+   ],
+   "implies": [
+    "web_development"
+   ]
+  },
+  {
+   "id": "responsive_design",
+   "name": "Responsive design",
+   "cat": "web",
+   "aliases": [
+    "responsive design",
+    "responsive web design",
+    "responsive websites",
+    "responsive website",
+    "responsive layouts",
+    "responsive ui",
+    "mobile-first",
+    "mobile friendly",
+    "mobile-friendly",
+    "cross-browser"
+   ],
+   "implies": [
+    "css"
+   ]
+  },
+  {
+   "id": "mvc",
+   "name": "MVC architecture",
+   "cat": "concept",
+   "aliases": [
+    "mvc",
+    "model-view-controller",
+    "model view controller",
+    "mvvm"
+   ]
+  },
+  {
+   "id": "machine_learning",
+   "name": "Machine learning",
+   "cat": "ai",
+   "aliases": [
+    "machine learning",
+    "machine-learning",
+    "ml models",
+    "ml model",
+    "supervised learning",
+    "unsupervised learning",
+    "classification model",
+    "regression model",
+    "random forest",
+    "logistic regression",
+    "linear regression",
+    "decision tree",
+    "decision trees",
+    "svm",
+    "k-means",
+    "xgboost",
+    "naive bayes",
+    "knn"
+   ],
+   "cs": [
+    "ML"
+   ],
+   "related": [
+    "deep_learning",
+    "data_science"
+   ]
+  },
+  {
+   "id": "deep_learning",
+   "name": "Deep learning",
+   "cat": "ai",
+   "aliases": [
+    "deep learning",
+    "neural network",
+    "neural networks",
+    "cnn",
+    "cnns",
+    "rnn",
+    "lstm",
+    "convolutional neural network",
+    "transformer models"
+   ],
+   "implies": [
+    "machine_learning"
+   ]
+  },
+  {
+   "id": "nlp",
+   "name": "Natural language processing",
+   "cat": "ai",
+   "aliases": [
+    "natural language processing",
+    "nlp",
+    "text classification",
+    "sentiment analysis",
+    "named entity recognition",
+    "text mining",
+    "language models"
+   ],
+   "implies": [
+    "machine_learning"
+   ]
+  },
+  {
+   "id": "computer_vision",
+   "name": "Computer vision",
+   "cat": "ai",
+   "aliases": [
+    "computer vision",
+    "image processing",
+    "image classification",
+    "object detection",
+    "face recognition",
+    "facial recognition",
+    "image recognition",
+    "yolo"
+   ],
+   "implies": [
+    "machine_learning"
+   ]
+  },
+  {
+   "id": "generative_ai",
+   "name": "Generative AI / LLMs",
+   "cat": "ai",
+   "aliases": [
+    "generative ai",
+    "genai",
+    "gen ai",
+    "large language models",
+    "llm",
+    "llms",
+    "prompt engineering",
+    "langchain",
+    "rag",
+    "retrieval-augmented generation",
+    "openai api",
+    "chatgpt api",
+    "gpt api"
+   ],
+   "implies": [
+    "machine_learning"
+   ]
+  },
+  {
+   "id": "artificial_intelligence",
+   "name": "Artificial intelligence",
+   "cat": "ai",
+   "aliases": [
+    "artificial intelligence"
+   ],
+   "cs": [
+    "AI"
+   ]
+  },
+  {
+   "id": "data_science",
+   "name": "Data science",
+   "cat": "data",
+   "aliases": [
+    "data science",
+    "data scientist"
+   ],
+   "related": [
+    "data_analysis",
+    "machine_learning"
+   ]
+  },
+  {
+   "id": "data_analysis",
+   "name": "Data analysis",
+   "cat": "data",
+   "aliases": [
+    "data analysis",
+    "data analytics",
+    "data analyst",
+    "analytics",
+    "exploratory data analysis",
+    "eda",
+    "data insights",
+    "analysing data",
+    "analyzing data",
+    "analyze data",
+    "analyse data"
+   ],
+   "related": [
+    "data_science",
+    "statistics"
+   ]
+  },
+  {
+   "id": "data_visualization",
+   "name": "Data visualization",
+   "cat": "data",
+   "aliases": [
+    "data visualization",
+    "data visualisation",
+    "visualization",
+    "visualisation",
+    "visualizations",
+    "visualisations",
+    "data storytelling"
+   ],
+   "re": [
+    "(?i)\\b(?:interactive |analytics |analytical |data |kpi |reporting )dashboards?\\b",
+    "(?i)\\b(?:charts and graphs|graphs and charts|visual reports)\\b"
+   ]
+  },
+  {
+   "id": "data_cleaning",
+   "name": "Data cleaning",
+   "cat": "data",
+   "aliases": [
+    "data cleaning",
+    "data cleansing",
+    "data preprocessing",
+    "data pre-processing",
+    "data wrangling",
+    "data preparation",
+    "cleaned the data",
+    "cleaned data"
+   ]
+  },
+  {
+   "id": "statistics",
+   "name": "Statistics",
+   "cat": "data",
+   "aliases": [
+    "statistics",
+    "statistical analysis",
+    "statistical",
+    "hypothesis testing",
+    "probability",
+    "regression analysis",
+    "spss",
+    "stata"
+   ]
+  },
+  {
+   "id": "pandas",
+   "name": "Pandas",
+   "cat": "library",
+   "aliases": [
+    "pandas"
+   ],
+   "implies": [
+    "python",
+    "data_analysis"
+   ]
+  },
+  {
+   "id": "numpy",
+   "name": "NumPy",
+   "cat": "library",
+   "aliases": [
+    "numpy"
+   ],
+   "implies": [
+    "python"
+   ]
+  },
+  {
+   "id": "scikit_learn",
+   "name": "scikit-learn",
+   "cat": "library",
+   "aliases": [
+    "scikit-learn",
+    "scikit learn",
+    "sklearn",
+    "scikitlearn"
+   ],
+   "implies": [
+    "python",
+    "machine_learning"
+   ]
+  },
+  {
+   "id": "tensorflow",
+   "name": "TensorFlow",
+   "cat": "library",
+   "aliases": [
+    "tensorflow",
+    "tensor flow",
+    "tf.keras"
+   ],
+   "implies": [
+    "python",
+    "deep_learning",
+    "machine_learning"
+   ],
+   "related": [
+    "pytorch"
+   ]
+  },
+  {
+   "id": "pytorch",
+   "name": "PyTorch",
+   "cat": "library",
+   "aliases": [
+    "pytorch",
+    "torch"
+   ],
+   "implies": [
+    "python",
+    "deep_learning",
+    "machine_learning"
+   ],
+   "related": [
+    "tensorflow"
+   ]
+  },
+  {
+   "id": "keras",
+   "name": "Keras",
+   "cat": "library",
+   "aliases": [
+    "keras"
+   ],
+   "implies": [
+    "python",
+    "deep_learning",
+    "machine_learning"
+   ],
+   "related": [
+    "pytorch"
+   ]
+  },
+  {
+   "id": "opencv",
+   "name": "OpenCV",
+   "cat": "library",
+   "aliases": [
+    "opencv",
+    "open cv",
+    "cv2"
+   ],
+   "implies": [
+    "computer_vision"
+   ]
+  },
+  {
+   "id": "matplotlib",
+   "name": "Matplotlib",
+   "cat": "library",
+   "aliases": [
+    "matplotlib"
+   ],
+   "implies": [
+    "python",
+    "data_visualization"
+   ],
+   "related": [
+    "seaborn",
+    "plotly"
+   ]
+  },
+  {
+   "id": "seaborn",
+   "name": "Seaborn",
+   "cat": "library",
+   "aliases": [
+    "seaborn"
+   ],
+   "implies": [
+    "python",
+    "data_visualization"
+   ],
+   "related": [
+    "matplotlib",
+    "plotly"
+   ]
+  },
+  {
+   "id": "plotly",
+   "name": "Plotly",
+   "cat": "library",
+   "aliases": [
+    "plotly"
+   ],
+   "implies": [
+    "data_visualization"
+   ],
+   "related": [
+    "matplotlib"
+   ]
+  },
+  {
+   "id": "jupyter",
+   "name": "Jupyter",
+   "cat": "tool",
+   "aliases": [
+    "jupyter",
+    "jupyter notebook",
+    "jupyter notebooks",
+    "jupyterlab",
+    "google colab",
+    "colab"
+   ],
+   "implies": [
+    "python"
+   ]
+  },
+  {
+   "id": "nltk",
+   "name": "NLTK",
+   "cat": "library",
+   "aliases": [
+    "nltk"
+   ],
+   "implies": [
+    "python",
+    "nlp"
+   ],
+   "related": [
+    "spacy"
+   ]
+  },
+  {
+   "id": "spacy",
+   "name": "spaCy",
+   "cat": "library",
+   "aliases": [
+    "spacy"
+   ],
+   "implies": [
+    "python",
+    "nlp"
+   ],
+   "related": [
+    "nltk"
+   ]
+  },
+  {
+   "id": "hugging_face",
+   "name": "Hugging Face",
+   "cat": "library",
+   "aliases": [
+    "hugging face",
+    "huggingface",
+    "hugging face transformers",
+    "bert",
+    "gpt-2"
+   ],
+   "implies": [
+    "nlp",
+    "deep_learning"
+   ]
+  },
+  {
+   "id": "power_bi",
+   "name": "Power BI",
+   "cat": "tool",
+   "aliases": [
+    "power bi",
+    "powerbi",
+    "power-bi",
+    "dax",
+    "power query"
+   ],
+   "implies": [
+    "data_visualization",
+    "data_analysis"
+   ],
+   "related": [
+    "tableau",
+    "looker_studio"
+   ]
+  },
+  {
+   "id": "tableau",
+   "name": "Tableau",
+   "cat": "tool",
+   "cs": [
+    "Tableau"
+   ],
+   "aliases": [
+    "tableau public",
+    "tableau desktop"
+   ],
+   "implies": [
+    "data_visualization",
+    "data_analysis"
+   ],
+   "related": [
+    "power_bi",
+    "looker_studio"
+   ]
+  },
+  {
+   "id": "looker_studio",
+   "name": "Looker Studio",
+   "cat": "tool",
+   "aliases": [
+    "looker studio",
+    "google data studio",
+    "data studio",
+    "looker"
+   ],
+   "implies": [
+    "data_visualization"
+   ],
+   "related": [
+    "power_bi",
+    "tableau"
+   ]
+  },
+  {
+   "id": "excel",
+   "name": "Microsoft Excel",
+   "cat": "office",
+   "aliases": [
+    "microsoft excel",
+    "ms excel",
+    "ms-excel",
+    "advanced excel",
+    "excel spreadsheets",
+    "excel sheets",
+    "pivot tables",
+    "pivot table",
+    "vlookup",
+    "xlookup",
+    "excel formulas",
+    "excel vba",
+    "vba"
+   ],
+   "re": [
+    "\\bExcel\\b(?!\\s+(?:in|at|as|beyond)\\b)"
+   ],
+   "implies": [
+    "ms_office"
+   ],
+   "related": [
+    "google_sheets"
+   ]
+  },
+  {
+   "id": "google_sheets",
+   "name": "Google Sheets",
+   "cat": "office",
+   "aliases": [
+    "google sheets",
+    "google spreadsheets"
+   ],
+   "related": [
+    "excel"
+   ]
+  },
+  {
+   "id": "spark",
+   "name": "Apache Spark",
+   "cat": "data",
+   "aliases": [
+    "apache spark",
+    "pyspark",
+    "spark sql"
+   ],
+   "cs": [
+    "Spark"
+   ],
+   "implies": [
+    "big_data"
+   ]
+  },
+  {
+   "id": "hadoop",
+   "name": "Hadoop",
+   "cat": "data",
+   "aliases": [
+    "hadoop",
+    "hdfs",
+    "mapreduce",
+    "hive"
+   ],
+   "implies": [
+    "big_data"
+   ]
+  },
+  {
+   "id": "big_data",
+   "name": "Big data",
+   "cat": "data",
+   "aliases": [
+    "big data"
+   ]
+  },
+  {
+   "id": "etl",
+   "name": "ETL / data pipelines",
+   "cat": "data",
+   "aliases": [
+    "etl",
+    "elt",
+    "data pipeline",
+    "data pipelines",
+    "airflow",
+    "apache airflow",
+    "data engineering"
+   ]
+  },
+  {
+   "id": "data_mining",
+   "name": "Data mining",
+   "cat": "data",
+   "aliases": [
+    "data mining"
+   ]
+  },
+  {
+   "id": "web_scraping",
+   "name": "Web scraping",
+   "cat": "data",
+   "aliases": [
+    "web scraping",
+    "web scraper",
+    "scraping",
+    "beautifulsoup",
+    "beautiful soup",
+    "bs4",
+    "scrapy"
+   ],
+   "related": [
+    "data_mining"
+   ]
+  },
+  {
+   "id": "mysql",
+   "name": "MySQL",
+   "cat": "database",
+   "aliases": [
+    "mysql",
+    "my sql",
+    "mariadb"
+   ],
+   "implies": [
+    "sql",
+    "databases"
+   ],
+   "related": [
+    "postgresql",
+    "sqlite",
+    "sql_server",
+    "oracle"
+   ]
+  },
+  {
+   "id": "postgresql",
+   "name": "PostgreSQL",
+   "cat": "database",
+   "aliases": [
+    "postgresql",
+    "postgres",
+    "postgre sql",
+    "postgre"
+   ],
+   "implies": [
+    "sql",
+    "databases"
+   ],
+   "related": [
+    "mysql",
+    "sqlite",
+    "sql_server",
+    "oracle"
+   ]
+  },
+  {
+   "id": "sqlite",
+   "name": "SQLite",
+   "cat": "database",
+   "aliases": [
+    "sqlite",
+    "sqlite3"
+   ],
+   "implies": [
+    "sql",
+    "databases"
+   ],
+   "related": [
+    "mysql",
+    "postgresql"
+   ]
+  },
+  {
+   "id": "oracle",
+   "name": "Oracle Database",
+   "cat": "database",
+   "aliases": [
+    "oracle database",
+    "oracle db",
+    "oracle sql",
+    "oracle 11g",
+    "oracle 19c"
+   ],
+   "cs": [
+    "Oracle"
+   ],
+   "implies": [
+    "sql",
+    "databases"
+   ],
+   "related": [
+    "mysql",
+    "postgresql",
+    "sql_server"
+   ]
+  },
+  {
+   "id": "sql_server",
+   "name": "Microsoft SQL Server",
+   "cat": "database",
+   "aliases": [
+    "sql server",
+    "microsoft sql server",
+    "ms sql",
+    "mssql",
+    "ms sql server"
+   ],
+   "implies": [
+    "sql",
+    "databases"
+   ],
+   "related": [
+    "mysql",
+    "postgresql",
+    "oracle"
+   ]
+  },
+  {
+   "id": "mongodb",
+   "name": "MongoDB",
+   "cat": "database",
+   "aliases": [
+    "mongodb",
+    "mongo db",
+    "mongoose"
+   ],
+   "cs": [
+    "Mongo"
+   ],
+   "implies": [
+    "nosql",
+    "databases"
+   ],
+   "related": [
+    "firebase",
+    "redis"
+   ]
+  },
+  {
+   "id": "firebase",
+   "name": "Firebase",
+   "cat": "database",
+   "aliases": [
+    "firebase",
+    "firestore",
+    "firebase auth"
+   ],
+   "implies": [
+    "nosql",
+    "databases"
+   ],
+   "related": [
+    "mongodb",
+    "supabase"
+   ]
+  },
+  {
+   "id": "supabase",
+   "name": "Supabase",
+   "cat": "database",
+   "aliases": [
+    "supabase"
+   ],
+   "implies": [
+    "postgresql",
+    "databases"
+   ],
+   "related": [
+    "firebase"
+   ]
+  },
+  {
+   "id": "redis",
+   "name": "Redis",
+   "cat": "database",
+   "aliases": [
+    "redis"
+   ],
+   "implies": [
+    "nosql"
+   ],
+   "related": [
+    "mongodb"
+   ]
+  },
+  {
+   "id": "nosql",
+   "name": "NoSQL databases",
+   "cat": "database",
+   "aliases": [
+    "nosql",
+    "no-sql",
+    "non-relational databases",
+    "document databases"
+   ],
+   "implies": [
+    "databases"
+   ]
+  },
+  {
+   "id": "databases",
+   "name": "Databases / DBMS",
+   "cat": "concept",
+   "aliases": [
+    "database",
+    "databases",
+    "dbms",
+    "rdbms",
+    "database management",
+    "database management systems",
+    "database management system",
+    "relational database",
+    "relational databases",
+    "database design",
+    "database systems",
+    "data modeling",
+    "data modelling",
+    "er diagram",
+    "er diagrams",
+    "erd",
+    "schema design",
+    "normalization",
+    "database schema"
+   ]
+  },
+  {
+   "id": "aws",
+   "name": "AWS",
+   "cat": "cloud",
+   "aliases": [
+    "aws",
+    "amazon web services",
+    "amazon ec2",
+    "aws ec2",
+    "ec2",
+    "amazon s3",
+    "aws s3",
+    "aws lambda",
+    "aws rds",
+    "elastic beanstalk",
+    "cloudfront"
+   ],
+   "implies": [
+    "cloud_computing"
+   ],
+   "related": [
+    "azure",
+    "gcp"
+   ]
+  },
+  {
+   "id": "azure",
+   "name": "Microsoft Azure",
+   "cat": "cloud",
+   "aliases": [
+    "azure",
+    "microsoft azure",
+    "azure devops"
+   ],
+   "implies": [
+    "cloud_computing"
+   ],
+   "related": [
+    "aws",
+    "gcp"
+   ]
+  },
+  {
+   "id": "gcp",
+   "name": "Google Cloud",
+   "cat": "cloud",
+   "aliases": [
+    "google cloud",
+    "google cloud platform",
+    "gcp",
+    "bigquery",
+    "google app engine",
+    "cloud run"
+   ],
+   "implies": [
+    "cloud_computing"
+   ],
+   "related": [
+    "aws",
+    "azure"
+   ]
+  },
+  {
+   "id": "cloud_computing",
+   "name": "Cloud computing",
+   "cat": "cloud",
+   "aliases": [
+    "cloud computing",
+    "cloud platforms",
+    "cloud services",
+    "cloud deployment",
+    "cloud infrastructure",
+    "cloud technologies",
+    "cloud platform",
+    "cloud provider",
+    "cloud providers",
+    "cloud environment",
+    "cloud environments"
+   ],
+   "list_only": [
+    "Cloud"
+   ]
+  },
+  {
+   "id": "hosting",
+   "name": "Deployment / hosting",
+   "cat": "devops",
+   "aliases": [
+    "heroku",
+    "vercel",
+    "netlify",
+    "render.com",
+    "digitalocean",
+    "cpanel",
+    "web hosting",
+    "hostinger",
+    "github pages"
+   ],
+   "related": [
+    "aws"
+   ]
+  },
+  {
+   "id": "docker",
+   "name": "Docker",
+   "cat": "devops",
+   "aliases": [
+    "docker",
+    "dockerfile",
+    "docker compose",
+    "docker-compose",
+    "containerization",
+    "containerisation",
+    "containers",
+    "containerized",
+    "containerised"
+   ],
+   "related": [
+    "kubernetes"
+   ]
+  },
+  {
+   "id": "kubernetes",
+   "name": "Kubernetes",
+   "cat": "devops",
+   "aliases": [
+    "kubernetes",
+    "k8s",
+    "helm"
+   ],
+   "related": [
+    "docker"
+   ]
+  },
+  {
+   "id": "ci_cd",
+   "name": "CI/CD",
+   "cat": "devops",
+   "aliases": [
+    "ci/cd",
+    "ci cd",
+    "cicd",
+    "ci-cd",
+    "continuous integration",
+    "continuous deployment",
+    "continuous delivery",
+    "build pipelines",
+    "deployment pipelines"
+   ]
+  },
+  {
+   "id": "jenkins",
+   "name": "Jenkins",
+   "cat": "devops",
+   "aliases": [
+    "jenkins"
+   ],
+   "implies": [
+    "ci_cd"
+   ],
+   "related": [
+    "github_actions"
+   ]
+  },
+  {
+   "id": "github_actions",
+   "name": "GitHub Actions",
+   "cat": "devops",
+   "aliases": [
+    "github actions",
+    "gitlab ci",
+    "gitlab-ci"
+   ],
+   "implies": [
+    "ci_cd",
+    "git"
+   ],
+   "related": [
+    "jenkins"
+   ]
+  },
+  {
+   "id": "terraform",
+   "name": "Terraform",
+   "cat": "devops",
+   "aliases": [
+    "terraform",
+    "infrastructure as code",
+    "iac"
+   ]
+  },
+  {
+   "id": "devops",
+   "name": "DevOps",
+   "cat": "devops",
+   "aliases": [
+    "devops",
+    "dev ops"
+   ]
+  },
+  {
+   "id": "linux",
+   "name": "Linux",
+   "cat": "tool",
+   "aliases": [
+    "linux",
+    "ubuntu",
+    "debian",
+    "centos",
+    "fedora",
+    "red hat",
+    "rhel",
+    "kali linux",
+    "linux command line",
+    "unix"
+   ]
+  },
+  {
+   "id": "nginx",
+   "name": "Nginx",
+   "cat": "devops",
+   "aliases": [
+    "nginx",
+    "apache http server",
+    "apache server",
+    "web servers"
+   ],
+   "related": [
+    "hosting"
+   ]
+  },
+  {
+   "id": "git",
+   "name": "Git",
+   "cat": "tool",
+   "aliases": [
+    "git",
+    "git bash"
+   ],
+   "implies": [
+    "version_control"
+   ]
+  },
+  {
+   "id": "github",
+   "name": "GitHub",
+   "cat": "tool",
+   "aliases": [
+    "github",
+    "git hub"
+   ],
+   "implies": [
+    "git",
+    "version_control"
+   ],
+   "related": [
+    "gitlab"
+   ]
+  },
+  {
+   "id": "gitlab",
+   "name": "GitLab",
+   "cat": "tool",
+   "aliases": [
+    "gitlab",
+    "bitbucket"
+   ],
+   "implies": [
+    "git",
+    "version_control"
+   ],
+   "related": [
+    "github"
+   ]
+  },
+  {
+   "id": "version_control",
+   "name": "Version control",
+   "cat": "concept",
+   "aliases": [
+    "version control",
+    "source control",
+    "version control systems",
+    "vcs"
+   ]
+  },
+  {
+   "id": "networking",
+   "name": "Computer networking",
+   "cat": "concept",
+   "aliases": [
+    "computer networking",
+    "computer networks",
+    "computer network",
+    "network administration",
+    "network configuration",
+    "networking fundamentals",
+    "tcp/ip",
+    "routing and switching",
+    "lan/wan",
+    "lan and wan",
+    "subnetting",
+    "cisco packet tracer",
+    "packet tracer",
+    "network troubleshooting",
+    "osi model",
+    "dns",
+    "dhcp",
+    "vpn"
+   ],
+   "list_only": [
+    "Networking"
+   ]
+  },
+  {
+   "id": "cybersecurity",
+   "name": "Cybersecurity",
+   "cat": "security",
+   "aliases": [
+    "cybersecurity",
+    "cyber security",
+    "information security",
+    "network security",
+    "ethical hacking",
+    "penetration testing",
+    "pen testing",
+    "vulnerability assessment",
+    "owasp",
+    "security testing",
+    "burp suite",
+    "wireshark",
+    "nmap",
+    "metasploit"
+   ]
+  },
+  {
+   "id": "operating_systems",
+   "name": "Operating systems",
+   "cat": "concept",
+   "aliases": [
+    "operating systems",
+    "operating system",
+    "os concepts"
+   ]
+  },
+  {
+   "id": "oop",
+   "name": "Object-oriented programming",
+   "cat": "concept",
+   "aliases": [
+    "object-oriented programming",
+    "object oriented programming",
+    "oop",
+    "oops",
+    "oop concepts",
+    "oops concepts",
+    "object-oriented design",
+    "object oriented design",
+    "object-oriented",
+    "object oriented"
+   ]
+  },
+  {
+   "id": "dsa",
+   "name": "Data structures and algorithms",
+   "cat": "concept",
+   "aliases": [
+    "data structures and algorithms",
+    "data structures & algorithms",
+    "data structure and algorithms",
+    "data structures and algorithm",
+    "data structures",
+    "data structure",
+    "dsa",
+    "algorithm design"
+   ],
+   "re": [
+    "(?i)(?<!learning )(?<!ml )\\balgorithms\\b"
+   ]
+  },
+  {
+   "id": "sdlc",
+   "name": "Software development life cycle",
+   "cat": "concept",
+   "aliases": [
+    "software development life cycle",
+    "software development lifecycle",
+    "sdlc",
+    "software development process"
+   ]
+  },
+  {
+   "id": "agile",
+   "name": "Agile methodology",
+   "cat": "concept",
+   "aliases": [
+    "agile",
+    "agile methodology",
+    "agile methodologies",
+    "agile development",
+    "kanban"
+   ],
+   "related": [
+    "scrum"
+   ]
+  },
+  {
+   "id": "scrum",
+   "name": "Scrum",
+   "cat": "concept",
+   "aliases": [
+    "scrum",
+    "sprint planning",
+    "sprints",
+    "daily standups",
+    "stand-ups"
+   ],
+   "implies": [
+    "agile"
+   ]
+  },
+  {
+   "id": "software_testing",
+   "name": "Software testing / QA",
+   "cat": "testing",
+   "aliases": [
+    "software testing",
+    "quality assurance",
+    "manual testing",
+    "test cases",
+    "test case",
+    "qa testing",
+    "bug reporting",
+    "regression testing",
+    "functional testing",
+    "integration testing",
+    "test plans",
+    "test plan",
+    "user acceptance testing",
+    "uat"
+   ],
+   "cs": [
+    "QA"
+   ],
+   "list_only": [
+    "Testing"
+   ]
+  },
+  {
+   "id": "unit_testing",
+   "name": "Unit testing",
+   "cat": "testing",
+   "aliases": [
+    "unit testing",
+    "unit tests",
+    "unit test",
+    "pytest",
+    "junit",
+    "jest",
+    "mocha",
+    "unittest",
+    "test-driven development",
+    "tdd",
+    "react testing library",
+    "vitest"
+   ],
+   "implies": [
+    "software_testing"
+   ]
+  },
+  {
+   "id": "test_automation",
+   "name": "Test automation",
+   "cat": "testing",
+   "aliases": [
+    "test automation",
+    "automation testing",
+    "automated testing",
+    "automated tests",
+    "selenium",
+    "cypress",
+    "playwright",
+    "appium"
+   ],
+   "implies": [
+    "software_testing"
+   ]
+  },
+  {
+   "id": "postman",
+   "name": "Postman",
+   "cat": "tool",
+   "aliases": [
+    "postman",
+    "insomnia",
+    "api testing",
+    "swagger",
+    "openapi"
+   ],
+   "implies": [
+    "apis"
+   ]
+  },
+  {
+   "id": "debugging",
+   "name": "Debugging",
+   "cat": "concept",
+   "aliases": [
+    "debugging",
+    "debugged",
+    "debug",
+    "troubleshooting code"
+   ]
+  },
+  {
+   "id": "system_design",
+   "name": "System design",
+   "cat": "concept",
+   "aliases": [
+    "system design",
+    "system architecture",
+    "software architecture",
+    "uml",
+    "uml diagrams",
+    "system analysis and design",
+    "use case diagrams"
+   ]
+  },
+  {
+   "id": "ui_ux",
+   "name": "UI/UX design",
+   "cat": "design",
+   "aliases": [
+    "ui/ux",
+    "ui ux",
+    "ui/ux design",
+    "ux design",
+    "ui design",
+    "user experience",
+    "user interface design",
+    "user experience design",
+    "ux research",
+    "usability testing",
+    "user research",
+    "interaction design",
+    "design thinking"
+   ],
+   "related": [
+    "figma"
+   ]
+  },
+  {
+   "id": "figma",
+   "name": "Figma",
+   "cat": "design",
+   "aliases": [
+    "figma",
+    "figjam"
+   ],
+   "implies": [
+    "ui_ux"
+   ],
+   "related": [
+    "adobe_xd"
+   ]
+  },
+  {
+   "id": "adobe_xd",
+   "name": "Adobe XD",
+   "cat": "design",
+   "aliases": [
+    "adobe xd",
+    "xd"
+   ],
+   "implies": [
+    "ui_ux"
+   ],
+   "related": [
+    "figma"
+   ]
+  },
+  {
+   "id": "wireframing",
+   "name": "Wireframing and prototyping",
+   "cat": "design",
+   "aliases": [
+    "wireframing",
+    "wireframes",
+    "wireframe",
+    "prototyping",
+    "prototypes",
+    "mockups",
+    "mock-ups",
+    "low-fidelity",
+    "high-fidelity"
+   ],
+   "implies": [
+    "ui_ux"
+   ]
+  },
+  {
+   "id": "photoshop",
+   "name": "Adobe Photoshop",
+   "cat": "design",
+   "aliases": [
+    "photoshop",
+    "adobe photoshop"
+   ],
+   "implies": [
+    "graphic_design"
+   ],
+   "related": [
+    "illustrator",
+    "canva"
+   ]
+  },
+  {
+   "id": "illustrator",
+   "name": "Adobe Illustrator",
+   "cat": "design",
+   "aliases": [
+    "adobe illustrator"
+   ],
+   "cs": [
+    "Illustrator"
+   ],
+   "implies": [
+    "graphic_design"
+   ],
+   "related": [
+    "photoshop"
+   ]
+  },
+  {
+   "id": "canva",
+   "name": "Canva",
+   "cat": "design",
+   "aliases": [
+    "canva"
+   ],
+   "implies": [
+    "graphic_design"
+   ],
+   "related": [
+    "photoshop"
+   ]
+  },
+  {
+   "id": "graphic_design",
+   "name": "Graphic design",
+   "cat": "design",
+   "aliases": [
+    "graphic design",
+    "graphic designing",
+    "graphics design",
+    "visual design",
+    "branding",
+    "logo design",
+    "poster design"
+   ]
+  },
+  {
+   "id": "video_editing",
+   "name": "Video editing",
+   "cat": "design",
+   "aliases": [
+    "video editing",
+    "premiere pro",
+    "adobe premiere pro",
+    "adobe premiere",
+    "after effects",
+    "adobe after effects",
+    "davinci resolve",
+    "final cut pro",
+    "capcut",
+    "filmora"
+   ]
+  },
+  {
+   "id": "ms_office",
+   "name": "Microsoft Office",
+   "cat": "office",
+   "aliases": [
+    "microsoft office",
+    "ms office",
+    "ms-office",
+    "office 365",
+    "microsoft 365",
+    "ms office suite",
+    "microsoft office suite"
+   ],
+   "related": [
+    "google_workspace"
+   ]
+  },
+  {
+   "id": "ms_word",
+   "name": "Microsoft Word",
+   "cat": "office",
+   "aliases": [
+    "microsoft word",
+    "ms word",
+    "ms-word"
+   ],
+   "list_only": [
+    "Word"
+   ],
+   "implies": [
+    "ms_office"
+   ]
+  },
+  {
+   "id": "powerpoint",
+   "name": "Microsoft PowerPoint",
+   "cat": "office",
+   "aliases": [
+    "powerpoint",
+    "power point",
+    "ms powerpoint",
+    "microsoft powerpoint",
+    "google slides"
+   ],
+   "implies": [
+    "ms_office"
+   ]
+  },
+  {
+   "id": "google_workspace",
+   "name": "Google Workspace",
+   "cat": "office",
+   "aliases": [
+    "google workspace",
+    "g suite",
+    "gsuite",
+    "google docs",
+    "google drive"
+   ],
+   "related": [
+    "ms_office"
+   ]
+  },
+  {
+   "id": "accounting",
+   "name": "Accounting",
+   "cat": "business",
+   "aliases": [
+    "accounting",
+    "accountancy",
+    "financial accounting",
+    "cost accounting",
+    "management accounting",
+    "journal entries",
+    "ledger",
+    "ledgers",
+    "trial balance",
+    "accounts payable",
+    "accounts receivable",
+    "nfrs",
+    "ifrs",
+    "gaap"
+   ]
+  },
+  {
+   "id": "tally",
+   "name": "Tally",
+   "cat": "office",
+   "aliases": [
+    "tally",
+    "tally erp",
+    "tally erp 9",
+    "tally erp9",
+    "tallyprime",
+    "tally prime"
+   ],
+   "implies": [
+    "accounting"
+   ],
+   "related": [
+    "quickbooks"
+   ]
+  },
+  {
+   "id": "quickbooks",
+   "name": "QuickBooks",
+   "cat": "office",
+   "aliases": [
+    "quickbooks",
+    "quick books",
+    "xero",
+    "zoho books"
+   ],
+   "implies": [
+    "accounting"
+   ],
+   "related": [
+    "tally"
+   ]
+  },
+  {
+   "id": "bookkeeping",
+   "name": "Bookkeeping",
+   "cat": "business",
+   "aliases": [
+    "bookkeeping",
+    "book keeping",
+    "book-keeping"
+   ],
+   "implies": [
+    "accounting"
+   ]
+  },
+  {
+   "id": "financial_analysis",
+   "name": "Financial analysis",
+   "cat": "business",
+   "aliases": [
+    "financial analysis",
+    "financial modeling",
+    "financial modelling",
+    "financial statement analysis",
+    "ratio analysis",
+    "financial statements",
+    "financial reporting",
+    "valuation"
+   ],
+   "related": [
+    "accounting"
+   ]
+  },
+  {
+   "id": "budgeting",
+   "name": "Budgeting",
+   "cat": "business",
+   "aliases": [
+    "budgeting",
+    "budget planning",
+    "budget preparation",
+    "forecasting"
+   ]
+  },
+  {
+   "id": "auditing",
+   "name": "Auditing",
+   "cat": "business",
+   "aliases": [
+    "auditing",
+    "internal audit",
+    "external audit",
+    "audit"
+   ],
+   "related": [
+    "accounting"
+   ]
+  },
+  {
+   "id": "taxation",
+   "name": "Taxation",
+   "cat": "business",
+   "aliases": [
+    "taxation",
+    "tax filing",
+    "income tax",
+    "tax returns",
+    "tds"
+   ],
+   "cs": [
+    "VAT"
+   ]
+  },
+  {
+   "id": "banking",
+   "name": "Banking operations",
+   "cat": "business",
+   "aliases": [
+    "banking operations",
+    "banking",
+    "credit analysis",
+    "loan processing",
+    "kyc",
+    "customer due diligence"
+   ]
+  },
+  {
+   "id": "digital_marketing",
+   "name": "Digital marketing",
+   "cat": "business",
+   "aliases": [
+    "digital marketing",
+    "online marketing",
+    "performance marketing",
+    "google ads",
+    "facebook ads",
+    "meta ads",
+    "ppc",
+    "paid advertising",
+    "marketing campaigns",
+    "marketing campaign"
+   ]
+  },
+  {
+   "id": "seo",
+   "name": "SEO",
+   "cat": "business",
+   "aliases": [
+    "seo",
+    "search engine optimization",
+    "search engine optimisation",
+    "keyword research",
+    "on-page seo",
+    "off-page seo"
+   ],
+   "implies": [
+    "digital_marketing"
+   ]
+  },
+  {
+   "id": "social_media_marketing",
+   "name": "Social media marketing",
+   "cat": "business",
+   "aliases": [
+    "social media marketing",
+    "smm",
+    "social media management",
+    "social media campaigns",
+    "social media content",
+    "managed social media",
+    "instagram marketing",
+    "tiktok marketing"
+   ],
+   "implies": [
+    "digital_marketing"
+   ]
+  },
+  {
+   "id": "content_writing",
+   "name": "Content writing",
+   "cat": "business",
+   "aliases": [
+    "content writing",
+    "content creation",
+    "blog writing",
+    "blogging",
+    "article writing",
+    "content writer",
+    "creative writing",
+    "editorial writing"
+   ],
+   "related": [
+    "copywriting"
+   ]
+  },
+  {
+   "id": "copywriting",
+   "name": "Copywriting",
+   "cat": "business",
+   "aliases": [
+    "copywriting",
+    "copy writing",
+    "ad copy"
+   ],
+   "related": [
+    "content_writing"
+   ]
+  },
+  {
+   "id": "email_marketing",
+   "name": "Email marketing",
+   "cat": "business",
+   "aliases": [
+    "email marketing",
+    "mailchimp",
+    "newsletter campaigns"
+   ],
+   "implies": [
+    "digital_marketing"
+   ]
+  },
+  {
+   "id": "google_analytics",
+   "name": "Google Analytics",
+   "cat": "tool",
+   "aliases": [
+    "google analytics",
+    "ga4",
+    "google tag manager",
+    "search console",
+    "google search console"
+   ],
+   "implies": [
+    "digital_marketing",
+    "data_analysis"
+   ]
+  },
+  {
+   "id": "market_research",
+   "name": "Market research",
+   "cat": "business",
+   "aliases": [
+    "market research",
+    "market analysis",
+    "competitor analysis",
+    "competitive analysis",
+    "consumer research",
+    "surveys"
+   ]
+  },
+  {
+   "id": "sales",
+   "name": "Sales",
+   "cat": "business",
+   "aliases": [
+    "b2b sales",
+    "b2c sales",
+    "lead generation",
+    "business development",
+    "cold calling",
+    "sales targets",
+    "telesales"
+   ],
+   "re": [
+    "(?i)\\bsales\\b(?!\\s+(?:data|reports?|figures|records|trends|dashboards?|analysis))"
+   ]
+  },
+  {
+   "id": "customer_service",
+   "name": "Customer service",
+   "cat": "business",
+   "aliases": [
+    "customer service",
+    "customer support",
+    "client support",
+    "customer care",
+    "client service",
+    "help desk",
+    "helpdesk",
+    "front desk",
+    "customer handling",
+    "customer queries",
+    "customer inquiries"
+   ]
+  },
+  {
+   "id": "data_entry",
+   "name": "Data entry",
+   "cat": "business",
+   "aliases": [
+    "data entry",
+    "typing speed",
+    "record keeping",
+    "record-keeping"
+   ]
+  },
+  {
+   "id": "project_management",
+   "name": "Project management",
+   "cat": "business",
+   "aliases": [
+    "project management",
+    "project planning",
+    "project coordination",
+    "managing projects",
+    "gantt charts",
+    "gantt chart"
+   ]
+  },
+  {
+   "id": "jira",
+   "name": "Jira",
+   "cat": "tool",
+   "aliases": [
+    "jira",
+    "confluence"
+   ],
+   "related": [
+    "trello"
+   ]
+  },
+  {
+   "id": "trello",
+   "name": "Trello",
+   "cat": "tool",
+   "aliases": [
+    "trello",
+    "asana",
+    "notion",
+    "clickup",
+    "monday.com"
+   ],
+   "related": [
+    "jira"
+   ]
+  },
+  {
+   "id": "crm",
+   "name": "CRM software",
+   "cat": "tool",
+   "aliases": [
+    "crm",
+    "customer relationship management",
+    "salesforce",
+    "hubspot",
+    "zoho crm",
+    "odoo"
+   ]
+  },
+  {
+   "id": "erp",
+   "name": "ERP systems",
+   "cat": "tool",
+   "aliases": [
+    "erp",
+    "sap",
+    "enterprise resource planning",
+    "erpnext"
+   ]
+  },
+  {
+   "id": "report_writing",
+   "name": "Report writing",
+   "cat": "business",
+   "aliases": [
+    "report writing",
+    "technical writing",
+    "business writing",
+    "documentation",
+    "technical documentation",
+    "proposal writing",
+    "writing reports",
+    "wrote reports",
+    "prepared reports"
+   ]
+  },
+  {
+   "id": "research_skills",
+   "name": "Research skills",
+   "cat": "business",
+   "aliases": [
+    "research skills",
+    "research methodology",
+    "research methods",
+    "academic research",
+    "literature review",
+    "qualitative research",
+    "quantitative research"
+   ]
+  },
+  {
+   "id": "business_analysis",
+   "name": "Business analysis",
+   "cat": "business",
+   "aliases": [
+    "business analysis",
+    "business analyst",
+    "requirements gathering",
+    "requirement gathering",
+    "requirement analysis",
+    "requirements analysis",
+    "process mapping",
+    "business requirements",
+    "brd"
+   ]
+  },
+  {
+   "id": "hr",
+   "name": "Human resources",
+   "cat": "business",
+   "aliases": [
+    "human resources",
+    "human resource management",
+    "hrm",
+    "recruitment",
+    "talent acquisition",
+    "onboarding",
+    "payroll"
+   ]
+  },
+  {
+   "id": "supply_chain",
+   "name": "Supply chain and logistics",
+   "cat": "business",
+   "aliases": [
+    "supply chain",
+    "logistics",
+    "inventory management",
+    "procurement",
+    "warehouse management"
+   ]
+  },
+  {
+   "id": "teaching",
+   "name": "Teaching",
+   "cat": "business",
+   "aliases": [
+    "teaching",
+    "lesson planning",
+    "classroom management",
+    "curriculum development"
+   ]
+  },
+  {
+   "id": "json",
+   "name": "JSON",
+   "cat": "web",
+   "aliases": [
+    "json",
+    "json data",
+    "json apis"
+   ]
+  },
+  {
+   "id": "code_review",
+   "name": "Code review",
+   "cat": "concept",
+   "aliases": [
+    "code review",
+    "code reviews",
+    "pull requests",
+    "pull request",
+    "peer code review",
+    "merge requests"
+   ],
+   "implies": [
+    "git"
+   ]
+  }
+ ]
+}

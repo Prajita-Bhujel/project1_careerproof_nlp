@@ -1,0 +1,29 @@
+# Deployment manifest for Vercel (Python runtime + FastAPI preset).
+# Lists only what the deployed function needs at runtime. Local development
+# uses backend/requirements-dev.txt, which adds uvicorn and the test tools.
+
+[project]
+name = "careerproof-np"
+version = "1.0.0"
+description = "Evidence-aware NLP system for job readiness, skill-gap analysis and CV optimisation"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi==0.162.0",
+    "python-multipart==0.0.33",
+    "pydantic==2.14.2",
+    "pypdf==6.21.4",
+    "python-docx==1.2.0",
+    "python-dotenv==1.2.4",
+    # Accounts, saved CVs and reports (MONGODB_URI).
+    "pymongo==4.20.2",
+    # Optional AI requirement check; unused unless CAREERPROOF_LLM_PROVIDER=anthropic is set.
+    "anthropic==2.4.0",
+]
+
+[tool.vercel.fastapi.static]
+# The app has top-level middleware (security headers, upload size limit), which would
+# otherwise keep the frontend inside the function. Serve the built frontend from the CDN.
+cdn = true
+# Keep the small (~400 KB) build in the function too, so the app can still serve the
+# pages itself if a request reaches it (exclude = true would leave it CDN-only).
+exclude = false

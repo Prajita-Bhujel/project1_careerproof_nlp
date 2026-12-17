@@ -1,0 +1,33 @@
+Junior Python Developer (Intern)
+Himalayan Data Labs Pvt. Ltd. - Lalitpur, Nepal
+
+About us
+Himalayan Data Labs builds data tools for cooperatives and small businesses across Nepal. (This is a fictional company used for the CareerProof NP demo.)
+
+Responsibilities
+- Develop and maintain backend services using Python and Django.
+- Write clean, testable code and take part in code reviews.
+- Collaborate with designers and senior developers.
+- Create data visualizations for internal reports.
+
+Requirements
+- Bachelor's degree (or final-year student) in Computer Science, IT or a related field (BSc CSIT, BIT, BCA, BE Computer).
+- Strong programming skills in Python.
+- Experience building web applications with Django or Flask.
+- Understanding of REST APIs.
+- Working knowledge of SQL and relational databases (PostgreSQL preferred).
+- Familiarity with Git and GitHub.
+- Basic knowledge of JavaScript, HTML and CSS.
+- Good communication skills and the ability to work in a team.
+- Problem-solving attitude and eagerness to learn.
+
+Nice to have
+- Experience with Docker.
+- Exposure to AWS or another cloud platform.
+- Knowledge of unit testing (pytest).
+- Familiarity with the Linux command line.
+
+0-1 years of experience. Fresh graduates are encouraged to apply.
+
+What we offer
+Mentorship, flexible hours and a monthly learning budget.

@@ -1,0 +1,9 @@
+[project]
+name = "careerproof-np"
+version = "1.0.0"
+description = "Evidence-aware NLP system for job readiness, skill-gap analysis and CV optimisation"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

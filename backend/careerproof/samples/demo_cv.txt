@@ -1,0 +1,42 @@
+Aarati Shrestha
+Lalitpur, Nepal | aarati.shrestha@example.com | +977 9800000000
+github.com/aarati-dev | linkedin.com/in/aarati-shrestha-demo
+
+SUMMARY
+Final-year BSc CSIT student with excellent communication skills and a strong interest in backend development. Quick learner who enjoys solving problems.
+
+EDUCATION
+Bachelor of Science in Computer Science and Information Technology (BSc CSIT)
+Tribhuvan University, Patan Multiple Campus | 2021 - Present
+CGPA: 3.62 / 4.0
++2 Science (NEB), Capital College, Kathmandu | 2019 - 2021
+
+TECHNICAL SKILLS
+Languages: Python, JavaScript, SQL
+Frameworks: Django, Bootstrap
+Tools: Git, Linux, VS Code
+Databases: MySQL
+
+PROJECTS
+Smart Library Management System (Academic project)
+• Developed a web application using Django and MySQL to manage book issues, returns and fines for the campus library.
+• Worked in a team of 4 and designed the database schema and the admin pages.
+• Code: github.com/aarati-dev/smart-library
+
+Student Performance Analysis
+• Cleaned and analysed exam results of 1,200 students with Pandas and created charts with Matplotlib to compare semester trends.
+• Presented the findings to the head of department.
+
+Weather API Integration
+• REST API project.
+
+CERTIFICATIONS
+• Docker Essentials - IBM, Coursera (2024)
+• Python for Everybody - University of Michigan, Coursera (2023)
+
+VOLUNTEERING
+Volunteer, Code Camp for School Students | 2023
+• Helped organise a two-day coding workshop for 60 school students and answered their questions.
+
+LANGUAGES
+English, Nepali, Newari

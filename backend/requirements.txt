@@ -1,0 +1,14 @@
+# CareerProof NP backend (tested on Python 3.14)
+fastapi==0.162.0
+uvicorn[standard]==0.54.0
+python-multipart==0.0.33
+pydantic==2.14.2
+pypdf==6.21.4
+python-docx==1.2.0
+python-dotenv==1.2.4
+
+# Accounts, saved CVs and reports (MONGODB_URI)
+pymongo==4.20.2
+
+# Optional AI refinement (only used when CAREERPROOF_LLM_PROVIDER=anthropic and ANTHROPIC_API_KEY are set)
+anthropic==2.4.0

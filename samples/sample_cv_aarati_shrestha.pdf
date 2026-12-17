@@ -1,0 +1,84 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [4 0 R 6 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
+endobj
+5 0 obj
+<< /Length 1827 >>
+stream
+BT
+/F1 10 Tf
+13 TL
+40 800 Td
+(Aarati Shrestha) Tj T*
+(Lalitpur, Nepal | aarati.shrestha@example.com | +977 9800000000) Tj T*
+(github.com/aarati-dev | linkedin.com/in/aarati-shrestha-demo) Tj T*
+(SUMMARY) Tj T*
+(Final-year BSc CSIT student with excellent communication skills and a strong interest in backend development. Quick learner who enjoys solving problems.) Tj T*
+(EDUCATION) Tj T*
+(Bachelor of Science in Computer Science and Information Technology \(BSc CSIT\)) Tj T*
+(Tribhuvan University, Patan Multiple Campus | 2021 - Present) Tj T*
+(CGPA: 3.62 / 4.0) Tj T*
+(+2 Science \(NEB\), Capital College, Kathmandu | 2019 - 2021) Tj T*
+(TECHNICAL SKILLS) Tj T*
+(Languages: Python, JavaScript, SQL) Tj T*
+(Frameworks: Django, Bootstrap) Tj T*
+(Tools: Git, Linux, VS Code) Tj T*
+(Databases: MySQL) Tj T*
+(PROJECTS) Tj T*
+(Smart Library Management System \(Academic project\)) Tj T*
+(• Developed a web application using Django and MySQL to manage book issues, returns and fines for the campus library.) Tj T*
+(• Worked in a team of 4 and designed the database schema and the admin pages.) Tj T*
+(• Code: github.com/aarati-dev/smart-library) Tj T*
+(Student Performance Analysis) Tj T*
+(• Cleaned and analysed exam results of 1,200 students with Pandas and created charts with Matplotlib to compare semester trends.) Tj T*
+(• Presented the findings to the head of department.) Tj T*
+(Weather API Integration) Tj T*
+(• REST API project.) Tj T*
+(CERTIFICATIONS) Tj T*
+(• Docker Essentials - IBM, Coursera \(2024\)) Tj T*
+(• Python for Everybody - University of Michigan, Coursera \(2023\)) Tj T*
+(VOLUNTEERING) Tj T*
+(Volunteer, Code Camp for School Students | 2023) Tj T*
+(• Helped organise a two-day coding workshop for 60 school students and answered their questions.) Tj T*
+(LANGUAGES) Tj T*
+(English, Nepali, Newari) Tj T*
+ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 31 >>
+stream
+BT
+/F1 10 Tf
+13 TL
+40 800 Td
+ET
+endstream
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000218 00000 n 
+0000000344 00000 n 
+0000002223 00000 n 
+0000002349 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+2430
+%%EOF
