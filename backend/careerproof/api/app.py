@@ -27,6 +27,7 @@ from starlette.exceptions import HTTPException as StarletteHTTPException
 from starlette.formparsers import MultiPartParser
 
 from .. import __version__
+from .. import blob
 from ..auth import AuthConfigError
 from ..config import Settings, get_settings
 from ..db import DatabaseUnavailable, Store
@@ -45,6 +46,11 @@ SAMPLES = Path(__file__).resolve().parent.parent / "samples"
 
 class PreviewRequest(BaseModel):
     text: str = Field(default="", max_length=20_000)
+
+
+class UploadTokenRequest(BaseModel):
+    filename: str = Field(default="", max_length=255)
+    size: int = Field(default=0, ge=0)
 
 
 class BodySizeLimit:
@@ -155,6 +161,10 @@ def create_app(settings: Optional[Settings] = None, provider: Optional[LLMProvid
     async def api_problem(_: Request, exc: ApiProblem):
         return _error(exc.code, exc.message, exc.status)
 
+    @app.exception_handler(blob.BlobProblem)
+    async def blob_problem(_: Request, exc: blob.BlobProblem):
+        return _error(exc.code, exc.message, exc.status)
+
     @app.exception_handler(DatabaseUnavailable)
     async def database_unavailable(_: Request, exc: DatabaseUnavailable):
         return _error("database_unavailable", exc.message, 503)
@@ -191,7 +201,9 @@ def create_app(settings: Optional[Settings] = None, provider: Optional[LLMProvid
             "version": __version__,
             "engine": {"baseline": True, "llm": provider_status(settings) if provider is None else {"configured": True, "provider": llm.name, "model": llm.model}},
             "limits": {
-                "max_upload_mb": settings.max_upload_bytes // (1024 * 1024),
+                "max_upload_mb": settings.max_file_bytes // (1024 * 1024),
+                "direct_upload_mb": settings.max_upload_bytes // (1024 * 1024),
+                "large_uploads": "vercel-blob" if settings.blob_token else "off",
                 "max_pdf_pages": settings.max_pdf_pages,
                 "max_job_description_chars": settings.max_jd_chars,
                 "accepted_types": [".pdf", ".docx", ".txt"],
@@ -219,14 +231,47 @@ def create_app(settings: Optional[Settings] = None, provider: Optional[LLMProvid
             "note": "Fictional sample data, analysed by the same pipeline as real uploads.",
         }
 
+    @app.post("/api/uploads/token")
+    def upload_token(body: UploadTokenRequest):
+        """Say how to send a CV file: directly, or through Vercel Blob for large files."""
+        ext = blob.extension(body.filename)
+        if ext not in blob.CONTENT_TYPES:
+            raise DocumentError("unsupported_file", "Upload a PDF, DOCX or TXT file.", 415)
+        if body.size == 0:
+            raise DocumentError("empty_file", "The uploaded file is empty.", 422)
+        if body.size > settings.max_file_bytes:
+            raise DocumentError("file_too_large", f"The upload is too large. CV files up to {settings.max_file_bytes // (1024 * 1024)} MB are supported.", 413)
+        if body.size <= settings.max_upload_bytes:
+            return {"mode": "direct"}
+        if not settings.blob_token:
+            raise DocumentError("file_too_large", f"The upload is too large. CV files up to {settings.max_upload_bytes // (1024 * 1024)} MB are supported.", 413)
+        pathname = blob.safe_pathname(body.filename)
+        token = blob.make_client_token(
+            settings.blob_token, pathname=pathname, max_bytes=settings.max_file_bytes, content_types=[blob.CONTENT_TYPES[ext]],
+        )
+        log.info("upload token issued size=%d type=%s", body.size, ext)
+        return {"mode": "blob", "token": token, "pathname": pathname, "access": settings.blob_access, "content_type": blob.CONTENT_TYPES[ext]}
+
+    async def read_blob_upload(url: str) -> tuple[bytes, str]:
+        """Download a large CV from this project's Blob store, then delete it there."""
+        if not settings.blob_token:
+            raise DocumentError("invalid_upload", "Large file uploads are not available on this server.", 422)
+        try:
+            data = await run_in_threadpool(blob.fetch, url, settings.blob_token, settings.max_file_bytes)
+        finally:
+            await run_in_threadpool(blob.delete, url, settings.blob_token)
+        name = url.rsplit("/", 1)[-1].split("?", 1)[0]
+        return data, name
+
     async def prepare(viewer: Viewer, cv_file: Optional[UploadFile], cv_text: Optional[str], job_description: Optional[str],
-                      job_title: Optional[str], company: Optional[str], demo_flag: Optional[str], cv_id: Optional[str]) -> Prepared:
+                      job_title: Optional[str], company: Optional[str], demo_flag: Optional[str], cv_id: Optional[str],
+                      cv_blob_url: Optional[str] = None) -> Prepared:
         is_demo = (demo_flag or "").lower() in ("1", "true", "yes")
         started = time.perf_counter()
         raw: Optional[bytes] = None
         saved_cv_id: Optional[str] = None
         if is_demo:
-            if cv_file is not None or (cv_text and cv_text.strip()) or cv_id:
+            if cv_file is not None or (cv_text and cv_text.strip()) or cv_id or cv_blob_url:
                 raise DocumentError(
                     "invalid_demo_request",
                     "Sample analysis must use the trusted sample data and cannot include a personal CV.",
@@ -243,6 +288,14 @@ def create_app(settings: Optional[Settings] = None, provider: Optional[LLMProvid
                     doc = await run_in_threadpool(extract_document, bytes(saved["file"]), saved.get("filename"), settings.max_pdf_pages)
                 else:
                     doc = extract_text_input(saved.get("text") or "", "text", None)
+            elif cv_blob_url:
+                data, name = await read_blob_upload(cv_blob_url)
+                if not data:
+                    raise DocumentError("empty_file", "The uploaded file is empty.", 422)
+                doc = await run_in_threadpool(extract_document, data, _safe_name(name), settings.max_pdf_pages)
+                if viewer.user:
+                    raw = data  # saved to the user's account below
+                del data
             elif cv_file is not None and cv_file.filename:
                 try:
                     data = await cv_file.read(settings.max_upload_bytes + 1)
@@ -290,9 +343,10 @@ def create_app(settings: Optional[Settings] = None, provider: Optional[LLMProvid
         company: Optional[str] = Form(None),
         demo: Optional[str] = Form(None),
         cv_id: Optional[str] = Form(None),
+        cv_blob_url: Optional[str] = Form(None, max_length=1024),
     ):
         viewer = await run_in_threadpool(accounts.viewer, request)
-        prepared = await prepare(viewer, cv_file, cv_text, job_description, job_title, company, demo, cv_id)
+        prepared = await prepare(viewer, cv_file, cv_text, job_description, job_title, company, demo, cv_id, cv_blob_url)
         saved_cv = await admit(request, viewer, prepared)
         inp = prepared.inp
         started = time.perf_counter()
@@ -334,9 +388,10 @@ def create_app(settings: Optional[Settings] = None, provider: Optional[LLMProvid
         company: Optional[str] = Form(None),
         demo: Optional[str] = Form(None),
         cv_id: Optional[str] = Form(None),
+        cv_blob_url: Optional[str] = Form(None, max_length=1024),
     ):
         viewer = await run_in_threadpool(accounts.viewer, request)
-        prepared = await prepare(viewer, cv_file, cv_text, job_description, job_title, company, demo, cv_id)
+        prepared = await prepare(viewer, cv_file, cv_text, job_description, job_title, company, demo, cv_id, cv_blob_url)
         saved_cv = await admit(request, viewer, prepared)
         inp = prepared.inp
         started = time.perf_counter()

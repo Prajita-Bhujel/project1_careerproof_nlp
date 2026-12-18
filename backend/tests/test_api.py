@@ -90,7 +90,7 @@ def test_invalid_inputs_get_clear_errors(client, data, files, code, status):
 
 
 def test_large_file_is_rejected(client):
-    big = b"%PDF-1.4\n" + b"0" * (6 * 1024 * 1024)
+    big = b"%PDF-1.4\n" + b"0" * (13 * 1024 * 1024)
     r = client.post("/api/analyze", files={"cv_file": ("big.pdf", big, "application/pdf")}, data={"job_description": JD})
     assert r.status_code == 413
     assert r.json()["error"]["code"] == "file_too_large"

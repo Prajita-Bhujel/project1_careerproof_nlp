@@ -30,7 +30,8 @@ describe("validateFile", () => {
     expect(validateFile(file("cv.doc", 1000))).toMatch(/\.doc/);
     expect(validateFile(file("cv.png", 1000))).toMatch(/Unsupported/);
     expect(validateFile(file("cv.pdf", 0))).toMatch(/empty/);
-    expect(validateFile(file("cv.pdf", 5 * 1024 * 1024))).toMatch(/4 MB/);
+    expect(validateFile(file("cv.pdf", 11 * 1024 * 1024))).toBeNull();
+    expect(validateFile(file("cv.pdf", 13 * 1024 * 1024))).toMatch(/12 MB/);
   });
 });
 

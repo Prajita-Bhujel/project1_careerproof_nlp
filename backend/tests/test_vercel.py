@@ -50,11 +50,16 @@ def test_missing_frontend_build_gives_a_clear_message(tmp_path):
 def test_upload_limit_fits_vercel(monkeypatch):
     monkeypatch.delenv("CAREERPROOF_MAX_UPLOAD_MB", raising=False)
     monkeypatch.delenv("VERCEL", raising=False)
-    assert Settings().max_upload_bytes == 4 * 1024 * 1024
+    # Locally a 12 MB CV is sent directly.
+    assert Settings().max_file_bytes == Settings().max_upload_bytes == 12 * 1024 * 1024
     monkeypatch.setenv("CAREERPROOF_MAX_UPLOAD_MB", "10")
     assert Settings().max_upload_bytes == 10 * 1024 * 1024
+    monkeypatch.setenv("CAREERPROOF_MAX_UPLOAD_MB", "12")
     monkeypatch.setenv("VERCEL", "1")
-    assert Settings().max_upload_bytes == 4 * 1024 * 1024  # Vercel rejects bodies over 4.5 MB
+    # On Vercel direct request bodies stop at 4 MB (Vercel rejects bodies over 4.5 MB);
+    # larger files, up to 12 MB, go through Vercel Blob.
+    assert Settings().max_upload_bytes == 4 * 1024 * 1024
+    assert Settings().max_file_bytes == 12 * 1024 * 1024
 
 
 def test_deployment_manifest_pins_match_local_requirements():

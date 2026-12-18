@@ -2,7 +2,8 @@ import { CircleCheck, FileText, Lightbulb, RefreshCw, Trash2, Upload } from "luc
 import { useRef, useState, type DragEvent } from "react";
 import { formatBytes } from "../../lib/storage";
 
-export const MAX_BYTES = 4 * 1024 * 1024; // fits inside Vercel's 4.5 MB request limit
+// Files over 4 MB are uploaded to Vercel Blob first (Vercel Functions accept at most 4.5 MB per request).
+export const MAX_BYTES = 12 * 1024 * 1024;
 const ACCEPT = ".pdf,.docx,.txt,application/pdf,application/vnd.openxmlformats-officedocument.wordprocessingml.document,text/plain";
 
 export function validateFile(file: File): string | null {
@@ -10,7 +11,7 @@ export function validateFile(file: File): string | null {
   if (name.endsWith(".doc")) return "Older .doc files are not supported. Save it as .docx or PDF and upload it again.";
   if (!/\.(pdf|docx|txt)$/.test(name)) return "Unsupported file type. Upload a PDF or DOCX file.";
   if (file.size === 0) return "This file is empty.";
-  if (file.size > MAX_BYTES) return `This file is ${formatBytes(file.size)}. CV files up to 4 MB are supported.`;
+  if (file.size > MAX_BYTES) return `This file is ${formatBytes(file.size)}. CV files up to 12 MB are supported.`;
   return null;
 }
 
@@ -123,7 +124,7 @@ export function Dropzone({ file, onFile, error, onError }: Props) {
       </div>
       <strong>Drag and drop your CV here</strong>
       <span className="muted" id="cv-file-hint">
-        PDF or DOCX, up to 4 MB. Text-based files only (scanned images cannot be read).
+        PDF or DOCX, up to 12 MB. Text-based files only (scanned images cannot be read).
       </span>
       <button type="button" id="cv-browse" className="btn btn-secondary" onClick={() => input.current?.click()}>
         Browse files

@@ -1,6 +1,6 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { useNavigate } from "react-router-dom";
-import { analyzeStream, ApiError, updateAnalysisJob, type AnalyzeInput } from "../api/client";
+import { analyzeWithUpload, ApiError, updateAnalysisJob, type AnalyzeInput } from "../api/client";
 import type { AnalysisReport, SavedRef } from "../api/types";
 import { readJson, remove, writeJson } from "../lib/storage";
 import { useOptionalAuth } from "./AuthContext";
@@ -156,7 +156,7 @@ export function AnalysisProvider({ children }: { children: ReactNode }) {
     setRun({ status: "running", uploadPercent: usingFile ? 0 : null, completed: [], hasFile: usingFile, fileName: usingFile ? form.file!.name : usingSaved ? form.cvLabel : null });
     navigate("/report");
     window.scrollTo({ top: 0 });
-    analyzeStream(
+    analyzeWithUpload(
       input,
       {
         onUploadProgress: (p) => setRun((r) => (r.status === "running" ? { ...r, uploadPercent: p } : r)),

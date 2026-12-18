@@ -19,6 +19,8 @@ export interface AnalyzeInput {
   demo?: boolean;
   /** A CV saved in the signed-in user's account, analysed without re-uploading. */
   cvId?: string | null;
+  /** A large CV already uploaded to this project's Vercel Blob store. */
+  blobUrl?: string | null;
 }
 
 export interface AnalyzeResult {
@@ -59,6 +61,7 @@ function buildForm(input: AnalyzeInput): FormData {
     form.append("demo", "1");
   } else {
     if (input.cvId) form.append("cv_id", input.cvId);
+    else if (input.blobUrl) form.append("cv_blob_url", input.blobUrl);
     else if (input.file) form.append("cv_file", input.file, input.file.name);
     else if (input.cvText) form.append("cv_text", input.cvText);
   }
@@ -221,3 +224,57 @@ export const updateAnalysisJob = (id: string, title: string, company: string) =>
   request<{ ok: boolean }>(`/api/analyses/${encodeURIComponent(id)}/job`, { method: "PATCH", body: JSON.stringify({ title, company }) });
 
 export const deleteAnalysis = (id: string) => request<{ ok: boolean }>(`/api/analyses/${encodeURIComponent(id)}`, { method: "DELETE" });
+
+// ---------------------------------------------------------------------------
+// Large CVs (over 4 MB). Vercel Functions accept at most 4.5 MB per request, so
+// a larger file is uploaded straight from the browser to Vercel Blob with a
+// short-lived, single-file token, and only its URL is sent to /api/analyze.
+// The server downloads it, analyses it and deletes it from Blob.
+// ---------------------------------------------------------------------------
+
+/** Files up to this size are always sent directly in the analysis request. */
+export const DIRECT_UPLOAD_BYTES = 4 * 1024 * 1024;
+
+interface UploadPlan {
+  mode: "direct" | "blob";
+  token?: string;
+  pathname?: string;
+  access?: "public" | "private";
+  content_type?: string;
+}
+
+async function uploadLargeFile(file: File, onProgress?: (percent: number) => void, signal?: AbortSignal): Promise<string | null> {
+  const plan = await request<UploadPlan>("/api/uploads/token", {
+    method: "POST",
+    body: JSON.stringify({ filename: file.name, size: file.size }),
+    signal,
+  });
+  if (plan.mode !== "blob" || !plan.token || !plan.pathname) return null;
+  const { put } = await import("@vercel/blob/client");
+  try {
+    const result = await put(plan.pathname, file, {
+      access: plan.access ?? "private",
+      token: plan.token,
+      contentType: plan.content_type,
+      multipart: file.size > 5 * 1024 * 1024,
+      abortSignal: signal,
+      onUploadProgress: ({ percentage }) => onProgress?.(Math.round(percentage)),
+    });
+    return result.url;
+  } catch {
+    if (signal?.aborted) throw new ApiError("aborted", "The analysis was cancelled.");
+    throw new ApiError("upload_failed", "Your CV could not be uploaded. Check your connection and try again.");
+  }
+}
+
+/** Like analyzeStream, but uploads files over 4 MB to Vercel Blob first. */
+export async function analyzeWithUpload(input: AnalyzeInput, callbacks: AnalyzeCallbacks = {}, signal?: AbortSignal): Promise<AnalyzeResult> {
+  if (input.file && !input.demo && !input.cvId && input.file.size > DIRECT_UPLOAD_BYTES) {
+    const blobUrl = await uploadLargeFile(input.file, callbacks.onUploadProgress, signal);
+    if (blobUrl) {
+      callbacks.onUploadProgress?.(100);
+      return analyzeStream({ ...input, file: null, blobUrl }, { onStage: callbacks.onStage }, signal);
+    }
+  }
+  return analyzeStream(input, callbacks, signal);
+}

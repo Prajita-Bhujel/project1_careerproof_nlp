@@ -171,6 +171,7 @@ Collections and indexes (`users`, `cvs`, `analyses`, `guests`) are created autom
    | `MONGODB_DB` | No | Database name (default `careerproof`). Use a different name for Preview to keep test data apart. |
    | `CAREERPROOF_MAX_CVS_PER_USER` | No | CVs per account (default 20). |
    | `CAREERPROOF_GUEST_IP_LIMIT` | No | `1` to also tie the guest limit to the client IP (default off). |
+   | `BLOB_READ_WRITE_TOKEN` | For CVs over 4 MB | Added automatically when a Vercel Blob store is connected (see below). |
    | `CAREERPROOF_LLM_PROVIDER`, `ANTHROPIC_API_KEY` | No | Optional AI requirement check. |
 
 4. Deploy. Check `https://<your-app>.vercel.app/api/health` (`"status": "ok"`, `"database": {"mode": "mongodb"}`), then
@@ -201,9 +202,18 @@ What the configuration does:
 
 Vercel-specific behaviour:
 
-- **Uploads are limited to 4 MB.** Vercel Functions reject request bodies over 4.5 MB, so the default limit is 4 MB
-  everywhere, and on Vercel (`VERCEL` is set) a higher `CAREERPROOF_MAX_UPLOAD_MB` is capped at 4. Saved CV files (at most
-  4 MB) fit well inside MongoDB's 16 MB document limit.
+- **CV files up to 12 MB, through Vercel Blob.** Vercel Functions reject request bodies over 4.5 MB, so a CV up to 4 MB
+  is sent directly, and a larger one (up to 12 MB) is uploaded from the browser straight to **Vercel Blob**:
+  1. The browser asks `POST /api/uploads/token` for a short-lived token (10 minutes) that allows exactly one upload, to a
+     random path under `cv-uploads/`, of a PDF, DOCX or TXT file, up to 12 MB.
+  2. The browser uploads the file to Blob with that token, then sends only the blob URL to `/api/analyze`.
+  3. The server accepts only URLs in this project's own Blob store, downloads the file (size-capped), deletes it from
+     Blob straight away, and analyses it like any upload. Guest CVs are not kept; registered users' CVs are saved to
+     MongoDB as before (12 MB fits inside MongoDB's 16 MB document limit).
+
+  To enable it: in Vercel, **Storage → Create → Blob**, choose **Private** access and connect the store to the project
+  (Production and Preview). That adds `BLOB_READ_WRITE_TOKEN`; redeploy afterwards. Without a Blob store the site still
+  works, with a 4 MB upload limit. Locally there is no 4.5 MB limit, so 12 MB files are sent directly.
 - **Pages and assets come from the CDN.** The function handles `/api/*`. `/report`, `/cvs`, `/reports`, `/login` and other
   app routes fall back to `index.html`.
 - **Progress streaming works.** Vercel Python functions support streamed responses, so `/api/analyze/stream` reports each stage
@@ -239,15 +249,18 @@ cd frontend
 npm run build
 ```
 
-Results at the time of writing: **108 backend tests passed** (including account and guest-limit coverage), **10 frontend tests
+Results at the time of writing: **134 backend tests passed** (including account and guest-limit coverage), **10 frontend tests
 passed**, type-check and production build passed. `backend/tests/test_accounts.py` covers registration and login, the
 guest one-CV limit (and that re-using the same CV is allowed), saved CVs and reports, the per-account CV limit, forged
 cookies, deployments without a database, and that one user can never read, download, change or delete another user's
-records. `backend/tests/test_vercel.py` checks the Vercel entry point, the frontend fallback, the 4 MB cap and that the
+records. `backend/tests/test_vercel.py` checks the Vercel entry point, the frontend fallback, the 4 MB direct / 12 MB total upload limits and that the
 deployment pins in `pyproject.toml` match `backend/requirements.txt`. The backend tests cover the five evidence cases from the project brief, plus normalisation traps, clause-level
 priority, alternatives, soft skills, degrees, experience, certifications, languages, PDF/DOCX/scanned/encrypted/corrupt/oversized uploads, API
 validation and streaming, "logs never contain CV text", the no-fabrication guard on every suggestion, and the optional LLM
-layer (missing credentials, provider failure, fabricated quotes, malformed output).
+layer (missing credentials, provider failure, fabricated quotes, malformed output). `backend/tests/test_blob.py` covers
+large uploads: the upload token matches the format of the official `@vercel/blob` library, only this project's own Blob
+store is ever fetched (other hosts, stores, paths and URL tricks are refused), size caps, deleting the blob after
+analysis, the guest limit, and saving large CVs for registered users.
 
 ---
 
@@ -270,7 +283,9 @@ Copy `backend/.env.example` to `backend/.env` or set environment variables. `MON
 | `ANTHROPIC_API_KEY` | (unset) | Key for the AI step. Read on the server only; never sent to the browser. |
 | `CAREERPROOF_LLM_MODEL` | `claude-opus-5-5` | Claude model used for the AI step. |
 | `CAREERPROOF_LLM_TIMEOUT` | `45` | Seconds before the AI step gives up (the baseline result is used). |
-| `CAREERPROOF_MAX_UPLOAD_MB` | `4` | Maximum CV file size. Capped at 4 on Vercel, whose functions accept at most 4.5 MB per request. |
+| `CAREERPROOF_MAX_UPLOAD_MB` | `12` | Maximum CV file size. On Vercel, files over 4 MB need a Vercel Blob store. |
+| `BLOB_READ_WRITE_TOKEN` | (unset) | Vercel Blob token, added by Vercel when a Blob store is connected. Enables uploads over 4 MB on Vercel. |
+| `CAREERPROOF_BLOB_ACCESS` | `private` | Access type of the Blob store (`private` or `public`); must match the store. |
 | `CAREERPROOF_MAX_PDF_PAGES` | `15` | Maximum PDF pages. |
 | `CAREERPROOF_ALLOWED_ORIGINS` | `http://localhost:5173,http://127.0.0.1:5173` | Browser origins allowed to call the API (CORS). |
 | `CAREERPROOF_FRONTEND_DIST` | `frontend/dist` | Where the built frontend is served from. |
@@ -426,6 +441,6 @@ glass panels, icon tiles and charts). The four status colours always come with a
 | Graceful handling of invalid, empty, scanned, encrypted, oversized and unsupported documents | Done |
 | Clean white, Enhancv-inspired design with a distinct identity | Done |
 | Runs with documented commands; tests and build executed | Done |
-| Vercel deployment (CDN frontend, Python function in Mumbai, 4 MB uploads, caching and security headers) | Configured and checked locally through the same entry point; **not yet deployed to a Vercel account** |
+| Vercel deployment (CDN frontend, Python function in Mumbai, 12 MB uploads through Vercel Blob, caching and security headers) | Configured and checked locally through the same entry point; **not yet deployed to a Vercel account** |
 | Optional LLM integration with provider abstraction, validation and fallback | Done, but **not tested against the live API** (no key was available); covered by tests with a fake provider |
 | Certification recommendation from a reliable external source | Not implemented by design: only JD-named certifications |

@@ -28,12 +28,22 @@ def _int_env(name: str, default: int) -> int:
         return default
 
 
+def _max_file_bytes() -> int:
+    """Largest CV file accepted, however it arrives (default 12 MB)."""
+    return max(1, _int_env("CAREERPROOF_MAX_UPLOAD_MB", 12)) * 1024 * 1024
+
+
 def _max_upload_bytes() -> int:
-    mb = _int_env("CAREERPROOF_MAX_UPLOAD_MB", 4)
+    """Largest CV sent directly in the request body.
+
+    Vercel Functions reject request bodies over 4.5 MB before the app sees them,
+    so on Vercel direct uploads stop at 4 MB and larger files go through Vercel
+    Blob instead (see careerproof/blob.py).
+    """
+    limit = _max_file_bytes()
     if os.environ.get("VERCEL"):
-        # Vercel Functions reject request bodies over 4.5 MB before the app sees them.
-        mb = min(mb, 4)
-    return max(1, mb) * 1024 * 1024
+        limit = min(limit, 4 * 1024 * 1024)
+    return limit
 
 
 def _bool_env(name: str, default: bool) -> bool:
@@ -50,6 +60,11 @@ def _on_vercel() -> bool:
 @dataclass(frozen=True)
 class Settings:
     max_upload_bytes: int = field(default_factory=_max_upload_bytes)
+    max_file_bytes: int = field(default_factory=_max_file_bytes)
+    # Vercel Blob, for CVs larger than a direct request allows. Set automatically
+    # by Vercel when a Blob store is connected to the project.
+    blob_token: str = field(default_factory=lambda: os.environ.get("BLOB_READ_WRITE_TOKEN", "").strip())
+    blob_access: str = field(default_factory=lambda: os.environ.get("CAREERPROOF_BLOB_ACCESS", "private").strip().lower() or "private")
     max_pdf_pages: int = field(default_factory=lambda: _int_env("CAREERPROOF_MAX_PDF_PAGES", 15))
     max_cv_chars: int = 60_000
     max_jd_chars: int = 20_000
