@@ -1,0 +1,4337 @@
+{
+ "report_id": "e271838b40244123a3f1ad03184d29c5",
+ "generated_at": "2026-11-04T10:12:15.800178Z",
+ "engine": {
+  "mode": "baseline",
+  "llm_provider": null,
+  "llm_model": null,
+  "notes": [],
+  "methodology_version": "1.0"
+ },
+ "job": {
+  "title": "Junior Python Developer (Intern)",
+  "company": "Himalayan Data Labs Pvt. Ltd.",
+  "title_source": "detected",
+  "company_source": "detected",
+  "experience_note": "Asks for 0–1 years of experience; Open to fresh graduates",
+  "words": 190
+ },
+ "cv": {
+  "filename": "Demo CV",
+  "file_type": "text",
+  "pages": null,
+  "characters": 1503,
+  "words": 203,
+  "sections_detected": [
+   "header",
+   "summary",
+   "education",
+   "skills",
+   "projects",
+   "certifications",
+   "volunteer",
+   "languages"
+  ],
+  "warnings": [],
+  "is_demo": true
+ },
+ "summary": {
+  "total_requirements": 24,
+  "counts": {
+   "strongly_supported": 10,
+   "partially_supported": 6,
+   "claimed_only": 5,
+   "missing": 3
+  },
+  "required_counts": {
+   "strongly_supported": 10,
+   "partially_supported": 4,
+   "claimed_only": 4,
+   "missing": 1
+  },
+  "preferred_counts": {
+   "strongly_supported": 0,
+   "partially_supported": 2,
+   "claimed_only": 1,
+   "missing": 2
+  },
+  "readiness": {
+   "value": 63,
+   "formula": "Sum over requirements of (priority weight × evidence weight) ÷ sum of priority weights × 100. Priority weight: required 2, preferred 1. Evidence weight: Strongly Supported 1, Partially Supported 0.5, Claimed Only 0.25, Missing 0.",
+   "components": [
+    {
+     "priority": "required",
+     "status": "strongly_supported",
+     "count": 10,
+     "priority_weight": 2.0,
+     "status_weight": 1.0,
+     "points": 20.0
+    },
+    {
+     "priority": "required",
+     "status": "partially_supported",
+     "count": 4,
+     "priority_weight": 2.0,
+     "status_weight": 0.5,
+     "points": 4.0
+    },
+    {
+     "priority": "required",
+     "status": "claimed_only",
+     "count": 4,
+     "priority_weight": 2.0,
+     "status_weight": 0.25,
+     "points": 2.0
+    },
+    {
+     "priority": "required",
+     "status": "missing",
+     "count": 1,
+     "priority_weight": 2.0,
+     "status_weight": 0.0,
+     "points": 0.0
+    },
+    {
+     "priority": "preferred",
+     "status": "partially_supported",
+     "count": 2,
+     "priority_weight": 1.0,
+     "status_weight": 0.5,
+     "points": 1.0
+    },
+    {
+     "priority": "preferred",
+     "status": "claimed_only",
+     "count": 1,
+     "priority_weight": 1.0,
+     "status_weight": 0.25,
+     "points": 0.25
+    },
+    {
+     "priority": "preferred",
+     "status": "missing",
+     "count": 2,
+     "priority_weight": 1.0,
+     "status_weight": 0.0,
+     "points": 0.0
+    }
+   ],
+   "caveat": "This is a summary of how much of this job's requirements your CV evidences. It is not an ATS score, it does not copy any employer's screening system, and it does not predict whether you will be hired."
+  },
+  "headline": "Your CV gives strong evidence for 10 of the 19 things the Junior Python Developer (Intern) role requires.",
+  "key_points": [
+   "Quick wins (evidence you already have): Data visualization, GitHub.",
+   "Listed but not shown in use: JavaScript, HTML, CSS, Problem solving.",
+   "Not found in your CV: Code review."
+  ]
+ },
+ "requirements": [
+  {
+   "id": "R1",
+   "name": "Python",
+   "normalized_name": "skill:python",
+   "category": "technical_skill",
+   "priority": "required",
+   "source_text": "Junior Python Developer (Intern)",
+   "contexts": [
+    "Junior Python Developer (Intern)",
+    "Develop and maintain backend services using Python and Django.",
+    "Strong programming skills in Python."
+   ],
+   "jd_section": "requirements",
+   "related_terms": [
+    "python3",
+    "python 3"
+   ],
+   "mentions": 3,
+   "extracted_by": "baseline",
+   "details": {
+    "skill_ids": [
+     "python"
+    ],
+    "skill_cat": "language"
+   }
+  },
+  {
+   "id": "R2",
+   "name": "Backend development",
+   "normalized_name": "skill:backend",
+   "category": "technical_skill",
+   "priority": "required",
+   "source_text": "Develop and maintain backend services using Python and Django.",
+   "contexts": [
+    "Develop and maintain backend services using Python and Django."
+   ],
+   "jd_section": "responsibilities",
+   "related_terms": [
+    "backend",
+    "back-end",
+    "back end",
+    "back-end development"
+   ],
+   "mentions": 1,
+   "extracted_by": "baseline",
+   "details": {
+    "skill_ids": [
+     "backend"
+    ],
+    "skill_cat": "web",
+    "inferred_from_responsibilities": true
+   }
+  },
+  {
+   "id": "R3",
+   "name": "Django or Flask",
+   "normalized_name": "alt:django|flask",
+   "category": "tool_technology",
+   "priority": "required",
+   "source_text": "Experience building web applications with Django or Flask.",
+   "contexts": [
+    "Experience building web applications with Django or Flask.",
+    "Develop and maintain backend services using Python and Django."
+   ],
+   "jd_section": "requirements",
+   "related_terms": [
+    "Django",
+    "Flask"
+   ],
+   "mentions": 2,
+   "extracted_by": "baseline",
+   "details": {
+    "skill_ids": [
+     "django",
+     "flask"
+    ],
+    "alternatives": true,
+    "skill_cat": "framework"
+   }
+  },
+  {
+   "id": "R4",
+   "name": "Code review",
+   "normalized_name": "skill:code_review",
+   "category": "technical_skill",
+   "priority": "required",
+   "source_text": "Write clean, testable code and take part in code reviews.",
+   "contexts": [
+    "Write clean, testable code and take part in code reviews."
+   ],
+   "jd_section": "responsibilities",
+   "related_terms": [
+    "code reviews",
+    "pull requests",
+    "pull request",
+    "peer code review"
+   ],
+   "mentions": 1,
+   "extracted_by": "baseline",
+   "details": {
+    "skill_ids": [
+     "code_review"
+    ],
+    "skill_cat": "concept",
+    "inferred_from_responsibilities": true
+   }
+  },
+  {
+   "id": "R5",
+   "name": "Teamwork",
+   "normalized_name": "soft:teamwork",
+   "category": "soft_skill",
+   "priority": "required",
+   "source_text": "Collaborate with designers and senior developers.",
+   "contexts": [
+    "Collaborate with designers and senior developers.",
+    "Good communication skills and the ability to work in a team."
+   ],
+   "jd_section": "requirements",
+   "related_terms": [
+    "team work",
+    "team player",
+    "collaboration",
+    "collaborative"
+   ],
+   "mentions": 2,
+   "extracted_by": "baseline",
+   "details": {
+    "skill_ids": [
+     "teamwork"
+    ]
+   }
+  },
+  {
+   "id": "R6",
+   "name": "Data visualization",
+   "normalized_name": "skill:data_visualization",
+   "category": "technical_skill",
+   "priority": "required",
+   "source_text": "Create data visualizations for internal reports.",
+   "contexts": [
+    "Create data visualizations for internal reports."
+   ],
+   "jd_section": "responsibilities",
+   "related_terms": [
+    "data visualisation",
+    "visualization",
+    "visualisation",
+    "visualizations"
+   ],
+   "mentions": 1,
+   "extracted_by": "baseline",
+   "details": {
+    "skill_ids": [
+     "data_visualization"
+    ],
+    "skill_cat": "data",
+    "inferred_from_responsibilities": true
+   }
+  },
+  {
+   "id": "R7",
+   "name": "Bachelor's degree in Computer Science and IT or a related field (students in their final year accepted)",
+   "normalized_name": "qualification",
+   "category": "qualification",
+   "priority": "required",
+   "source_text": "Bachelor's degree (or final-year student) in Computer Science, IT or a related field (BSc CSIT, BIT, BCA, BE Computer).",
+   "contexts": [
+    "Bachelor's degree (or final-year student) in Computer Science, IT or a related field (BSc CSIT, BIT, BCA, BE Computer)."
+   ],
+   "jd_section": "requirements",
+   "related_terms": [],
+   "mentions": 1,
+   "extracted_by": "baseline",
+   "details": {
+    "min_level": "bachelor",
+    "fields": [
+     "Computer Science and IT"
+    ],
+    "related_ok": true,
+    "student_ok": true
+   }
+  },
+  {
+   "id": "R8",
+   "name": "Web development",
+   "normalized_name": "skill:web_development",
+   "category": "technical_skill",
+   "priority": "required",
+   "source_text": "Experience building web applications with Django or Flask.",
+   "contexts": [
+    "Experience building web applications with Django or Flask."
+   ],
+   "jd_section": "requirements",
+   "related_terms": [
+    "web developer",
+    "web dev",
+    "website development",
+    "web applications"
+   ],
+   "mentions": 1,
+   "extracted_by": "baseline",
+   "details": {
+    "skill_ids": [
+     "web_development"
+    ],
+    "skill_cat": "web"
+   }
+  },
+  {
+   "id": "R9",
+   "name": "REST APIs",
+   "normalized_name": "skill:rest_api",
+   "category": "technical_skill",
+   "priority": "required",
+   "source_text": "Understanding of REST APIs.",
+   "contexts": [
+    "Understanding of REST APIs."
+   ],
+   "jd_section": "requirements",
+   "related_terms": [
+    "rest api",
+    "restful api",
+    "restful apis",
+    "restful"
+   ],
+   "mentions": 1,
+   "extracted_by": "baseline",
+   "details": {
+    "skill_ids": [
+     "rest_api"
+    ],
+    "skill_cat": "web"
+   }
+  },
+  {
+   "id": "R10",
+   "name": "SQL",
+   "normalized_name": "skill:sql",
+   "category": "technical_skill",
+   "priority": "required",
+   "source_text": "Working knowledge of SQL and relational databases (PostgreSQL preferred).",
+   "contexts": [
+    "Working knowledge of SQL and relational databases (PostgreSQL preferred)."
+   ],
+   "jd_section": "requirements",
+   "related_terms": [
+    "structured query language",
+    "sql queries",
+    "pl/sql",
+    "t-sql"
+   ],
+   "mentions": 1,
+   "extracted_by": "baseline",
+   "details": {
+    "skill_ids": [
+     "sql"
+    ],
+    "skill_cat": "language"
+   }
+  },
+  {
+   "id": "R11",
+   "name": "Databases / DBMS",
+   "normalized_name": "skill:databases",
+   "category": "technical_skill",
+   "priority": "required",
+   "source_text": "Working knowledge of SQL and relational databases (PostgreSQL preferred).",
+   "contexts": [
+    "Working knowledge of SQL and relational databases (PostgreSQL preferred)."
+   ],
+   "jd_section": "requirements",
+   "related_terms": [
+    "database",
+    "databases",
+    "dbms",
+    "rdbms"
+   ],
+   "mentions": 1,
+   "extracted_by": "baseline",
+   "details": {
+    "skill_ids": [
+     "databases"
+    ],
+    "skill_cat": "concept"
+   }
+  },
+  {
+   "id": "R12",
+   "name": "PostgreSQL",
+   "normalized_name": "skill:postgresql",
+   "category": "tool_technology",
+   "priority": "preferred",
+   "source_text": "Working knowledge of SQL and relational databases (PostgreSQL preferred).",
+   "contexts": [
+    "Working knowledge of SQL and relational databases (PostgreSQL preferred)."
+   ],
+   "jd_section": "requirements",
+   "related_terms": [
+    "postgres",
+    "postgre sql",
+    "postgre"
+   ],
+   "mentions": 1,
+   "extracted_by": "baseline",
+   "details": {
+    "skill_ids": [
+     "postgresql"
+    ],
+    "skill_cat": "database"
+   }
+  },
+  {
+   "id": "R13",
+   "name": "Git",
+   "normalized_name": "skill:git",
+   "category": "tool_technology",
+   "priority": "required",
+   "source_text": "Familiarity with Git and GitHub.",
+   "contexts": [
+    "Familiarity with Git and GitHub."
+   ],
+   "jd_section": "requirements",
+   "related_terms": [
+    "git bash"
+   ],
+   "mentions": 1,
+   "extracted_by": "baseline",
+   "details": {
+    "skill_ids": [
+     "git"
+    ],
+    "skill_cat": "tool"
+   }
+  },
+  {
+   "id": "R14",
+   "name": "GitHub",
+   "normalized_name": "skill:github",
+   "category": "tool_technology",
+   "priority": "required",
+   "source_text": "Familiarity with Git and GitHub.",
+   "contexts": [
+    "Familiarity with Git and GitHub."
+   ],
+   "jd_section": "requirements",
+   "related_terms": [
+    "git hub"
+   ],
+   "mentions": 1,
+   "extracted_by": "baseline",
+   "details": {
+    "skill_ids": [
+     "github"
+    ],
+    "skill_cat": "tool"
+   }
+  },
+  {
+   "id": "R15",
+   "name": "JavaScript",
+   "normalized_name": "skill:javascript",
+   "category": "technical_skill",
+   "priority": "required",
+   "source_text": "Basic knowledge of JavaScript, HTML and CSS.",
+   "contexts": [
+    "Basic knowledge of JavaScript, HTML and CSS."
+   ],
+   "jd_section": "requirements",
+   "related_terms": [
+    "java script",
+    "es6",
+    "ecmascript",
+    "vanilla js"
+   ],
+   "mentions": 1,
+   "extracted_by": "baseline",
+   "details": {
+    "skill_ids": [
+     "javascript"
+    ],
+    "skill_cat": "language"
+   }
+  },
+  {
+   "id": "R16",
+   "name": "HTML",
+   "normalized_name": "skill:html",
+   "category": "technical_skill",
+   "priority": "required",
+   "source_text": "Basic knowledge of JavaScript, HTML and CSS.",
+   "contexts": [
+    "Basic knowledge of JavaScript, HTML and CSS."
+   ],
+   "jd_section": "requirements",
+   "related_terms": [
+    "html5",
+    "html 5"
+   ],
+   "mentions": 1,
+   "extracted_by": "baseline",
+   "details": {
+    "skill_ids": [
+     "html"
+    ],
+    "skill_cat": "web"
+   }
+  },
+  {
+   "id": "R17",
+   "name": "CSS",
+   "normalized_name": "skill:css",
+   "category": "technical_skill",
+   "priority": "required",
+   "source_text": "Basic knowledge of JavaScript, HTML and CSS.",
+   "contexts": [
+    "Basic knowledge of JavaScript, HTML and CSS."
+   ],
+   "jd_section": "requirements",
+   "related_terms": [
+    "css3",
+    "css 3"
+   ],
+   "mentions": 1,
+   "extracted_by": "baseline",
+   "details": {
+    "skill_ids": [
+     "css"
+    ],
+    "skill_cat": "web"
+   }
+  },
+  {
+   "id": "R18",
+   "name": "Communication",
+   "normalized_name": "soft:communication",
+   "category": "soft_skill",
+   "priority": "required",
+   "source_text": "Good communication skills and the ability to work in a team.",
+   "contexts": [
+    "Good communication skills and the ability to work in a team."
+   ],
+   "jd_section": "requirements",
+   "related_terms": [
+    "communication skills",
+    "verbal communication",
+    "written communication",
+    "oral communication"
+   ],
+   "mentions": 1,
+   "extracted_by": "baseline",
+   "details": {
+    "skill_ids": [
+     "communication"
+    ]
+   }
+  },
+  {
+   "id": "R19",
+   "name": "Problem solving",
+   "normalized_name": "soft:problem_solving",
+   "category": "soft_skill",
+   "priority": "required",
+   "source_text": "Problem-solving attitude and eagerness to learn.",
+   "contexts": [
+    "Problem-solving attitude and eagerness to learn."
+   ],
+   "jd_section": "requirements",
+   "related_terms": [
+    "problem-solving",
+    "problem solver",
+    "solve problems",
+    "solving problems"
+   ],
+   "mentions": 1,
+   "extracted_by": "baseline",
+   "details": {
+    "skill_ids": [
+     "problem_solving"
+    ]
+   }
+  },
+  {
+   "id": "R20",
+   "name": "Willingness to learn",
+   "normalized_name": "soft:willingness_to_learn",
+   "category": "soft_skill",
+   "priority": "required",
+   "source_text": "Problem-solving attitude and eagerness to learn.",
+   "contexts": [
+    "Problem-solving attitude and eagerness to learn."
+   ],
+   "jd_section": "requirements",
+   "related_terms": [
+    "willing to learn",
+    "eager to learn",
+    "eagerness to learn",
+    "quick learner"
+   ],
+   "mentions": 1,
+   "extracted_by": "baseline",
+   "details": {
+    "skill_ids": [
+     "willingness_to_learn"
+    ]
+   }
+  },
+  {
+   "id": "R21",
+   "name": "Docker",
+   "normalized_name": "skill:docker",
+   "category": "tool_technology",
+   "priority": "preferred",
+   "source_text": "Experience with Docker.",
+   "contexts": [
+    "Experience with Docker."
+   ],
+   "jd_section": "preferred",
+   "related_terms": [
+    "dockerfile",
+    "docker compose",
+    "docker-compose",
+    "containerization"
+   ],
+   "mentions": 1,
+   "extracted_by": "baseline",
+   "details": {
+    "skill_ids": [
+     "docker"
+    ],
+    "skill_cat": "devops"
+   }
+  },
+  {
+   "id": "R22",
+   "name": "AWS or another cloud platform",
+   "normalized_name": "alt:aws|cloud_computing",
+   "category": "tool_technology",
+   "priority": "preferred",
+   "source_text": "Exposure to AWS or another cloud platform.",
+   "contexts": [
+    "Exposure to AWS or another cloud platform."
+   ],
+   "jd_section": "preferred",
+   "related_terms": [
+    "AWS",
+    "amazon web services",
+    "amazon ec2",
+    "aws ec2",
+    "ec2",
+    "Cloud computing",
+    "cloud platforms",
+    "cloud services"
+   ],
+   "mentions": 1,
+   "extracted_by": "baseline",
+   "details": {
+    "skill_ids": [
+     "aws",
+     "cloud_computing"
+    ],
+    "alternatives": true,
+    "skill_cat": "cloud"
+   }
+  },
+  {
+   "id": "R23",
+   "name": "Unit testing",
+   "normalized_name": "skill:unit_testing",
+   "category": "technical_skill",
+   "priority": "preferred",
+   "source_text": "Knowledge of unit testing (pytest).",
+   "contexts": [
+    "Knowledge of unit testing (pytest)."
+   ],
+   "jd_section": "preferred",
+   "related_terms": [
+    "unit tests",
+    "unit test",
+    "pytest",
+    "junit"
+   ],
+   "mentions": 1,
+   "extracted_by": "baseline",
+   "details": {
+    "skill_ids": [
+     "unit_testing"
+    ],
+    "skill_cat": "testing"
+   }
+  },
+  {
+   "id": "R24",
+   "name": "Linux",
+   "normalized_name": "skill:linux",
+   "category": "tool_technology",
+   "priority": "preferred",
+   "source_text": "Familiarity with the Linux command line.",
+   "contexts": [
+    "Familiarity with the Linux command line."
+   ],
+   "jd_section": "preferred",
+   "related_terms": [
+    "ubuntu",
+    "debian",
+    "centos",
+    "fedora"
+   ],
+   "mentions": 1,
+   "extracted_by": "baseline",
+   "details": {
+    "skill_ids": [
+     "linux"
+    ],
+    "skill_cat": "tool"
+   }
+  }
+ ],
+ "evaluations": [
+  {
+   "requirement_id": "R1",
+   "status": "strongly_supported",
+   "confidence": "medium",
+   "evidence_ids": [
+    "V3",
+    "V4",
+    "V6",
+    "V1",
+    "V2"
+   ],
+   "best_evidence_id": "V3",
+   "explanation": "Python is named in your certifications and Skills section, and “Smart Library Management System (Academic project)” shows it in use through Django, which is built on Python.",
+   "reasoning": [
+    "Used in described work in “Smart Library Management System (Academic project)”. Django is built on Python, so this shows Python indirectly: “Developed a web application using Django and MySQL to manage book issues, returns and f...” (Projects, line 18)",
+    "Used in described work in “Student Performance Analysis”. Pandas is built on Python, so this shows Python indirectly: “Cleaned and analysed exam results of 1,200 students with Pandas and created charts with...” (Projects, line 22)",
+    "A certification on your CV: “Python for Everybody - University of Michigan, Coursera (2023)” (Certifications, line 28)",
+    "Listed in your Skills section: “Languages: Python, JavaScript, SQL” (Technical Skills, line 12)",
+    "Listed in your Skills section. Django is built on Python, so this shows Python indirectly: “Frameworks: Django, Bootstrap” (Technical Skills, line 13)"
+   ],
+   "gap_type": null,
+   "gap_reason": null,
+   "presentation_issues": [],
+   "recommended_action": "Keep this evidence. Make sure the bullet that shows Python stays near the top of its section.",
+   "in_skills_section": true
+  },
+  {
+   "requirement_id": "R2",
+   "status": "strongly_supported",
+   "confidence": "medium",
+   "evidence_ids": [
+    "V9",
+    "V7",
+    "V8"
+   ],
+   "best_evidence_id": "V9",
+   "explanation": "Backend development is named in your summary, and “Smart Library Management System (Academic project)” shows it in use through Django, which is used for backend development.",
+   "reasoning": [
+    "Used in described work in “Smart Library Management System (Academic project)”. Django is used for backend development, so this shows Backend development indirectly: “Developed a web application using Django and MySQL to manage book issues, returns and f...” (Projects, line 18)",
+    "Stated in your summary: “Final-year BSc CSIT student with excellent communication skills and a strong interest i...” (Summary, line 5)",
+    "Listed in your Skills section. Django is used for backend development, so this shows Backend development indirectly: “Frameworks: Django, Bootstrap” (Technical Skills, line 13)"
+   ],
+   "gap_type": null,
+   "gap_reason": null,
+   "presentation_issues": [],
+   "recommended_action": "Keep this evidence. Make sure the bullet that shows Backend development stays near the top of its section.",
+   "in_skills_section": false
+  },
+  {
+   "requirement_id": "R3",
+   "status": "strongly_supported",
+   "confidence": "high",
+   "evidence_ids": [
+    "V11",
+    "V10"
+   ],
+   "best_evidence_id": "V11",
+   "explanation": "Your CV shows Django (one of the options the job accepts) in practical work: “Smart Library Management System (Academic project)”. It is also listed in your Skills section.",
+   "reasoning": [
+    "Used in described work in “Smart Library Management System (Academic project)”: “Developed a web application using Django and MySQL to manage book issues, returns and f...” (Projects, line 18)",
+    "Listed in your Skills section: “Frameworks: Django, Bootstrap” (Technical Skills, line 13)"
+   ],
+   "gap_type": null,
+   "gap_reason": null,
+   "presentation_issues": [],
+   "recommended_action": "Keep this evidence. Make sure the bullet that shows Django or Flask stays near the top of its section.",
+   "in_skills_section": true
+  },
+  {
+   "requirement_id": "R4",
+   "status": "missing",
+   "confidence": "high",
+   "evidence_ids": [],
+   "best_evidence_id": null,
+   "explanation": "No mention of Code review or an equivalent term was found in the submitted CV.",
+   "reasoning": [
+    "Searched every section of the CV for this requirement and its equivalent names. Nothing was found."
+   ],
+   "gap_type": "skill_gap",
+   "gap_reason": "No evidence of Code review was found in the submitted CV.",
+   "presentation_issues": [],
+   "recommended_action": "Learn Code review and use it in a small project relevant to this role, then describe it in your CV. If you already have experience with Code review, add that evidence instead.",
+   "in_skills_section": false
+  },
+  {
+   "requirement_id": "R5",
+   "status": "strongly_supported",
+   "confidence": "medium",
+   "evidence_ids": [
+    "V12"
+   ],
+   "best_evidence_id": "V12",
+   "explanation": "Teamwork is shown through what you did, not just stated: “Smart Library Management System (Academic project)”.",
+   "reasoning": [
+    "Shown through an activity in “Smart Library Management System (Academic project)”: worked in a team of a stated size: “Worked in a team of 4 and designed the database schema and the admin pages.” (Projects, line 19)"
+   ],
+   "gap_type": null,
+   "gap_reason": null,
+   "presentation_issues": [],
+   "recommended_action": "Keep this evidence. Make sure the bullet that shows Teamwork stays near the top of its section.",
+   "in_skills_section": false
+  },
+  {
+   "requirement_id": "R6",
+   "status": "partially_supported",
+   "confidence": "medium",
+   "evidence_ids": [
+    "V13"
+   ],
+   "best_evidence_id": "V13",
+   "explanation": "“Student Performance Analysis” uses Matplotlib, which is used for data visualization, but Data visualization itself is never named in your CV. A reader or ATS looking for “Data visualization” may miss it.",
+   "reasoning": [
+    "Used in described work in “Student Performance Analysis”. Matplotlib is used for data visualization, so this shows Data visualization indirectly: “Cleaned and analysed exam results of 1,200 students with Pandas and created charts with...” (Projects, line 22)"
+   ],
+   "gap_type": "presentation_gap",
+   "gap_reason": "“Student Performance Analysis” uses Matplotlib, but Data visualization is never named in your CV.",
+   "presentation_issues": [
+    "“Student Performance Analysis” uses Matplotlib, but Data visualization is never named in your CV."
+   ],
+   "recommended_action": "Name Data visualization explicitly in “Student Performance Analysis” (for example “Matplotlib (Data visualization)”) and add it to your Skills section.",
+   "in_skills_section": false
+  },
+  {
+   "requirement_id": "R7",
+   "status": "strongly_supported",
+   "confidence": "high",
+   "evidence_ids": [
+    "V14",
+    "V15"
+   ],
+   "best_evidence_id": "V14",
+   "explanation": "Bachelor of Science in Computer Science and Information Technology (BSc CSIT) matches the required qualification (the job accepts final-year students).",
+   "reasoning": [
+    "Education: Bachelor of Science in Computer Science and Information Technology (BSc CSIT) (Computer Science and IT): “Bachelor of Science in Computer Science and Information Technology (BSc CSIT)” (Education, line 7)",
+    "Education: +2 Science (NEB), Capital College, Kathmandu | 2019 - 2021 (Science), below the level the job asks for: “+2 Science (NEB), Capital College, Kathmandu | 2019 - 2021” (Education, line 10)"
+   ],
+   "gap_type": null,
+   "gap_reason": null,
+   "presentation_issues": [],
+   "recommended_action": "Keep this evidence. Make sure the bullet that shows Bachelor's degree in Computer Science and IT or a related field (students in their final year accepted) stays near the top of its section.",
+   "in_skills_section": false
+  },
+  {
+   "requirement_id": "R8",
+   "status": "strongly_supported",
+   "confidence": "high",
+   "evidence_ids": [
+    "V18",
+    "V16",
+    "V17"
+   ],
+   "best_evidence_id": "V18",
+   "explanation": "Your CV shows Web development in practical work: “Smart Library Management System (Academic project)”.",
+   "reasoning": [
+    "Used in described work in “Smart Library Management System (Academic project)”: “Developed a web application using Django and MySQL to manage book issues, returns and f...” (Projects, line 18)",
+    "Stated in your summary. Backend development is used for web development, so this shows Web development indirectly: “Final-year BSc CSIT student with excellent communication skills and a strong interest i...” (Summary, line 5)",
+    "Listed in your Skills section. Django is used for web development, so this shows Web development indirectly: “Frameworks: Django, Bootstrap” (Technical Skills, line 13)"
+   ],
+   "gap_type": null,
+   "gap_reason": null,
+   "presentation_issues": [],
+   "recommended_action": "Keep this evidence. Make sure the bullet that shows Web development stays near the top of its section.",
+   "in_skills_section": false
+  },
+  {
+   "requirement_id": "R9",
+   "status": "partially_supported",
+   "confidence": "high",
+   "evidence_ids": [
+    "V20"
+   ],
+   "best_evidence_id": "V20",
+   "explanation": "“Weather API Integration” mentions REST APIs without describing what you did with it.",
+   "reasoning": [
+    "Mentioned in “Weather API Integration” without describing what you did: “REST API project.” (Projects, line 25)"
+   ],
+   "gap_type": "presentation_gap",
+   "gap_reason": "“Weather API Integration” mentions REST APIs without describing what you did or the result.",
+   "presentation_issues": [
+    "“Weather API Integration” mentions REST APIs without describing what you did or the result."
+   ],
+   "recommended_action": "Describe what you built or did with REST APIs in “Weather API Integration”: the task, your part, and the result.",
+   "in_skills_section": false
+  },
+  {
+   "requirement_id": "R10",
+   "status": "strongly_supported",
+   "confidence": "medium",
+   "evidence_ids": [
+    "V23",
+    "V21",
+    "V22"
+   ],
+   "best_evidence_id": "V23",
+   "explanation": "SQL is named in your Skills section, and “Smart Library Management System (Academic project)” shows it in use through MySQL, which is built on SQL.",
+   "reasoning": [
+    "Used in described work in “Smart Library Management System (Academic project)”. MySQL is built on SQL, so this shows SQL indirectly: “Developed a web application using Django and MySQL to manage book issues, returns and f...” (Projects, line 18)",
+    "Listed in your Skills section: “Languages: Python, JavaScript, SQL” (Technical Skills, line 12)",
+    "Listed in your Skills section. MySQL is built on SQL, so this shows SQL indirectly: “Databases: MySQL” (Technical Skills, line 15)"
+   ],
+   "gap_type": null,
+   "gap_reason": null,
+   "presentation_issues": [],
+   "recommended_action": "Keep this evidence. Make sure the bullet that shows SQL stays near the top of its section.",
+   "in_skills_section": true
+  },
+  {
+   "requirement_id": "R11",
+   "status": "strongly_supported",
+   "confidence": "high",
+   "evidence_ids": [
+    "V26",
+    "V25",
+    "V24"
+   ],
+   "best_evidence_id": "V26",
+   "explanation": "Your CV shows Databases / DBMS in practical work: “Smart Library Management System (Academic project)”.",
+   "reasoning": [
+    "Used in described work in “Smart Library Management System (Academic project)”: “Worked in a team of 4 and designed the database schema and the admin pages.” (Projects, line 19)",
+    "Used in described work in “Smart Library Management System (Academic project)”. MySQL is used for databases / DBMS, so this shows Databases / DBMS indirectly: “Developed a web application using Django and MySQL to manage book issues, returns and f...” (Projects, line 18)",
+    "Listed in your Skills section. MySQL is used for databases / DBMS, so this shows Databases / DBMS indirectly: “Databases: MySQL” (Technical Skills, line 15)"
+   ],
+   "gap_type": null,
+   "gap_reason": null,
+   "presentation_issues": [],
+   "recommended_action": "Keep this evidence. Make sure the bullet that shows Databases / DBMS stays near the top of its section.",
+   "in_skills_section": false
+  },
+  {
+   "requirement_id": "R12",
+   "status": "partially_supported",
+   "confidence": "medium",
+   "evidence_ids": [
+    "V28",
+    "V27"
+   ],
+   "best_evidence_id": "V28",
+   "explanation": "No direct evidence of PostgreSQL. You have practical evidence of MySQL, a related skill that may transfer, but it is not the same as PostgreSQL.",
+   "reasoning": [
+    "Used in described work in “Smart Library Management System (Academic project)”. MySQL is related to PostgreSQL but is not the same skill: “Developed a web application using Django and MySQL to manage book issues, returns and f...” (Projects, line 18)",
+    "Listed in your Skills section. MySQL is related to PostgreSQL but is not the same skill: “Databases: MySQL” (Technical Skills, line 15)"
+   ],
+   "gap_type": "evidence_gap",
+   "gap_reason": "You have MySQL, which is related to PostgreSQL but not the same.",
+   "presentation_issues": [],
+   "recommended_action": "If you have used PostgreSQL, add it with an example. Otherwise build a small project with PostgreSQL; your MySQL experience is a good starting point. Do not replace MySQL with PostgreSQL in your CV.",
+   "in_skills_section": false
+  },
+  {
+   "requirement_id": "R13",
+   "status": "partially_supported",
+   "confidence": "high",
+   "evidence_ids": [
+    "V29",
+    "V31",
+    "V30"
+   ],
+   "best_evidence_id": "V31",
+   "explanation": "Your CV includes a repository link in “Smart Library Management System (Academic project)”, which suggests you use Git, but no bullet describes how you used it. It is also listed in your Skills section.",
+   "reasoning": [
+    "A repository or profile link. GitHub is built on Git, so this shows Git indirectly: “github.com/aarati-dev | linkedin.com/in/aarati-shrestha-demo” (Header, line 3)",
+    "A repository or profile link. GitHub is built on Git, so this shows Git indirectly: “Code: github.com/aarati-dev/smart-library” (Projects, line 20)",
+    "Listed in your Skills section: “Tools: Git, Linux, VS Code” (Technical Skills, line 14)"
+   ],
+   "gap_type": "evidence_gap",
+   "gap_reason": "Your CV includes a repository link in “Smart Library Management System (Academic project)”, which suggests you use Git, but no bullet describes how you used it. It is also listed in your Skills section.",
+   "presentation_issues": [],
+   "recommended_action": "Add a concrete example of Git from your projects, coursework or work.",
+   "in_skills_section": true
+  },
+  {
+   "requirement_id": "R14",
+   "status": "strongly_supported",
+   "confidence": "high",
+   "evidence_ids": [
+    "V33",
+    "V32"
+   ],
+   "best_evidence_id": "V33",
+   "explanation": "Your CV shows GitHub in practical work: “Smart Library Management System (Academic project)”.",
+   "reasoning": [
+    "Links to a code repository on your CV: “Code: github.com/aarati-dev/smart-library” (Projects, line 20)",
+    "Links to your profile, but not to a specific repository: “github.com/aarati-dev | linkedin.com/in/aarati-shrestha-demo” (Header, line 3)"
+   ],
+   "gap_type": "presentation_gap",
+   "gap_reason": "GitHub is not in your Skills section, although “Smart Library Management System (Academic project)” shows it.",
+   "presentation_issues": [
+    "GitHub is not in your Skills section, although “Smart Library Management System (Academic project)” shows it."
+   ],
+   "recommended_action": "Add GitHub to your Skills section, and keep the “Smart Library Management System (Academic project)” bullet that shows it.",
+   "in_skills_section": false
+  },
+  {
+   "requirement_id": "R15",
+   "status": "claimed_only",
+   "confidence": "high",
+   "evidence_ids": [
+    "V34"
+   ],
+   "best_evidence_id": "V34",
+   "explanation": "JavaScript appears only in your Skills section. No project, internship or other work in the CV shows you using it.",
+   "reasoning": [
+    "Listed in your Skills section: “Languages: Python, JavaScript, SQL” (Technical Skills, line 12)"
+   ],
+   "gap_type": "evidence_gap",
+   "gap_reason": "JavaScript is listed, but no project, coursework or work bullet shows you using it.",
+   "presentation_issues": [],
+   "recommended_action": "Back up JavaScript with an example: a bullet in a project, course or internship that says what you did with it. If there is no such work yet, build a small project with JavaScript.",
+   "in_skills_section": true
+  },
+  {
+   "requirement_id": "R16",
+   "status": "claimed_only",
+   "confidence": "medium",
+   "evidence_ids": [
+    "V35"
+   ],
+   "best_evidence_id": "V35",
+   "explanation": "Your Skills section lists Bootstrap, which uses HTML, but no project or experience shows either in use.",
+   "reasoning": [
+    "Listed in your Skills section. Bootstrap is used for HTML, so this shows HTML indirectly: “Frameworks: Django, Bootstrap” (Technical Skills, line 13)"
+   ],
+   "gap_type": "evidence_gap",
+   "gap_reason": "HTML is listed, but no project, coursework or work bullet shows you using it.",
+   "presentation_issues": [],
+   "recommended_action": "Back up HTML with an example: a bullet in a project, course or internship that says what you did with it. If there is no such work yet, build a small project with HTML.",
+   "in_skills_section": false
+  },
+  {
+   "requirement_id": "R17",
+   "status": "claimed_only",
+   "confidence": "medium",
+   "evidence_ids": [
+    "V36"
+   ],
+   "best_evidence_id": "V36",
+   "explanation": "Your Skills section lists Bootstrap, which uses CSS, but no project or experience shows either in use.",
+   "reasoning": [
+    "Listed in your Skills section. Bootstrap is used for CSS, so this shows CSS indirectly: “Frameworks: Django, Bootstrap” (Technical Skills, line 13)"
+   ],
+   "gap_type": "evidence_gap",
+   "gap_reason": "CSS is listed, but no project, coursework or work bullet shows you using it.",
+   "presentation_issues": [],
+   "recommended_action": "Back up CSS with an example: a bullet in a project, course or internship that says what you did with it. If there is no such work yet, build a small project with CSS.",
+   "in_skills_section": false
+  },
+  {
+   "requirement_id": "R18",
+   "status": "strongly_supported",
+   "confidence": "medium",
+   "evidence_ids": [
+    "V38",
+    "V37"
+   ],
+   "best_evidence_id": "V38",
+   "explanation": "Communication is shown through what you did, not just stated: “Student Performance Analysis”.",
+   "reasoning": [
+    "Shown through an activity in “Student Performance Analysis”: presented work: “Presented the findings to the head of department.” (Projects, line 23)",
+    "Stated in your summary: “Final-year BSc CSIT student with excellent communication skills and a strong interest i...” (Summary, line 5)"
+   ],
+   "gap_type": null,
+   "gap_reason": null,
+   "presentation_issues": [],
+   "recommended_action": "Keep this evidence. Make sure the bullet that shows Communication stays near the top of its section.",
+   "in_skills_section": false
+  },
+  {
+   "requirement_id": "R19",
+   "status": "claimed_only",
+   "confidence": "high",
+   "evidence_ids": [
+    "V39"
+   ],
+   "best_evidence_id": "V39",
+   "explanation": "Problem solving is stated in your summary, but no project, role or activity shows it.",
+   "reasoning": [
+    "Stated in your summary: “Final-year BSc CSIT student with excellent communication skills and a strong interest i...” (Summary, line 5)"
+   ],
+   "gap_type": "evidence_gap",
+   "gap_reason": "Problem solving is stated, or only hinted at, but no activity clearly shows it.",
+   "presentation_issues": [],
+   "recommended_action": "Replace the general claim with one specific example of problem solving: what the situation was, what you did, and what happened.",
+   "in_skills_section": false
+  },
+  {
+   "requirement_id": "R20",
+   "status": "partially_supported",
+   "confidence": "medium",
+   "evidence_ids": [
+    "V41",
+    "V42",
+    "V40"
+   ],
+   "best_evidence_id": "V41",
+   "explanation": "There is a sign of willingness to learn in “Docker Essentials - IBM, Coursera (2024)”, but no activity that clearly demonstrates it. It is also stated in your summary.",
+   "reasoning": [
+    "A certification on your CV, which suggests it: online learning: “Docker Essentials - IBM, Coursera (2024)” (Certifications, line 27)",
+    "A certification on your CV, which suggests it: online learning: “Python for Everybody - University of Michigan, Coursera (2023)” (Certifications, line 28)",
+    "Stated in your summary: “Final-year BSc CSIT student with excellent communication skills and a strong interest i...” (Summary, line 5)"
+   ],
+   "gap_type": "evidence_gap",
+   "gap_reason": "Willingness to learn is stated, or only hinted at, but no activity clearly shows it.",
+   "presentation_issues": [],
+   "recommended_action": "Replace the general claim with one specific example of willingness to learn: what the situation was, what you did, and what happened.",
+   "in_skills_section": false
+  },
+  {
+   "requirement_id": "R21",
+   "status": "partially_supported",
+   "confidence": "high",
+   "evidence_ids": [
+    "V43"
+   ],
+   "best_evidence_id": "V43",
+   "explanation": "Docker appears in a certification: “Docker Essentials - IBM, Coursera (2024)”. That shows learning, but no project or experience shows you applying it.",
+   "reasoning": [
+    "A certification on your CV: “Docker Essentials - IBM, Coursera (2024)” (Certifications, line 27)"
+   ],
+   "gap_type": "evidence_gap",
+   "gap_reason": "Docker comes from a course or certificate, not from applied work.",
+   "presentation_issues": [],
+   "recommended_action": "Show Docker in use: add a project or task where you applied what you learned in “Docker Essentials - IBM, Coursera (2024)”.",
+   "in_skills_section": false
+  },
+  {
+   "requirement_id": "R22",
+   "status": "missing",
+   "confidence": "high",
+   "evidence_ids": [],
+   "best_evidence_id": null,
+   "explanation": "No mention of AWS or another cloud platform or an equivalent term was found in the submitted CV.",
+   "reasoning": [
+    "Searched every section of the CV for this requirement and its equivalent names. Nothing was found."
+   ],
+   "gap_type": "skill_gap",
+   "gap_reason": "No evidence of AWS or another cloud platform was found in the submitted CV.",
+   "presentation_issues": [],
+   "recommended_action": "Learn AWS or another cloud platform and use it in a small project relevant to this role, then describe it in your CV. If you already have experience with AWS or another cloud platform, add that evidence instead.",
+   "in_skills_section": false
+  },
+  {
+   "requirement_id": "R23",
+   "status": "missing",
+   "confidence": "high",
+   "evidence_ids": [],
+   "best_evidence_id": null,
+   "explanation": "No mention of Unit testing or an equivalent term was found in the submitted CV.",
+   "reasoning": [
+    "Searched every section of the CV for this requirement and its equivalent names. Nothing was found."
+   ],
+   "gap_type": "skill_gap",
+   "gap_reason": "No evidence of Unit testing was found in the submitted CV.",
+   "presentation_issues": [],
+   "recommended_action": "Learn Unit testing and use it in a small project relevant to this role, then describe it in your CV. If you already have experience with Unit testing, add that evidence instead.",
+   "in_skills_section": false
+  },
+  {
+   "requirement_id": "R24",
+   "status": "claimed_only",
+   "confidence": "high",
+   "evidence_ids": [
+    "V44"
+   ],
+   "best_evidence_id": "V44",
+   "explanation": "Linux appears only in your Skills section. No project, internship or other work in the CV shows you using it.",
+   "reasoning": [
+    "Listed in your Skills section: “Tools: Git, Linux, VS Code” (Technical Skills, line 14)"
+   ],
+   "gap_type": "evidence_gap",
+   "gap_reason": "Linux is listed, but no project, coursework or work bullet shows you using it.",
+   "presentation_issues": [],
+   "recommended_action": "Back up Linux with an example: a bullet in a project, course or internship that says what you did with it. If there is no such work yet, build a small project with Linux.",
+   "in_skills_section": true
+  }
+ ],
+ "evidence": [
+  {
+   "id": "V3",
+   "requirement_id": "R1",
+   "segment_id": "S18",
+   "evidence_type": "academic_project",
+   "strength": "indirect",
+   "basis": "implied",
+   "matched_term": "Django",
+   "via_skill": "Django",
+   "source_text": "Developed a web application using Django and MySQL to manage book issues, returns and fines for the campus library.",
+   "spans": [
+    {
+     "start": 34,
+     "end": 40,
+     "term": "Django",
+     "requirement_id": "R1"
+    }
+   ],
+   "location": {
+    "section": "projects",
+    "section_heading": "PROJECTS",
+    "page": null,
+    "line": 18,
+    "label": "Projects, line 18"
+   },
+   "entry_title": "Smart Library Management System (Academic project)",
+   "detail": "detailed",
+   "has_metric": false,
+   "note": "Used in described work in “Smart Library Management System (Academic project)”. Django is built on Python, so this shows Python indirectly"
+  },
+  {
+   "id": "V4",
+   "requirement_id": "R1",
+   "segment_id": "S22",
+   "evidence_type": "academic_project",
+   "strength": "indirect",
+   "basis": "implied",
+   "matched_term": "Pandas",
+   "via_skill": "Pandas",
+   "source_text": "Cleaned and analysed exam results of 1,200 students with Pandas and created charts with Matplotlib to compare semester trends.",
+   "spans": [
+    {
+     "start": 57,
+     "end": 63,
+     "term": "Pandas",
+     "requirement_id": "R1"
+    }
+   ],
+   "location": {
+    "section": "projects",
+    "section_heading": "PROJECTS",
+    "page": null,
+    "line": 22,
+    "label": "Projects, line 22"
+   },
+   "entry_title": "Student Performance Analysis",
+   "detail": "detailed",
+   "has_metric": true,
+   "note": "Used in described work in “Student Performance Analysis”. Pandas is built on Python, so this shows Python indirectly"
+  },
+  {
+   "id": "V6",
+   "requirement_id": "R1",
+   "segment_id": "S28",
+   "evidence_type": "certification",
+   "strength": "indirect",
+   "basis": "explicit",
+   "matched_term": "Python",
+   "via_skill": null,
+   "source_text": "Python for Everybody - University of Michigan, Coursera (2023)",
+   "spans": [
+    {
+     "start": 0,
+     "end": 6,
+     "term": "Python",
+     "requirement_id": "R1"
+    }
+   ],
+   "location": {
+    "section": "certifications",
+    "section_heading": "CERTIFICATIONS",
+    "page": null,
+    "line": 28,
+    "label": "Certifications, line 28"
+   },
+   "entry_title": "Python for Everybody - University of Michigan, Coursera (2023)",
+   "detail": "none",
+   "has_metric": false,
+   "note": "A certification on your CV"
+  },
+  {
+   "id": "V1",
+   "requirement_id": "R1",
+   "segment_id": "S12",
+   "evidence_type": "skills_section",
+   "strength": "claim",
+   "basis": "explicit",
+   "matched_term": "Python",
+   "via_skill": null,
+   "source_text": "Languages: Python, JavaScript, SQL",
+   "spans": [
+    {
+     "start": 11,
+     "end": 17,
+     "term": "Python",
+     "requirement_id": "R1"
+    }
+   ],
+   "location": {
+    "section": "skills",
+    "section_heading": "TECHNICAL SKILLS",
+    "page": null,
+    "line": 12,
+    "label": "Technical Skills, line 12"
+   },
+   "entry_title": null,
+   "detail": "none",
+   "has_metric": false,
+   "note": "Listed in your Skills section"
+  },
+  {
+   "id": "V2",
+   "requirement_id": "R1",
+   "segment_id": "S13",
+   "evidence_type": "skills_section",
+   "strength": "claim",
+   "basis": "implied",
+   "matched_term": "Django",
+   "via_skill": "Django",
+   "source_text": "Frameworks: Django, Bootstrap",
+   "spans": [
+    {
+     "start": 12,
+     "end": 18,
+     "term": "Django",
+     "requirement_id": "R1"
+    }
+   ],
+   "location": {
+    "section": "skills",
+    "section_heading": "TECHNICAL SKILLS",
+    "page": null,
+    "line": 13,
+    "label": "Technical Skills, line 13"
+   },
+   "entry_title": null,
+   "detail": "none",
+   "has_metric": false,
+   "note": "Listed in your Skills section. Django is built on Python, so this shows Python indirectly"
+  },
+  {
+   "id": "V9",
+   "requirement_id": "R2",
+   "segment_id": "S18",
+   "evidence_type": "academic_project",
+   "strength": "indirect",
+   "basis": "implied",
+   "matched_term": "Django",
+   "via_skill": "Django",
+   "source_text": "Developed a web application using Django and MySQL to manage book issues, returns and fines for the campus library.",
+   "spans": [
+    {
+     "start": 34,
+     "end": 40,
+     "term": "Django",
+     "requirement_id": "R2"
+    }
+   ],
+   "location": {
+    "section": "projects",
+    "section_heading": "PROJECTS",
+    "page": null,
+    "line": 18,
+    "label": "Projects, line 18"
+   },
+   "entry_title": "Smart Library Management System (Academic project)",
+   "detail": "detailed",
+   "has_metric": false,
+   "note": "Used in described work in “Smart Library Management System (Academic project)”. Django is used for backend development, so this shows Backend development indirectly"
+  },
+  {
+   "id": "V7",
+   "requirement_id": "R2",
+   "segment_id": "S5",
+   "evidence_type": "summary",
+   "strength": "claim",
+   "basis": "explicit",
+   "matched_term": "backend development",
+   "via_skill": null,
+   "source_text": "Final-year BSc CSIT student with excellent communication skills and a strong interest in backend development. Quick learner who enjoys solving problems.",
+   "spans": [
+    {
+     "start": 89,
+     "end": 108,
+     "term": "backend development",
+     "requirement_id": "R2"
+    }
+   ],
+   "location": {
+    "section": "summary",
+    "section_heading": "SUMMARY",
+    "page": null,
+    "line": 5,
+    "label": "Summary, line 5"
+   },
+   "entry_title": null,
+   "detail": "none",
+   "has_metric": false,
+   "note": "Stated in your summary"
+  },
+  {
+   "id": "V8",
+   "requirement_id": "R2",
+   "segment_id": "S13",
+   "evidence_type": "skills_section",
+   "strength": "claim",
+   "basis": "implied",
+   "matched_term": "Django",
+   "via_skill": "Django",
+   "source_text": "Frameworks: Django, Bootstrap",
+   "spans": [
+    {
+     "start": 12,
+     "end": 18,
+     "term": "Django",
+     "requirement_id": "R2"
+    }
+   ],
+   "location": {
+    "section": "skills",
+    "section_heading": "TECHNICAL SKILLS",
+    "page": null,
+    "line": 13,
+    "label": "Technical Skills, line 13"
+   },
+   "entry_title": null,
+   "detail": "none",
+   "has_metric": false,
+   "note": "Listed in your Skills section. Django is used for backend development, so this shows Backend development indirectly"
+  },
+  {
+   "id": "V11",
+   "requirement_id": "R3",
+   "segment_id": "S18",
+   "evidence_type": "academic_project",
+   "strength": "direct",
+   "basis": "explicit",
+   "matched_term": "Django",
+   "via_skill": null,
+   "source_text": "Developed a web application using Django and MySQL to manage book issues, returns and fines for the campus library.",
+   "spans": [
+    {
+     "start": 34,
+     "end": 40,
+     "term": "Django",
+     "requirement_id": "R3"
+    }
+   ],
+   "location": {
+    "section": "projects",
+    "section_heading": "PROJECTS",
+    "page": null,
+    "line": 18,
+    "label": "Projects, line 18"
+   },
+   "entry_title": "Smart Library Management System (Academic project)",
+   "detail": "detailed",
+   "has_metric": false,
+   "note": "Used in described work in “Smart Library Management System (Academic project)”"
+  },
+  {
+   "id": "V10",
+   "requirement_id": "R3",
+   "segment_id": "S13",
+   "evidence_type": "skills_section",
+   "strength": "claim",
+   "basis": "explicit",
+   "matched_term": "Django",
+   "via_skill": null,
+   "source_text": "Frameworks: Django, Bootstrap",
+   "spans": [
+    {
+     "start": 12,
+     "end": 18,
+     "term": "Django",
+     "requirement_id": "R3"
+    }
+   ],
+   "location": {
+    "section": "skills",
+    "section_heading": "TECHNICAL SKILLS",
+    "page": null,
+    "line": 13,
+    "label": "Technical Skills, line 13"
+   },
+   "entry_title": null,
+   "detail": "none",
+   "has_metric": false,
+   "note": "Listed in your Skills section"
+  },
+  {
+   "id": "V12",
+   "requirement_id": "R5",
+   "segment_id": "S19",
+   "evidence_type": "academic_project",
+   "strength": "direct",
+   "basis": "behavioral_cue",
+   "matched_term": "in a team of 4",
+   "via_skill": null,
+   "source_text": "Worked in a team of 4 and designed the database schema and the admin pages.",
+   "spans": [
+    {
+     "start": 7,
+     "end": 21,
+     "term": "in a team of 4",
+     "requirement_id": "R5"
+    }
+   ],
+   "location": {
+    "section": "projects",
+    "section_heading": "PROJECTS",
+    "page": null,
+    "line": 19,
+    "label": "Projects, line 19"
+   },
+   "entry_title": "Smart Library Management System (Academic project)",
+   "detail": "detailed",
+   "has_metric": true,
+   "note": "Shown through an activity in “Smart Library Management System (Academic project)”: worked in a team of a stated size"
+  },
+  {
+   "id": "V13",
+   "requirement_id": "R6",
+   "segment_id": "S22",
+   "evidence_type": "academic_project",
+   "strength": "indirect",
+   "basis": "implied",
+   "matched_term": "Matplotlib",
+   "via_skill": "Matplotlib",
+   "source_text": "Cleaned and analysed exam results of 1,200 students with Pandas and created charts with Matplotlib to compare semester trends.",
+   "spans": [
+    {
+     "start": 88,
+     "end": 98,
+     "term": "Matplotlib",
+     "requirement_id": "R6"
+    }
+   ],
+   "location": {
+    "section": "projects",
+    "section_heading": "PROJECTS",
+    "page": null,
+    "line": 22,
+    "label": "Projects, line 22"
+   },
+   "entry_title": "Student Performance Analysis",
+   "detail": "detailed",
+   "has_metric": true,
+   "note": "Used in described work in “Student Performance Analysis”. Matplotlib is used for data visualization, so this shows Data visualization indirectly"
+  },
+  {
+   "id": "V14",
+   "requirement_id": "R7",
+   "segment_id": "S7",
+   "evidence_type": "education",
+   "strength": "direct",
+   "basis": "education_match",
+   "matched_term": "Bachelor of Science in Computer Science and Information Technology (BSc CSIT)",
+   "via_skill": null,
+   "source_text": "Bachelor of Science in Computer Science and Information Technology (BSc CSIT)",
+   "spans": [
+    {
+     "start": 0,
+     "end": 77,
+     "term": "Bachelor of Science in Computer Science and Information Technology (BSc CSIT)",
+     "requirement_id": "R7"
+    }
+   ],
+   "location": {
+    "section": "education",
+    "section_heading": "EDUCATION",
+    "page": null,
+    "line": 7,
+    "label": "Education, line 7"
+   },
+   "entry_title": "Bachelor of Science in Computer Science and Information Technology (BSc CSIT)",
+   "detail": "detailed",
+   "has_metric": false,
+   "note": "Education: Bachelor of Science in Computer Science and Information Technology (BSc CSIT) (Computer Science and IT)"
+  },
+  {
+   "id": "V15",
+   "requirement_id": "R7",
+   "segment_id": "S10",
+   "evidence_type": "education",
+   "strength": "indirect",
+   "basis": "education_match",
+   "matched_term": "+2 Science (NEB), Capital College, Kathmandu | 2019 - 2021",
+   "via_skill": null,
+   "source_text": "+2 Science (NEB), Capital College, Kathmandu | 2019 - 2021",
+   "spans": [
+    {
+     "start": 0,
+     "end": 58,
+     "term": "+2 Science (NEB), Capital College, Kathmandu | 2019 - 2021",
+     "requirement_id": "R7"
+    }
+   ],
+   "location": {
+    "section": "education",
+    "section_heading": "EDUCATION",
+    "page": null,
+    "line": 10,
+    "label": "Education, line 10"
+   },
+   "entry_title": "+2 Science (NEB), Capital College, Kathmandu | 2019 - 2021",
+   "detail": "brief",
+   "has_metric": false,
+   "note": "Education: +2 Science (NEB), Capital College, Kathmandu | 2019 - 2021 (Science), below the level the job asks for"
+  },
+  {
+   "id": "V18",
+   "requirement_id": "R8",
+   "segment_id": "S18",
+   "evidence_type": "academic_project",
+   "strength": "direct",
+   "basis": "alias",
+   "matched_term": "web application",
+   "via_skill": null,
+   "source_text": "Developed a web application using Django and MySQL to manage book issues, returns and fines for the campus library.",
+   "spans": [
+    {
+     "start": 12,
+     "end": 27,
+     "term": "web application",
+     "requirement_id": "R8"
+    }
+   ],
+   "location": {
+    "section": "projects",
+    "section_heading": "PROJECTS",
+    "page": null,
+    "line": 18,
+    "label": "Projects, line 18"
+   },
+   "entry_title": "Smart Library Management System (Academic project)",
+   "detail": "detailed",
+   "has_metric": false,
+   "note": "Used in described work in “Smart Library Management System (Academic project)”"
+  },
+  {
+   "id": "V16",
+   "requirement_id": "R8",
+   "segment_id": "S5",
+   "evidence_type": "summary",
+   "strength": "claim",
+   "basis": "implied",
+   "matched_term": "backend development",
+   "via_skill": "Backend development",
+   "source_text": "Final-year BSc CSIT student with excellent communication skills and a strong interest in backend development. Quick learner who enjoys solving problems.",
+   "spans": [
+    {
+     "start": 89,
+     "end": 108,
+     "term": "backend development",
+     "requirement_id": "R8"
+    }
+   ],
+   "location": {
+    "section": "summary",
+    "section_heading": "SUMMARY",
+    "page": null,
+    "line": 5,
+    "label": "Summary, line 5"
+   },
+   "entry_title": null,
+   "detail": "none",
+   "has_metric": false,
+   "note": "Stated in your summary. Backend development is used for web development, so this shows Web development indirectly"
+  },
+  {
+   "id": "V17",
+   "requirement_id": "R8",
+   "segment_id": "S13",
+   "evidence_type": "skills_section",
+   "strength": "claim",
+   "basis": "implied",
+   "matched_term": "Django",
+   "via_skill": "Django",
+   "source_text": "Frameworks: Django, Bootstrap",
+   "spans": [
+    {
+     "start": 12,
+     "end": 18,
+     "term": "Django",
+     "requirement_id": "R8"
+    }
+   ],
+   "location": {
+    "section": "skills",
+    "section_heading": "TECHNICAL SKILLS",
+    "page": null,
+    "line": 13,
+    "label": "Technical Skills, line 13"
+   },
+   "entry_title": null,
+   "detail": "none",
+   "has_metric": false,
+   "note": "Listed in your Skills section. Django is used for web development, so this shows Web development indirectly"
+  },
+  {
+   "id": "V20",
+   "requirement_id": "R9",
+   "segment_id": "S25",
+   "evidence_type": "project",
+   "strength": "indirect",
+   "basis": "alias",
+   "matched_term": "REST API",
+   "via_skill": null,
+   "source_text": "REST API project.",
+   "spans": [
+    {
+     "start": 0,
+     "end": 8,
+     "term": "REST API",
+     "requirement_id": "R9"
+    }
+   ],
+   "location": {
+    "section": "projects",
+    "section_heading": "PROJECTS",
+    "page": null,
+    "line": 25,
+    "label": "Projects, line 25"
+   },
+   "entry_title": "Weather API Integration",
+   "detail": "brief",
+   "has_metric": false,
+   "note": "Mentioned in “Weather API Integration” without describing what you did"
+  },
+  {
+   "id": "V23",
+   "requirement_id": "R10",
+   "segment_id": "S18",
+   "evidence_type": "academic_project",
+   "strength": "indirect",
+   "basis": "implied",
+   "matched_term": "MySQL",
+   "via_skill": "MySQL",
+   "source_text": "Developed a web application using Django and MySQL to manage book issues, returns and fines for the campus library.",
+   "spans": [
+    {
+     "start": 45,
+     "end": 50,
+     "term": "MySQL",
+     "requirement_id": "R10"
+    }
+   ],
+   "location": {
+    "section": "projects",
+    "section_heading": "PROJECTS",
+    "page": null,
+    "line": 18,
+    "label": "Projects, line 18"
+   },
+   "entry_title": "Smart Library Management System (Academic project)",
+   "detail": "detailed",
+   "has_metric": false,
+   "note": "Used in described work in “Smart Library Management System (Academic project)”. MySQL is built on SQL, so this shows SQL indirectly"
+  },
+  {
+   "id": "V21",
+   "requirement_id": "R10",
+   "segment_id": "S12",
+   "evidence_type": "skills_section",
+   "strength": "claim",
+   "basis": "explicit",
+   "matched_term": "SQL",
+   "via_skill": null,
+   "source_text": "Languages: Python, JavaScript, SQL",
+   "spans": [
+    {
+     "start": 31,
+     "end": 34,
+     "term": "SQL",
+     "requirement_id": "R10"
+    }
+   ],
+   "location": {
+    "section": "skills",
+    "section_heading": "TECHNICAL SKILLS",
+    "page": null,
+    "line": 12,
+    "label": "Technical Skills, line 12"
+   },
+   "entry_title": null,
+   "detail": "none",
+   "has_metric": false,
+   "note": "Listed in your Skills section"
+  },
+  {
+   "id": "V22",
+   "requirement_id": "R10",
+   "segment_id": "S15",
+   "evidence_type": "skills_section",
+   "strength": "claim",
+   "basis": "implied",
+   "matched_term": "MySQL",
+   "via_skill": "MySQL",
+   "source_text": "Databases: MySQL",
+   "spans": [
+    {
+     "start": 11,
+     "end": 16,
+     "term": "MySQL",
+     "requirement_id": "R10"
+    }
+   ],
+   "location": {
+    "section": "skills",
+    "section_heading": "TECHNICAL SKILLS",
+    "page": null,
+    "line": 15,
+    "label": "Technical Skills, line 15"
+   },
+   "entry_title": null,
+   "detail": "none",
+   "has_metric": false,
+   "note": "Listed in your Skills section. MySQL is built on SQL, so this shows SQL indirectly"
+  },
+  {
+   "id": "V26",
+   "requirement_id": "R11",
+   "segment_id": "S19",
+   "evidence_type": "academic_project",
+   "strength": "direct",
+   "basis": "alias",
+   "matched_term": "database schema",
+   "via_skill": null,
+   "source_text": "Worked in a team of 4 and designed the database schema and the admin pages.",
+   "spans": [
+    {
+     "start": 39,
+     "end": 54,
+     "term": "database schema",
+     "requirement_id": "R11"
+    }
+   ],
+   "location": {
+    "section": "projects",
+    "section_heading": "PROJECTS",
+    "page": null,
+    "line": 19,
+    "label": "Projects, line 19"
+   },
+   "entry_title": "Smart Library Management System (Academic project)",
+   "detail": "detailed",
+   "has_metric": true,
+   "note": "Used in described work in “Smart Library Management System (Academic project)”"
+  },
+  {
+   "id": "V25",
+   "requirement_id": "R11",
+   "segment_id": "S18",
+   "evidence_type": "academic_project",
+   "strength": "indirect",
+   "basis": "implied",
+   "matched_term": "MySQL",
+   "via_skill": "MySQL",
+   "source_text": "Developed a web application using Django and MySQL to manage book issues, returns and fines for the campus library.",
+   "spans": [
+    {
+     "start": 45,
+     "end": 50,
+     "term": "MySQL",
+     "requirement_id": "R11"
+    }
+   ],
+   "location": {
+    "section": "projects",
+    "section_heading": "PROJECTS",
+    "page": null,
+    "line": 18,
+    "label": "Projects, line 18"
+   },
+   "entry_title": "Smart Library Management System (Academic project)",
+   "detail": "detailed",
+   "has_metric": false,
+   "note": "Used in described work in “Smart Library Management System (Academic project)”. MySQL is used for databases / DBMS, so this shows Databases / DBMS indirectly"
+  },
+  {
+   "id": "V24",
+   "requirement_id": "R11",
+   "segment_id": "S15",
+   "evidence_type": "skills_section",
+   "strength": "claim",
+   "basis": "implied",
+   "matched_term": "MySQL",
+   "via_skill": "MySQL",
+   "source_text": "Databases: MySQL",
+   "spans": [
+    {
+     "start": 11,
+     "end": 16,
+     "term": "MySQL",
+     "requirement_id": "R11"
+    }
+   ],
+   "location": {
+    "section": "skills",
+    "section_heading": "TECHNICAL SKILLS",
+    "page": null,
+    "line": 15,
+    "label": "Technical Skills, line 15"
+   },
+   "entry_title": null,
+   "detail": "none",
+   "has_metric": false,
+   "note": "Listed in your Skills section. MySQL is used for databases / DBMS, so this shows Databases / DBMS indirectly"
+  },
+  {
+   "id": "V28",
+   "requirement_id": "R12",
+   "segment_id": "S18",
+   "evidence_type": "academic_project",
+   "strength": "indirect",
+   "basis": "related",
+   "matched_term": "MySQL",
+   "via_skill": "MySQL",
+   "source_text": "Developed a web application using Django and MySQL to manage book issues, returns and fines for the campus library.",
+   "spans": [
+    {
+     "start": 45,
+     "end": 50,
+     "term": "MySQL",
+     "requirement_id": "R12"
+    }
+   ],
+   "location": {
+    "section": "projects",
+    "section_heading": "PROJECTS",
+    "page": null,
+    "line": 18,
+    "label": "Projects, line 18"
+   },
+   "entry_title": "Smart Library Management System (Academic project)",
+   "detail": "detailed",
+   "has_metric": false,
+   "note": "Used in described work in “Smart Library Management System (Academic project)”. MySQL is related to PostgreSQL but is not the same skill"
+  },
+  {
+   "id": "V27",
+   "requirement_id": "R12",
+   "segment_id": "S15",
+   "evidence_type": "skills_section",
+   "strength": "claim",
+   "basis": "related",
+   "matched_term": "MySQL",
+   "via_skill": "MySQL",
+   "source_text": "Databases: MySQL",
+   "spans": [
+    {
+     "start": 11,
+     "end": 16,
+     "term": "MySQL",
+     "requirement_id": "R12"
+    }
+   ],
+   "location": {
+    "section": "skills",
+    "section_heading": "TECHNICAL SKILLS",
+    "page": null,
+    "line": 15,
+    "label": "Technical Skills, line 15"
+   },
+   "entry_title": null,
+   "detail": "none",
+   "has_metric": false,
+   "note": "Listed in your Skills section. MySQL is related to PostgreSQL but is not the same skill"
+  },
+  {
+   "id": "V29",
+   "requirement_id": "R13",
+   "segment_id": "S3",
+   "evidence_type": "portfolio",
+   "strength": "indirect",
+   "basis": "implied",
+   "matched_term": "github",
+   "via_skill": "GitHub",
+   "source_text": "github.com/aarati-dev | linkedin.com/in/aarati-shrestha-demo",
+   "spans": [
+    {
+     "start": 0,
+     "end": 6,
+     "term": "github",
+     "requirement_id": "R13"
+    }
+   ],
+   "location": {
+    "section": "header",
+    "section_heading": null,
+    "page": null,
+    "line": 3,
+    "label": "Header, line 3"
+   },
+   "entry_title": null,
+   "detail": "brief",
+   "has_metric": false,
+   "note": "A repository or profile link. GitHub is built on Git, so this shows Git indirectly"
+  },
+  {
+   "id": "V31",
+   "requirement_id": "R13",
+   "segment_id": "S20",
+   "evidence_type": "portfolio",
+   "strength": "indirect",
+   "basis": "implied",
+   "matched_term": "github",
+   "via_skill": "GitHub",
+   "source_text": "Code: github.com/aarati-dev/smart-library",
+   "spans": [
+    {
+     "start": 6,
+     "end": 12,
+     "term": "github",
+     "requirement_id": "R13"
+    }
+   ],
+   "location": {
+    "section": "projects",
+    "section_heading": "PROJECTS",
+    "page": null,
+    "line": 20,
+    "label": "Projects, line 20"
+   },
+   "entry_title": "Smart Library Management System (Academic project)",
+   "detail": "brief",
+   "has_metric": false,
+   "note": "A repository or profile link. GitHub is built on Git, so this shows Git indirectly"
+  },
+  {
+   "id": "V30",
+   "requirement_id": "R13",
+   "segment_id": "S14",
+   "evidence_type": "skills_section",
+   "strength": "claim",
+   "basis": "explicit",
+   "matched_term": "Git",
+   "via_skill": null,
+   "source_text": "Tools: Git, Linux, VS Code",
+   "spans": [
+    {
+     "start": 7,
+     "end": 10,
+     "term": "Git",
+     "requirement_id": "R13"
+    }
+   ],
+   "location": {
+    "section": "skills",
+    "section_heading": "TECHNICAL SKILLS",
+    "page": null,
+    "line": 14,
+    "label": "Technical Skills, line 14"
+   },
+   "entry_title": null,
+   "detail": "none",
+   "has_metric": false,
+   "note": "Listed in your Skills section"
+  },
+  {
+   "id": "V33",
+   "requirement_id": "R14",
+   "segment_id": "S20",
+   "evidence_type": "portfolio",
+   "strength": "direct",
+   "basis": "explicit",
+   "matched_term": "github",
+   "via_skill": null,
+   "source_text": "Code: github.com/aarati-dev/smart-library",
+   "spans": [
+    {
+     "start": 6,
+     "end": 12,
+     "term": "github",
+     "requirement_id": "R14"
+    }
+   ],
+   "location": {
+    "section": "projects",
+    "section_heading": "PROJECTS",
+    "page": null,
+    "line": 20,
+    "label": "Projects, line 20"
+   },
+   "entry_title": "Smart Library Management System (Academic project)",
+   "detail": "detailed",
+   "has_metric": false,
+   "note": "Links to a code repository on your CV"
+  },
+  {
+   "id": "V32",
+   "requirement_id": "R14",
+   "segment_id": "S3",
+   "evidence_type": "portfolio",
+   "strength": "direct",
+   "basis": "explicit",
+   "matched_term": "github",
+   "via_skill": null,
+   "source_text": "github.com/aarati-dev | linkedin.com/in/aarati-shrestha-demo",
+   "spans": [
+    {
+     "start": 0,
+     "end": 6,
+     "term": "github",
+     "requirement_id": "R14"
+    }
+   ],
+   "location": {
+    "section": "header",
+    "section_heading": null,
+    "page": null,
+    "line": 3,
+    "label": "Header, line 3"
+   },
+   "entry_title": null,
+   "detail": "brief",
+   "has_metric": false,
+   "note": "Links to your profile, but not to a specific repository"
+  },
+  {
+   "id": "V34",
+   "requirement_id": "R15",
+   "segment_id": "S12",
+   "evidence_type": "skills_section",
+   "strength": "claim",
+   "basis": "explicit",
+   "matched_term": "JavaScript",
+   "via_skill": null,
+   "source_text": "Languages: Python, JavaScript, SQL",
+   "spans": [
+    {
+     "start": 19,
+     "end": 29,
+     "term": "JavaScript",
+     "requirement_id": "R15"
+    }
+   ],
+   "location": {
+    "section": "skills",
+    "section_heading": "TECHNICAL SKILLS",
+    "page": null,
+    "line": 12,
+    "label": "Technical Skills, line 12"
+   },
+   "entry_title": null,
+   "detail": "none",
+   "has_metric": false,
+   "note": "Listed in your Skills section"
+  },
+  {
+   "id": "V35",
+   "requirement_id": "R16",
+   "segment_id": "S13",
+   "evidence_type": "skills_section",
+   "strength": "claim",
+   "basis": "implied",
+   "matched_term": "Bootstrap",
+   "via_skill": "Bootstrap",
+   "source_text": "Frameworks: Django, Bootstrap",
+   "spans": [
+    {
+     "start": 20,
+     "end": 29,
+     "term": "Bootstrap",
+     "requirement_id": "R16"
+    }
+   ],
+   "location": {
+    "section": "skills",
+    "section_heading": "TECHNICAL SKILLS",
+    "page": null,
+    "line": 13,
+    "label": "Technical Skills, line 13"
+   },
+   "entry_title": null,
+   "detail": "none",
+   "has_metric": false,
+   "note": "Listed in your Skills section. Bootstrap is used for HTML, so this shows HTML indirectly"
+  },
+  {
+   "id": "V36",
+   "requirement_id": "R17",
+   "segment_id": "S13",
+   "evidence_type": "skills_section",
+   "strength": "claim",
+   "basis": "implied",
+   "matched_term": "Bootstrap",
+   "via_skill": "Bootstrap",
+   "source_text": "Frameworks: Django, Bootstrap",
+   "spans": [
+    {
+     "start": 20,
+     "end": 29,
+     "term": "Bootstrap",
+     "requirement_id": "R17"
+    }
+   ],
+   "location": {
+    "section": "skills",
+    "section_heading": "TECHNICAL SKILLS",
+    "page": null,
+    "line": 13,
+    "label": "Technical Skills, line 13"
+   },
+   "entry_title": null,
+   "detail": "none",
+   "has_metric": false,
+   "note": "Listed in your Skills section. Bootstrap is used for CSS, so this shows CSS indirectly"
+  },
+  {
+   "id": "V38",
+   "requirement_id": "R18",
+   "segment_id": "S23",
+   "evidence_type": "academic_project",
+   "strength": "direct",
+   "basis": "behavioral_cue",
+   "matched_term": "Presented",
+   "via_skill": null,
+   "source_text": "Presented the findings to the head of department.",
+   "spans": [
+    {
+     "start": 0,
+     "end": 9,
+     "term": "Presented",
+     "requirement_id": "R18"
+    }
+   ],
+   "location": {
+    "section": "projects",
+    "section_heading": "PROJECTS",
+    "page": null,
+    "line": 23,
+    "label": "Projects, line 23"
+   },
+   "entry_title": "Student Performance Analysis",
+   "detail": "detailed",
+   "has_metric": false,
+   "note": "Shown through an activity in “Student Performance Analysis”: presented work"
+  },
+  {
+   "id": "V37",
+   "requirement_id": "R18",
+   "segment_id": "S5",
+   "evidence_type": "summary",
+   "strength": "claim",
+   "basis": "explicit",
+   "matched_term": "communication skills",
+   "via_skill": null,
+   "source_text": "Final-year BSc CSIT student with excellent communication skills and a strong interest in backend development. Quick learner who enjoys solving problems.",
+   "spans": [
+    {
+     "start": 43,
+     "end": 63,
+     "term": "communication skills",
+     "requirement_id": "R18"
+    }
+   ],
+   "location": {
+    "section": "summary",
+    "section_heading": "SUMMARY",
+    "page": null,
+    "line": 5,
+    "label": "Summary, line 5"
+   },
+   "entry_title": null,
+   "detail": "none",
+   "has_metric": false,
+   "note": "Stated in your summary"
+  },
+  {
+   "id": "V39",
+   "requirement_id": "R19",
+   "segment_id": "S5",
+   "evidence_type": "summary",
+   "strength": "claim",
+   "basis": "explicit",
+   "matched_term": "solving problems",
+   "via_skill": null,
+   "source_text": "Final-year BSc CSIT student with excellent communication skills and a strong interest in backend development. Quick learner who enjoys solving problems.",
+   "spans": [
+    {
+     "start": 135,
+     "end": 151,
+     "term": "solving problems",
+     "requirement_id": "R19"
+    },
+    {
+     "start": 135,
+     "end": 142,
+     "term": "solving",
+     "requirement_id": "R19"
+    }
+   ],
+   "location": {
+    "section": "summary",
+    "section_heading": "SUMMARY",
+    "page": null,
+    "line": 5,
+    "label": "Summary, line 5"
+   },
+   "entry_title": null,
+   "detail": "none",
+   "has_metric": false,
+   "note": "Stated in your summary"
+  },
+  {
+   "id": "V41",
+   "requirement_id": "R20",
+   "segment_id": "S27",
+   "evidence_type": "certification",
+   "strength": "indirect",
+   "basis": "behavioral_cue",
+   "matched_term": "Coursera",
+   "via_skill": null,
+   "source_text": "Docker Essentials - IBM, Coursera (2024)",
+   "spans": [
+    {
+     "start": 25,
+     "end": 33,
+     "term": "Coursera",
+     "requirement_id": "R20"
+    }
+   ],
+   "location": {
+    "section": "certifications",
+    "section_heading": "CERTIFICATIONS",
+    "page": null,
+    "line": 27,
+    "label": "Certifications, line 27"
+   },
+   "entry_title": "Docker Essentials - IBM, Coursera (2024)",
+   "detail": "brief",
+   "has_metric": false,
+   "note": "A certification on your CV, which suggests it: online learning"
+  },
+  {
+   "id": "V42",
+   "requirement_id": "R20",
+   "segment_id": "S28",
+   "evidence_type": "certification",
+   "strength": "indirect",
+   "basis": "behavioral_cue",
+   "matched_term": "Coursera",
+   "via_skill": null,
+   "source_text": "Python for Everybody - University of Michigan, Coursera (2023)",
+   "spans": [
+    {
+     "start": 47,
+     "end": 55,
+     "term": "Coursera",
+     "requirement_id": "R20"
+    }
+   ],
+   "location": {
+    "section": "certifications",
+    "section_heading": "CERTIFICATIONS",
+    "page": null,
+    "line": 28,
+    "label": "Certifications, line 28"
+   },
+   "entry_title": "Python for Everybody - University of Michigan, Coursera (2023)",
+   "detail": "brief",
+   "has_metric": false,
+   "note": "A certification on your CV, which suggests it: online learning"
+  },
+  {
+   "id": "V40",
+   "requirement_id": "R20",
+   "segment_id": "S5",
+   "evidence_type": "summary",
+   "strength": "claim",
+   "basis": "explicit",
+   "matched_term": "Quick learner",
+   "via_skill": null,
+   "source_text": "Final-year BSc CSIT student with excellent communication skills and a strong interest in backend development. Quick learner who enjoys solving problems.",
+   "spans": [
+    {
+     "start": 110,
+     "end": 123,
+     "term": "Quick learner",
+     "requirement_id": "R20"
+    }
+   ],
+   "location": {
+    "section": "summary",
+    "section_heading": "SUMMARY",
+    "page": null,
+    "line": 5,
+    "label": "Summary, line 5"
+   },
+   "entry_title": null,
+   "detail": "none",
+   "has_metric": false,
+   "note": "Stated in your summary"
+  },
+  {
+   "id": "V43",
+   "requirement_id": "R21",
+   "segment_id": "S27",
+   "evidence_type": "certification",
+   "strength": "indirect",
+   "basis": "explicit",
+   "matched_term": "Docker",
+   "via_skill": null,
+   "source_text": "Docker Essentials - IBM, Coursera (2024)",
+   "spans": [
+    {
+     "start": 0,
+     "end": 6,
+     "term": "Docker",
+     "requirement_id": "R21"
+    }
+   ],
+   "location": {
+    "section": "certifications",
+    "section_heading": "CERTIFICATIONS",
+    "page": null,
+    "line": 27,
+    "label": "Certifications, line 27"
+   },
+   "entry_title": "Docker Essentials - IBM, Coursera (2024)",
+   "detail": "none",
+   "has_metric": false,
+   "note": "A certification on your CV"
+  },
+  {
+   "id": "V44",
+   "requirement_id": "R24",
+   "segment_id": "S14",
+   "evidence_type": "skills_section",
+   "strength": "claim",
+   "basis": "explicit",
+   "matched_term": "Linux",
+   "via_skill": null,
+   "source_text": "Tools: Git, Linux, VS Code",
+   "spans": [
+    {
+     "start": 12,
+     "end": 17,
+     "term": "Linux",
+     "requirement_id": "R24"
+    }
+   ],
+   "location": {
+    "section": "skills",
+    "section_heading": "TECHNICAL SKILLS",
+    "page": null,
+    "line": 14,
+    "label": "Technical Skills, line 14"
+   },
+   "entry_title": null,
+   "detail": "none",
+   "has_metric": false,
+   "note": "Listed in your Skills section"
+  }
+ ],
+ "gaps": {
+  "skill_gaps": [
+   {
+    "requirement_id": "R4",
+    "requirement_name": "Code review",
+    "priority": "required",
+    "status": "missing",
+    "reason": "No evidence of Code review was found in the submitted CV.",
+    "action": "Learn Code review and use it in a small project relevant to this role, then describe it in your CV. If you already have experience with Code review, add that evidence instead."
+   },
+   {
+    "requirement_id": "R22",
+    "requirement_name": "AWS or another cloud platform",
+    "priority": "preferred",
+    "status": "missing",
+    "reason": "No evidence of AWS or another cloud platform was found in the submitted CV.",
+    "action": "Learn AWS or another cloud platform and use it in a small project relevant to this role, then describe it in your CV. If you already have experience with AWS or another cloud platform, add that evidence instead."
+   },
+   {
+    "requirement_id": "R23",
+    "requirement_name": "Unit testing",
+    "priority": "preferred",
+    "status": "missing",
+    "reason": "No evidence of Unit testing was found in the submitted CV.",
+    "action": "Learn Unit testing and use it in a small project relevant to this role, then describe it in your CV. If you already have experience with Unit testing, add that evidence instead."
+   }
+  ],
+  "evidence_gaps": [
+   {
+    "requirement_id": "R13",
+    "requirement_name": "Git",
+    "priority": "required",
+    "status": "partially_supported",
+    "reason": "Your CV includes a repository link in “Smart Library Management System (Academic project)”, which suggests you use Git, but no bullet describes how you used it. It is also listed in your Skills section.",
+    "action": "Add a concrete example of Git from your projects, coursework or work."
+   },
+   {
+    "requirement_id": "R15",
+    "requirement_name": "JavaScript",
+    "priority": "required",
+    "status": "claimed_only",
+    "reason": "JavaScript is listed, but no project, coursework or work bullet shows you using it.",
+    "action": "Back up JavaScript with an example: a bullet in a project, course or internship that says what you did with it. If there is no such work yet, build a small project with JavaScript."
+   },
+   {
+    "requirement_id": "R16",
+    "requirement_name": "HTML",
+    "priority": "required",
+    "status": "claimed_only",
+    "reason": "HTML is listed, but no project, coursework or work bullet shows you using it.",
+    "action": "Back up HTML with an example: a bullet in a project, course or internship that says what you did with it. If there is no such work yet, build a small project with HTML."
+   },
+   {
+    "requirement_id": "R17",
+    "requirement_name": "CSS",
+    "priority": "required",
+    "status": "claimed_only",
+    "reason": "CSS is listed, but no project, coursework or work bullet shows you using it.",
+    "action": "Back up CSS with an example: a bullet in a project, course or internship that says what you did with it. If there is no such work yet, build a small project with CSS."
+   },
+   {
+    "requirement_id": "R19",
+    "requirement_name": "Problem solving",
+    "priority": "required",
+    "status": "claimed_only",
+    "reason": "Problem solving is stated, or only hinted at, but no activity clearly shows it.",
+    "action": "Replace the general claim with one specific example of problem solving: what the situation was, what you did, and what happened."
+   },
+   {
+    "requirement_id": "R20",
+    "requirement_name": "Willingness to learn",
+    "priority": "required",
+    "status": "partially_supported",
+    "reason": "Willingness to learn is stated, or only hinted at, but no activity clearly shows it.",
+    "action": "Replace the general claim with one specific example of willingness to learn: what the situation was, what you did, and what happened."
+   },
+   {
+    "requirement_id": "R12",
+    "requirement_name": "PostgreSQL",
+    "priority": "preferred",
+    "status": "partially_supported",
+    "reason": "You have MySQL, which is related to PostgreSQL but not the same.",
+    "action": "If you have used PostgreSQL, add it with an example. Otherwise build a small project with PostgreSQL; your MySQL experience is a good starting point. Do not replace MySQL with PostgreSQL in your CV."
+   },
+   {
+    "requirement_id": "R21",
+    "requirement_name": "Docker",
+    "priority": "preferred",
+    "status": "partially_supported",
+    "reason": "Docker comes from a course or certificate, not from applied work.",
+    "action": "Show Docker in use: add a project or task where you applied what you learned in “Docker Essentials - IBM, Coursera (2024)”."
+   },
+   {
+    "requirement_id": "R24",
+    "requirement_name": "Linux",
+    "priority": "preferred",
+    "status": "claimed_only",
+    "reason": "Linux is listed, but no project, coursework or work bullet shows you using it.",
+    "action": "Back up Linux with an example: a bullet in a project, course or internship that says what you did with it. If there is no such work yet, build a small project with Linux."
+   }
+  ],
+  "presentation_gaps": [
+   {
+    "requirement_id": "R6",
+    "requirement_name": "Data visualization",
+    "priority": "required",
+    "status": "partially_supported",
+    "reason": "“Student Performance Analysis” uses Matplotlib, but Data visualization is never named in your CV.",
+    "action": "Name Data visualization explicitly in “Student Performance Analysis” (for example “Matplotlib (Data visualization)”) and add it to your Skills section."
+   },
+   {
+    "requirement_id": "R9",
+    "requirement_name": "REST APIs",
+    "priority": "required",
+    "status": "partially_supported",
+    "reason": "“Weather API Integration” mentions REST APIs without describing what you did or the result.",
+    "action": "Describe what you built or did with REST APIs in “Weather API Integration”: the task, your part, and the result."
+   },
+   {
+    "requirement_id": "R14",
+    "requirement_name": "GitHub",
+    "priority": "required",
+    "status": "strongly_supported",
+    "reason": "GitHub is not in your Skills section, although “Smart Library Management System (Academic project)” shows it.",
+    "action": "Add GitHub to your Skills section, and keep the “Smart Library Management System (Academic project)” bullet that shows it."
+   }
+  ],
+  "note": "A gap here means the evidence was not found in the CV you submitted. It does not mean you lack the ability. If you have the skill, the fix is to show it."
+ },
+ "actions": [
+  {
+   "id": "A2",
+   "rank": 1,
+   "tier": 1,
+   "category": "highlight_existing",
+   "title": "Name Data visualization in “Student Performance Analysis”",
+   "requirement_ids": [
+    "R6"
+   ],
+   "requirement_names": [
+    "Data visualization"
+   ],
+   "reason": "The job lists Data visualization as required (“Create data visualizations for internal reports”). “Student Performance Analysis” uses Matplotlib, but Data visualization is never named in your CV. You already have the evidence; it just is not visible.",
+   "steps": [
+    "Mention Data visualization next to Matplotlib in that bullet.",
+    "Add Data visualization to your Skills section."
+   ],
+   "evidence_ids": [
+    "V13"
+   ],
+   "evidence_excerpt": "Cleaned and analysed exam results of 1,200 students with Pandas and created charts with Matplotlib to compare semester trends.",
+   "has_existing_evidence": true,
+   "expected_improvement": "Would move Data visualization from Partially Supported to Strongly Supported, because your described work would then name it.",
+   "suggested_wording": "Data visualization (Matplotlib)"
+  },
+  {
+   "id": "A6",
+   "rank": 2,
+   "tier": 1,
+   "category": "highlight_existing",
+   "title": "List GitHub where reviewers look first",
+   "requirement_ids": [
+    "R14"
+   ],
+   "requirement_names": [
+    "GitHub"
+   ],
+   "reason": "The job lists GitHub as required (“Familiarity with Git and GitHub”). GitHub is not in your Skills section, although “Smart Library Management System (Academic project)” shows it.",
+   "steps": [
+    "Add GitHub to your Skills section.",
+    "Keep the bullet in “Smart Library Management System (Academic project)” that shows it, near the top of its entry."
+   ],
+   "evidence_ids": [
+    "V33",
+    "V32"
+   ],
+   "evidence_excerpt": "Code: github.com/aarati-dev/smart-library",
+   "has_existing_evidence": true,
+   "expected_improvement": "Keeps GitHub Strongly Supported and makes it visible to a recruiter skimming the page and to keyword-based ATS searches.",
+   "suggested_wording": "Tools: Git, Linux, VS Code, GitHub"
+  },
+  {
+   "id": "A3",
+   "rank": 3,
+   "tier": 2,
+   "category": "add_project_details",
+   "title": "Describe the work behind REST APIs in “Weather API Integration”",
+   "requirement_ids": [
+    "R9"
+   ],
+   "requirement_names": [
+    "REST APIs"
+   ],
+   "reason": "The job lists REST APIs as required (“Understanding of REST APIs”). Your CV mentions it, but does not say what you did, so it only counts as partial evidence.",
+   "steps": [
+    "Say what you built or did, and which part was yours.",
+    "Name REST APIs in that sentence.",
+    "Add the result (what it does, who used it) if you know it."
+   ],
+   "evidence_ids": [
+    "V20"
+   ],
+   "evidence_excerpt": "REST API project.",
+   "has_existing_evidence": true,
+   "expected_improvement": "Could move REST APIs from Partially Supported to Strongly Supported once the bullet describes real work.",
+   "suggested_wording": "[Built / Developed] [what it does] using REST API; [your part, if it was a team project]; [the result, e.g. who used it or what it achieved]."
+  },
+  {
+   "id": "A5",
+   "rank": 4,
+   "tier": 2,
+   "category": "explain_practical_use",
+   "title": "Show Git in use",
+   "requirement_ids": [
+    "R13"
+   ],
+   "requirement_names": [
+    "Git"
+   ],
+   "reason": "The job lists Git as required (“Familiarity with Git and GitHub”). Your CV includes a repository link in “Smart Library Management System (Academic project)”, which suggests you use Git, but no bullet describes how you used it. It is also listed in your Skills section.",
+   "steps": [
+    "If you have used Git in coursework, a project or a job, add a bullet there saying what you did with it.",
+    "If you have not used it yet, build a small project with Git that fits this role, then add it.",
+    "Keep the skill in your Skills section only if you can talk about how you used it."
+   ],
+   "evidence_ids": [
+    "V29",
+    "V31",
+    "V30"
+   ],
+   "evidence_excerpt": "github.com/aarati-dev | linkedin.com/in/aarati-shrestha-demo",
+   "has_existing_evidence": true,
+   "expected_improvement": "Could move Git from Partially Supported to Strongly Supported if you add a true, specific example.",
+   "suggested_wording": null
+  },
+  {
+   "id": "A7",
+   "rank": 5,
+   "tier": 2,
+   "category": "explain_practical_use",
+   "title": "Show JavaScript in use",
+   "requirement_ids": [
+    "R15"
+   ],
+   "requirement_names": [
+    "JavaScript"
+   ],
+   "reason": "The job lists JavaScript as required (“Basic knowledge of JavaScript, HTML and CSS”). JavaScript is listed, but no project, coursework or work bullet shows you using it.",
+   "steps": [
+    "If you have used JavaScript in coursework, a project or a job, add a bullet there saying what you did with it.",
+    "If you have not used it yet, build a small project with JavaScript that fits this role, then add it.",
+    "Keep the skill in your Skills section only if you can talk about how you used it."
+   ],
+   "evidence_ids": [
+    "V34"
+   ],
+   "evidence_excerpt": "Languages: Python, JavaScript, SQL",
+   "has_existing_evidence": true,
+   "expected_improvement": "Could move JavaScript from Claimed Only to Strongly Supported if you add a true, specific example.",
+   "suggested_wording": null
+  },
+  {
+   "id": "A8",
+   "rank": 6,
+   "tier": 2,
+   "category": "explain_practical_use",
+   "title": "Show HTML in use",
+   "requirement_ids": [
+    "R16"
+   ],
+   "requirement_names": [
+    "HTML"
+   ],
+   "reason": "The job lists HTML as required (“Basic knowledge of JavaScript, HTML and CSS”). HTML is listed, but no project, coursework or work bullet shows you using it.",
+   "steps": [
+    "If you have used HTML in coursework, a project or a job, add a bullet there saying what you did with it.",
+    "If you have not used it yet, build a small project with HTML that fits this role, then add it.",
+    "Keep the skill in your Skills section only if you can talk about how you used it."
+   ],
+   "evidence_ids": [
+    "V35"
+   ],
+   "evidence_excerpt": "Frameworks: Django, Bootstrap",
+   "has_existing_evidence": true,
+   "expected_improvement": "Could move HTML from Claimed Only to Strongly Supported if you add a true, specific example.",
+   "suggested_wording": null
+  },
+  {
+   "id": "A9",
+   "rank": 7,
+   "tier": 2,
+   "category": "explain_practical_use",
+   "title": "Show CSS in use",
+   "requirement_ids": [
+    "R17"
+   ],
+   "requirement_names": [
+    "CSS"
+   ],
+   "reason": "The job lists CSS as required (“Basic knowledge of JavaScript, HTML and CSS”). CSS is listed, but no project, coursework or work bullet shows you using it.",
+   "steps": [
+    "If you have used CSS in coursework, a project or a job, add a bullet there saying what you did with it.",
+    "If you have not used it yet, build a small project with CSS that fits this role, then add it.",
+    "Keep the skill in your Skills section only if you can talk about how you used it."
+   ],
+   "evidence_ids": [
+    "V36"
+   ],
+   "evidence_excerpt": "Frameworks: Django, Bootstrap",
+   "has_existing_evidence": true,
+   "expected_improvement": "Could move CSS from Claimed Only to Strongly Supported if you add a true, specific example.",
+   "suggested_wording": null
+  },
+  {
+   "id": "A10",
+   "rank": 8,
+   "tier": 2,
+   "category": "explain_practical_use",
+   "title": "Give an example of problem solving",
+   "requirement_ids": [
+    "R19"
+   ],
+   "requirement_names": [
+    "Problem solving"
+   ],
+   "reason": "The job lists Problem solving as required (“Problem-solving attitude and eagerness to learn”). Problem solving is stated, or only hinted at, but no activity clearly shows it.",
+   "steps": [
+    "Pick one real situation that shows problem solving (a team project, club role, event, job).",
+    "Write one bullet: what the situation was, what you did, what happened.",
+    "Put it under that project or activity, not only in your summary."
+   ],
+   "evidence_ids": [
+    "V39"
+   ],
+   "evidence_excerpt": "Final-year BSc CSIT student with excellent communication skills and a strong interest in backend development. Quick learner who enjoys solving problems.",
+   "has_existing_evidence": true,
+   "expected_improvement": "Could move Problem solving from Claimed Only to Strongly Supported if you add a true, specific example.",
+   "suggested_wording": null
+  },
+  {
+   "id": "A11",
+   "rank": 9,
+   "tier": 2,
+   "category": "explain_practical_use",
+   "title": "Give an example of willingness to learn",
+   "requirement_ids": [
+    "R20"
+   ],
+   "requirement_names": [
+    "Willingness to learn"
+   ],
+   "reason": "The job lists Willingness to learn as required (“Problem-solving attitude and eagerness to learn”). Willingness to learn is stated, or only hinted at, but no activity clearly shows it.",
+   "steps": [
+    "Pick one real situation that shows willingness to learn (a team project, club role, event, job).",
+    "Write one bullet: what the situation was, what you did, what happened.",
+    "Put it under that project or activity, not only in your summary."
+   ],
+   "evidence_ids": [
+    "V41",
+    "V42",
+    "V40"
+   ],
+   "evidence_excerpt": "Docker Essentials - IBM, Coursera (2024)",
+   "has_existing_evidence": true,
+   "expected_improvement": "Could move Willingness to learn from Partially Supported to Strongly Supported if you add a true, specific example.",
+   "suggested_wording": null
+  },
+  {
+   "id": "A4",
+   "rank": 10,
+   "tier": 2,
+   "category": "explain_practical_use",
+   "title": "Show PostgreSQL in use",
+   "requirement_ids": [
+    "R12"
+   ],
+   "requirement_names": [
+    "PostgreSQL"
+   ],
+   "reason": "The job lists PostgreSQL as preferred (“Working knowledge of SQL and relational databases (PostgreSQL preferred)”). You have MySQL, which is related to PostgreSQL but not the same.",
+   "steps": [
+    "If you have used PostgreSQL in coursework, a project or a job, add a bullet there saying what you did with it.",
+    "If you have not used it yet, build a small project with PostgreSQL that fits this role, then add it.",
+    "Keep the skill in your Skills section only if you can talk about how you used it."
+   ],
+   "evidence_ids": [
+    "V28",
+    "V27"
+   ],
+   "evidence_excerpt": "Developed a web application using Django and MySQL to manage book issues, returns and fines for the campus library.",
+   "has_existing_evidence": true,
+   "expected_improvement": "Could move PostgreSQL from Partially Supported to Strongly Supported if you add a true, specific example.",
+   "suggested_wording": null
+  },
+  {
+   "id": "A12",
+   "rank": 11,
+   "tier": 2,
+   "category": "explain_practical_use",
+   "title": "Show Docker in use",
+   "requirement_ids": [
+    "R21"
+   ],
+   "requirement_names": [
+    "Docker"
+   ],
+   "reason": "The job lists Docker as preferred (“Experience with Docker”). Docker comes from a course or certificate, not from applied work.",
+   "steps": [
+    "If you have used Docker in coursework, a project or a job, add a bullet there saying what you did with it.",
+    "If you have not used it yet, build a small project with Docker that fits this role, then add it.",
+    "Keep the skill in your Skills section only if you can talk about how you used it."
+   ],
+   "evidence_ids": [
+    "V43"
+   ],
+   "evidence_excerpt": "Docker Essentials - IBM, Coursera (2024)",
+   "has_existing_evidence": true,
+   "expected_improvement": "Could move Docker from Partially Supported to Strongly Supported if you add a true, specific example.",
+   "suggested_wording": null
+  },
+  {
+   "id": "A15",
+   "rank": 12,
+   "tier": 2,
+   "category": "explain_practical_use",
+   "title": "Show Linux in use",
+   "requirement_ids": [
+    "R24"
+   ],
+   "requirement_names": [
+    "Linux"
+   ],
+   "reason": "The job lists Linux as preferred (“Familiarity with the Linux command line”). Linux is listed, but no project, coursework or work bullet shows you using it.",
+   "steps": [
+    "If you have used Linux in coursework, a project or a job, add a bullet there saying what you did with it.",
+    "If you have not used it yet, build a small project with Linux that fits this role, then add it.",
+    "Keep the skill in your Skills section only if you can talk about how you used it."
+   ],
+   "evidence_ids": [
+    "V44"
+   ],
+   "evidence_excerpt": "Tools: Git, Linux, VS Code",
+   "has_existing_evidence": true,
+   "expected_improvement": "Could move Linux from Claimed Only to Strongly Supported if you add a true, specific example.",
+   "suggested_wording": null
+  },
+  {
+   "id": "A16",
+   "rank": 13,
+   "tier": 3,
+   "category": "improve_wording",
+   "title": "Strengthen the wording of 2 bullets",
+   "requirement_ids": [
+    "R1",
+    "R2",
+    "R3",
+    "R5",
+    "R8",
+    "R10",
+    "R11",
+    "R12"
+   ],
+   "requirement_names": [
+    "Python",
+    "Backend development",
+    "Django or Flask",
+    "Teamwork",
+    "Web development",
+    "SQL",
+    "Databases / DBMS",
+    "PostgreSQL"
+   ],
+   "reason": "Clear verbs, real results and your own role make existing evidence easier to trust. See the CV suggestions for each bullet.",
+   "steps": [
+    "Add a measurable result, if you have one: “Developed a web application using Django and MySQL to manage book issues, ret...”",
+    "Say what your part was in the team work: “Worked in a team of 4 and designed the database schema and the admin pages.”"
+   ],
+   "evidence_ids": [],
+   "evidence_excerpt": null,
+   "has_existing_evidence": true,
+   "expected_improvement": "Does not change any status on its own, but makes your strongest evidence read better to recruiters.",
+   "suggested_wording": null
+  },
+  {
+   "id": "A1",
+   "rank": 14,
+   "tier": 4,
+   "category": "develop_competency",
+   "title": "Build evidence of Code review",
+   "requirement_ids": [
+    "R4"
+   ],
+   "requirement_names": [
+    "Code review"
+   ],
+   "reason": "The job lists Code review as required (“Write clean, testable code and take part in code reviews”). No evidence of Code review was found in the submitted CV.",
+   "steps": [
+    "If you already have experience with Code review, add it with an example; it was not found in this CV.",
+    "Otherwise, learn the basics of Code review and use it in a small project related to this role.",
+    "Describe that project in your CV: what you built, how you used it, and the result."
+   ],
+   "evidence_ids": [],
+   "evidence_excerpt": null,
+   "has_existing_evidence": false,
+   "expected_improvement": "Moves Code review from Missing only after you have done the work and described it. This takes the longest, so do it after the quicker fixes.",
+   "suggested_wording": null
+  },
+  {
+   "id": "A13",
+   "rank": 15,
+   "tier": 4,
+   "category": "develop_competency",
+   "title": "Build evidence of AWS or another cloud platform",
+   "requirement_ids": [
+    "R22"
+   ],
+   "requirement_names": [
+    "AWS or another cloud platform"
+   ],
+   "reason": "The job lists AWS or another cloud platform as preferred (“Exposure to AWS or another cloud platform”). No evidence of AWS or another cloud platform was found in the submitted CV.",
+   "steps": [
+    "If you already have experience with AWS or another cloud platform, add it with an example; it was not found in this CV.",
+    "Otherwise, learn the basics of AWS or another cloud platform and use it in a small project related to this role.",
+    "Describe that project in your CV: what you built, how you used it, and the result."
+   ],
+   "evidence_ids": [],
+   "evidence_excerpt": null,
+   "has_existing_evidence": false,
+   "expected_improvement": "Moves AWS or another cloud platform from Missing only after you have done the work and described it. This takes the longest, so do it after the quicker fixes.",
+   "suggested_wording": null
+  },
+  {
+   "id": "A14",
+   "rank": 16,
+   "tier": 4,
+   "category": "develop_competency",
+   "title": "Build evidence of Unit testing",
+   "requirement_ids": [
+    "R23"
+   ],
+   "requirement_names": [
+    "Unit testing"
+   ],
+   "reason": "The job lists Unit testing as preferred (“Knowledge of unit testing (pytest)”). No evidence of Unit testing was found in the submitted CV.",
+   "steps": [
+    "If you already have experience with Unit testing, add it with an example; it was not found in this CV.",
+    "Otherwise, learn the basics of Unit testing and use it in a small project related to this role.",
+    "Describe that project in your CV: what you built, how you used it, and the result."
+   ],
+   "evidence_ids": [],
+   "evidence_excerpt": null,
+   "has_existing_evidence": false,
+   "expected_improvement": "Moves Unit testing from Missing only after you have done the work and described it. This takes the longest, so do it after the quicker fixes.",
+   "suggested_wording": null
+  }
+ ],
+ "suggestions": [
+  {
+   "id": "C1",
+   "kind": "summary",
+   "title": "Tailor your summary to this job",
+   "original": "Final-year BSc CSIT student with excellent communication skills and a strong interest in backend development. Quick learner who enjoys solving problems.",
+   "proposed": "Final-year BSc CSIT student with hands-on project experience in Python, Django and SQL. Looking for the Junior Python Developer (Intern) role at Himalayan Data Labs Pvt. Ltd. [Add one sentence about what you want to work on next.]",
+   "rationale": "Recruiters read the summary first. This version names only skills your CV already proves (Strongly Supported) and uses the job title from the description.",
+   "requirement_ids": [
+    "R1",
+    "R3",
+    "R10"
+   ],
+   "segment_id": null,
+   "placeholders": [
+    "[Add one sentence about what you want to work on next.]"
+   ],
+   "caution": "Edit the wording freely, but keep every claim backed by something in your CV."
+  },
+  {
+   "id": "C2",
+   "kind": "add_to_skills",
+   "title": "Name Data visualization in your Skills section",
+   "original": null,
+   "proposed": "Data visualization (Matplotlib)",
+   "rationale": "Your “Student Performance Analysis” work uses Matplotlib for data visualization, but the CV never uses the term the job uses.",
+   "requirement_ids": [
+    "R6"
+   ],
+   "segment_id": null,
+   "placeholders": [],
+   "caution": null
+  },
+  {
+   "id": "C3",
+   "kind": "add_to_skills",
+   "title": "Add skills you already demonstrate to your Skills section",
+   "original": "Tools: Git, Linux, VS Code",
+   "proposed": "Tools: Git, Linux, VS Code, GitHub",
+   "rationale": "Your CV shows these in practical work, but the Skills section does not list them: GitHub (Smart Library Management System (Academic project)).",
+   "requirement_ids": [
+    "R14"
+   ],
+   "segment_id": "S14",
+   "placeholders": [],
+   "caution": null
+  },
+  {
+   "id": "C4",
+   "kind": "skills_order",
+   "title": "Put this job's skills first",
+   "original": "Languages: Python, JavaScript, SQL",
+   "proposed": "Languages: Python, SQL, JavaScript",
+   "rationale": "Readers skim the start of each line. This order puts the skills this job requires, and that your CV proves, first. Nothing is added or removed.",
+   "requirement_ids": [
+    "R1",
+    "R10"
+   ],
+   "segment_id": "S12",
+   "placeholders": [],
+   "caution": null
+  },
+  {
+   "id": "C5",
+   "kind": "describe_work",
+   "title": "Describe the work in “Weather API Integration”",
+   "original": "REST API project.",
+   "proposed": "[Built / Developed] [what it does] using REST API; [your part, if it was a team project]; [the result, e.g. who used it or what it achieved].",
+   "rationale": "The job asks for REST APIs. This entry names it but does not say what you did, so it counts only as partial evidence.",
+   "requirement_ids": [
+    "R9"
+   ],
+   "segment_id": "S25",
+   "placeholders": [
+    "[Built / Developed]",
+    "[what it does]",
+    "[your part, if it was a team project]",
+    "[the result, e.g. who used it or what it achieved]"
+   ],
+   "caution": "Replace each [bracket] with what actually happened. Leave out anything you cannot explain in an interview."
+  },
+  {
+   "id": "C6",
+   "kind": "add_metric",
+   "title": "Add a measurable result, if you have one",
+   "original": "Developed a web application using Django and MySQL to manage book issues, returns and fines for the campus library.",
+   "proposed": "Developed a web application using Django and MySQL to manage book issues, returns and fines for the campus library [add a result you can verify, e.g. number of users, time saved or accuracy].",
+   "rationale": "A number makes the evidence concrete. Add one only if you know it; never estimate or invent it.",
+   "requirement_ids": [
+    "R1",
+    "R2",
+    "R3",
+    "R8",
+    "R10",
+    "R11",
+    "R12"
+   ],
+   "segment_id": "S18",
+   "placeholders": [
+    "[add a result you can verify, e.g. number of users, time saved or accuracy]"
+   ],
+   "caution": "If you do not have a real figure, leave this bullet as it is."
+  },
+  {
+   "id": "C7",
+   "kind": "clarify_contribution",
+   "title": "Say what your part was in the team work",
+   "original": "Worked in a team of 4 and designed the database schema and the admin pages.",
+   "proposed": "Worked in a team of 4 and designed the database schema and the admin pages; my part: [what you personally did].",
+   "rationale": "When a bullet describes team work, readers want to know your own contribution.",
+   "requirement_ids": [
+    "R5",
+    "R11"
+   ],
+   "segment_id": "S19",
+   "placeholders": [
+    "[what you personally did]"
+   ],
+   "caution": null
+  },
+  {
+   "id": "C8",
+   "kind": "add_link",
+   "title": "Link the code for “Student Performance Analysis”",
+   "original": "Student Performance Analysis",
+   "proposed": "Student Performance Analysis — Code: [link to the repository, if it is public]",
+   "rationale": "A repository link lets a reviewer check the work behind your project.",
+   "requirement_ids": [],
+   "segment_id": "S21",
+   "placeholders": [
+    "[link to the repository, if it is public]"
+   ],
+   "caution": null
+  },
+  {
+   "id": "C9",
+   "kind": "add_link",
+   "title": "Link the code for “Weather API Integration”",
+   "original": "Weather API Integration",
+   "proposed": "Weather API Integration — Code: [link to the repository, if it is public]",
+   "rationale": "A repository link lets a reviewer check the work behind your project.",
+   "requirement_ids": [],
+   "segment_id": "S24",
+   "placeholders": [
+    "[link to the repository, if it is public]"
+   ],
+   "caution": null
+  }
+ ],
+ "avoid_keywords": [
+  {
+   "requirement_id": "R4",
+   "term": "Code review",
+   "reason": "No evidence of this in your CV. Adding it only as a keyword would be an unsupported claim, and it is likely to come up in an interview. Build the experience first, then add it with an example."
+  },
+  {
+   "requirement_id": "R22",
+   "term": "AWS or another cloud platform",
+   "reason": "No evidence of this in your CV. Adding it only as a keyword would be an unsupported claim, and it is likely to come up in an interview. Build the experience first, then add it with an example."
+  },
+  {
+   "requirement_id": "R23",
+   "term": "Unit testing",
+   "reason": "No evidence of this in your CV. Adding it only as a keyword would be an unsupported claim, and it is likely to come up in an interview. Build the experience first, then add it with an example."
+  }
+ ],
+ "profile": {
+  "contact": {
+   "name": "Aarati Shrestha",
+   "email": "aarati.shrestha@example.com",
+   "phone": "+977 9800000000",
+   "location": "Lalitpur, Nepal",
+   "links": [
+    {
+     "url": "https://github.com/aarati-dev",
+     "kind": "github"
+    },
+    {
+     "url": "https://linkedin.com/in/aarati-shrestha-demo",
+     "kind": "linkedin"
+    },
+    {
+     "url": "https://github.com/aarati-dev/smart-library",
+     "kind": "github"
+    }
+   ]
+  },
+  "summary": "Final-year BSc CSIT student with excellent communication skills and a strong interest in backend development. Quick learner who enjoys solving problems.",
+  "education": [
+   {
+    "id": "E1",
+    "text": "Bachelor of Science in Computer Science and Information Technology (BSc CSIT) Tribhuvan University, Patan Multiple Campus | 2021 - Present CGPA: 3.62 / 4.0",
+    "degree": "Bachelor of Science in Computer Science and Information Technology (BSc CSIT)",
+    "level": "bachelor",
+    "field": "Computer Science and IT",
+    "institution": "Tribhuvan University",
+    "status": "ongoing",
+    "score": "CGPA: 3.62 / 4.0",
+    "dates": "2021 - Present",
+    "segment_ids": [
+     "S7",
+     "S8",
+     "S9"
+    ]
+   },
+   {
+    "id": "E2",
+    "text": "+2 Science (NEB), Capital College, Kathmandu | 2019 - 2021",
+    "degree": "+2 Science (NEB), Capital College, Kathmandu | 2019 - 2021",
+    "level": "plus_two",
+    "field": "Science",
+    "institution": "Capital College",
+    "status": "completed",
+    "score": null,
+    "dates": "2019 - 2021",
+    "segment_ids": [
+     "S10"
+    ]
+   }
+  ],
+  "technical_skills": [
+   {
+    "name": "Bootstrap",
+    "normalized_id": "bootstrap",
+    "kind": "technical",
+    "in_skills_section": true,
+    "segment_ids": [
+     "S13"
+    ]
+   },
+   {
+    "name": "Django",
+    "normalized_id": "django",
+    "kind": "technical",
+    "in_skills_section": true,
+    "segment_ids": [
+     "S13",
+     "S18"
+    ]
+   },
+   {
+    "name": "Git",
+    "normalized_id": "git",
+    "kind": "technical",
+    "in_skills_section": true,
+    "segment_ids": [
+     "S14"
+    ]
+   },
+   {
+    "name": "JavaScript",
+    "normalized_id": "javascript",
+    "kind": "technical",
+    "in_skills_section": true,
+    "segment_ids": [
+     "S12"
+    ]
+   },
+   {
+    "name": "Linux",
+    "normalized_id": "linux",
+    "kind": "technical",
+    "in_skills_section": true,
+    "segment_ids": [
+     "S14"
+    ]
+   },
+   {
+    "name": "MySQL",
+    "normalized_id": "mysql",
+    "kind": "technical",
+    "in_skills_section": true,
+    "segment_ids": [
+     "S15",
+     "S18"
+    ]
+   },
+   {
+    "name": "Python",
+    "normalized_id": "python",
+    "kind": "technical",
+    "in_skills_section": true,
+    "segment_ids": [
+     "S12",
+     "S28"
+    ]
+   },
+   {
+    "name": "SQL",
+    "normalized_id": "sql",
+    "kind": "technical",
+    "in_skills_section": true,
+    "segment_ids": [
+     "S12"
+    ]
+   },
+   {
+    "name": "APIs",
+    "normalized_id": "apis",
+    "kind": "technical",
+    "in_skills_section": false,
+    "segment_ids": [
+     "S24"
+    ]
+   },
+   {
+    "name": "Backend development",
+    "normalized_id": "backend",
+    "kind": "technical",
+    "in_skills_section": false,
+    "segment_ids": [
+     "S5"
+    ]
+   },
+   {
+    "name": "Databases / DBMS",
+    "normalized_id": "databases",
+    "kind": "technical",
+    "in_skills_section": false,
+    "segment_ids": [
+     "S19"
+    ]
+   },
+   {
+    "name": "Docker",
+    "normalized_id": "docker",
+    "kind": "technical",
+    "in_skills_section": false,
+    "segment_ids": [
+     "S27"
+    ]
+   },
+   {
+    "name": "GitHub",
+    "normalized_id": "github",
+    "kind": "technical",
+    "in_skills_section": false,
+    "segment_ids": [
+     "S3",
+     "S20"
+    ]
+   },
+   {
+    "name": "Matplotlib",
+    "normalized_id": "matplotlib",
+    "kind": "technical",
+    "in_skills_section": false,
+    "segment_ids": [
+     "S22"
+    ]
+   },
+   {
+    "name": "Pandas",
+    "normalized_id": "pandas",
+    "kind": "technical",
+    "in_skills_section": false,
+    "segment_ids": [
+     "S22"
+    ]
+   },
+   {
+    "name": "REST APIs",
+    "normalized_id": "rest_api",
+    "kind": "technical",
+    "in_skills_section": false,
+    "segment_ids": [
+     "S25"
+    ]
+   },
+   {
+    "name": "Web development",
+    "normalized_id": "web_development",
+    "kind": "technical",
+    "in_skills_section": false,
+    "segment_ids": [
+     "S18"
+    ]
+   },
+   {
+    "name": "VS Code",
+    "normalized_id": null,
+    "kind": "unrecognised",
+    "in_skills_section": true,
+    "segment_ids": [
+     "S14"
+    ]
+   }
+  ],
+  "soft_skills": [
+   {
+    "name": "Communication",
+    "normalized_id": "communication",
+    "kind": "soft",
+    "in_skills_section": false,
+    "segment_ids": [
+     "S5"
+    ]
+   },
+   {
+    "name": "Problem solving",
+    "normalized_id": "problem_solving",
+    "kind": "soft",
+    "in_skills_section": false,
+    "segment_ids": [
+     "S5"
+    ]
+   },
+   {
+    "name": "Willingness to learn",
+    "normalized_id": "willingness_to_learn",
+    "kind": "soft",
+    "in_skills_section": false,
+    "segment_ids": [
+     "S5"
+    ]
+   }
+  ],
+  "academic_projects": [
+   {
+    "id": "E3",
+    "section": "projects",
+    "entry_type": "academic_project",
+    "title": "Smart Library Management System (Academic project)",
+    "subtitle": null,
+    "dates": null,
+    "description": [
+     "Developed a web application using Django and MySQL to manage book issues, returns and fines for the campus library.",
+     "Worked in a team of 4 and designed the database schema and the admin pages.",
+     "Code: github.com/aarati-dev/smart-library"
+    ],
+    "skills": [
+     "Web development",
+     "Django",
+     "MySQL",
+     "Databases / DBMS",
+     "GitHub"
+    ],
+    "links": [
+     "https://github.com/aarati-dev/smart-library"
+    ],
+    "segment_ids": [
+     "S17",
+     "S18",
+     "S19",
+     "S20"
+    ],
+    "location": {
+     "section": "projects",
+     "section_heading": "PROJECTS",
+     "page": null,
+     "line": 17,
+     "label": "Projects, line 17"
+    },
+    "has_metric": true
+   },
+   {
+    "id": "E4",
+    "section": "projects",
+    "entry_type": "academic_project",
+    "title": "Student Performance Analysis",
+    "subtitle": null,
+    "dates": null,
+    "description": [
+     "Cleaned and analysed exam results of 1,200 students with Pandas and created charts with Matplotlib to compare semester trends.",
+     "Presented the findings to the head of department."
+    ],
+    "skills": [
+     "Pandas",
+     "Matplotlib"
+    ],
+    "links": [],
+    "segment_ids": [
+     "S21",
+     "S22",
+     "S23"
+    ],
+    "location": {
+     "section": "projects",
+     "section_heading": "PROJECTS",
+     "page": null,
+     "line": 21,
+     "label": "Projects, line 21"
+    },
+    "has_metric": true
+   }
+  ],
+  "personal_projects": [],
+  "projects": [
+   {
+    "id": "E5",
+    "section": "projects",
+    "entry_type": "project",
+    "title": "Weather API Integration",
+    "subtitle": null,
+    "dates": null,
+    "description": [
+     "REST API project."
+    ],
+    "skills": [
+     "APIs",
+     "REST APIs"
+    ],
+    "links": [],
+    "segment_ids": [
+     "S24",
+     "S25"
+    ],
+    "location": {
+     "section": "projects",
+     "section_heading": "PROJECTS",
+     "page": null,
+     "line": 24,
+     "label": "Projects, line 24"
+    },
+    "has_metric": false
+   }
+  ],
+  "experience": [],
+  "internships": [],
+  "coursework": [],
+  "certifications": [
+   {
+    "id": "E6",
+    "section": "certifications",
+    "entry_type": "certification",
+    "title": "Docker Essentials - IBM, Coursera (2024)",
+    "subtitle": null,
+    "dates": null,
+    "description": [],
+    "skills": [
+     "Docker"
+    ],
+    "links": [],
+    "segment_ids": [
+     "S27"
+    ],
+    "location": {
+     "section": "certifications",
+     "section_heading": "CERTIFICATIONS",
+     "page": null,
+     "line": 27,
+     "label": "Certifications, line 27"
+    },
+    "has_metric": false
+   },
+   {
+    "id": "E7",
+    "section": "certifications",
+    "entry_type": "certification",
+    "title": "Python for Everybody - University of Michigan, Coursera (2023)",
+    "subtitle": null,
+    "dates": null,
+    "description": [],
+    "skills": [
+     "Python"
+    ],
+    "links": [],
+    "segment_ids": [
+     "S28"
+    ],
+    "location": {
+     "section": "certifications",
+     "section_heading": "CERTIFICATIONS",
+     "page": null,
+     "line": 28,
+     "label": "Certifications, line 28"
+    },
+    "has_metric": false
+   }
+  ],
+  "training": [],
+  "achievements": [],
+  "hackathons": [],
+  "volunteer": [
+   {
+    "id": "E8",
+    "section": "volunteer",
+    "entry_type": "volunteer",
+    "title": "Volunteer, Code Camp for School Students | 2023",
+    "subtitle": null,
+    "dates": null,
+    "description": [
+     "Helped organise a two-day coding workshop for 60 school students and answered their questions."
+    ],
+    "skills": [],
+    "links": [],
+    "segment_ids": [
+     "S30",
+     "S31"
+    ],
+    "location": {
+     "section": "volunteer",
+     "section_heading": "VOLUNTEERING",
+     "page": null,
+     "line": 30,
+     "label": "Volunteering, line 30"
+    },
+    "has_metric": false
+   }
+  ],
+  "research": [],
+  "other": [],
+  "languages": [
+   "English",
+   "Nepali",
+   "Newari"
+  ],
+  "portfolio_links": [
+   {
+    "url": "https://github.com/aarati-dev",
+    "kind": "github"
+   },
+   {
+    "url": "https://github.com/aarati-dev/smart-library",
+    "kind": "github"
+   }
+  ]
+ },
+ "cv_segments": [
+  {
+   "id": "S1",
+   "section": "header",
+   "section_heading": null,
+   "entry_id": null,
+   "entry_title": null,
+   "kind": "line",
+   "text": "Aarati Shrestha",
+   "page": null,
+   "line": 1,
+   "spans": []
+  },
+  {
+   "id": "S2",
+   "section": "header",
+   "section_heading": null,
+   "entry_id": null,
+   "entry_title": null,
+   "kind": "line",
+   "text": "Lalitpur, Nepal | aarati.shrestha@example.com | +977 9800000000",
+   "page": null,
+   "line": 2,
+   "spans": []
+  },
+  {
+   "id": "S3",
+   "section": "header",
+   "section_heading": null,
+   "entry_id": null,
+   "entry_title": null,
+   "kind": "line",
+   "text": "github.com/aarati-dev | linkedin.com/in/aarati-shrestha-demo",
+   "page": null,
+   "line": 3,
+   "spans": [
+    {
+     "start": 0,
+     "end": 6,
+     "term": "github",
+     "requirement_id": "R13"
+    },
+    {
+     "start": 0,
+     "end": 6,
+     "term": "github",
+     "requirement_id": "R14"
+    }
+   ]
+  },
+  {
+   "id": "S4",
+   "section": "summary",
+   "section_heading": "SUMMARY",
+   "entry_id": null,
+   "entry_title": null,
+   "kind": "heading",
+   "text": "SUMMARY",
+   "page": null,
+   "line": 4,
+   "spans": []
+  },
+  {
+   "id": "S5",
+   "section": "summary",
+   "section_heading": "SUMMARY",
+   "entry_id": null,
+   "entry_title": null,
+   "kind": "line",
+   "text": "Final-year BSc CSIT student with excellent communication skills and a strong interest in backend development. Quick learner who enjoys solving problems.",
+   "page": null,
+   "line": 5,
+   "spans": [
+    {
+     "start": 43,
+     "end": 63,
+     "term": "communication skills",
+     "requirement_id": "R18"
+    },
+    {
+     "start": 89,
+     "end": 108,
+     "term": "backend development",
+     "requirement_id": "R2"
+    },
+    {
+     "start": 89,
+     "end": 108,
+     "term": "backend development",
+     "requirement_id": "R8"
+    },
+    {
+     "start": 110,
+     "end": 123,
+     "term": "Quick learner",
+     "requirement_id": "R20"
+    },
+    {
+     "start": 135,
+     "end": 151,
+     "term": "solving problems",
+     "requirement_id": "R19"
+    },
+    {
+     "start": 135,
+     "end": 142,
+     "term": "solving",
+     "requirement_id": "R19"
+    }
+   ]
+  },
+  {
+   "id": "S6",
+   "section": "education",
+   "section_heading": "EDUCATION",
+   "entry_id": null,
+   "entry_title": null,
+   "kind": "heading",
+   "text": "EDUCATION",
+   "page": null,
+   "line": 6,
+   "spans": []
+  },
+  {
+   "id": "S7",
+   "section": "education",
+   "section_heading": "EDUCATION",
+   "entry_id": "E1",
+   "entry_title": "Bachelor of Science in Computer Science and Information Technology (BSc CSIT)",
+   "kind": "title",
+   "text": "Bachelor of Science in Computer Science and Information Technology (BSc CSIT)",
+   "page": null,
+   "line": 7,
+   "spans": [
+    {
+     "start": 0,
+     "end": 77,
+     "term": "Bachelor of Science in Computer Science and Information Technology (BSc CSIT)",
+     "requirement_id": "R7"
+    }
+   ]
+  },
+  {
+   "id": "S8",
+   "section": "education",
+   "section_heading": "EDUCATION",
+   "entry_id": "E1",
+   "entry_title": "Bachelor of Science in Computer Science and Information Technology (BSc CSIT)",
+   "kind": "line",
+   "text": "Tribhuvan University, Patan Multiple Campus | 2021 - Present",
+   "page": null,
+   "line": 8,
+   "spans": []
+  },
+  {
+   "id": "S9",
+   "section": "education",
+   "section_heading": "EDUCATION",
+   "entry_id": "E1",
+   "entry_title": "Bachelor of Science in Computer Science and Information Technology (BSc CSIT)",
+   "kind": "line",
+   "text": "CGPA: 3.62 / 4.0",
+   "page": null,
+   "line": 9,
+   "spans": []
+  },
+  {
+   "id": "S10",
+   "section": "education",
+   "section_heading": "EDUCATION",
+   "entry_id": "E2",
+   "entry_title": "+2 Science (NEB), Capital College, Kathmandu | 2019 - 2021",
+   "kind": "title",
+   "text": "+2 Science (NEB), Capital College, Kathmandu | 2019 - 2021",
+   "page": null,
+   "line": 10,
+   "spans": [
+    {
+     "start": 0,
+     "end": 58,
+     "term": "+2 Science (NEB), Capital College, Kathmandu | 2019 - 2021",
+     "requirement_id": "R7"
+    }
+   ]
+  },
+  {
+   "id": "S11",
+   "section": "skills",
+   "section_heading": "TECHNICAL SKILLS",
+   "entry_id": null,
+   "entry_title": null,
+   "kind": "heading",
+   "text": "TECHNICAL SKILLS",
+   "page": null,
+   "line": 11,
+   "spans": []
+  },
+  {
+   "id": "S12",
+   "section": "skills",
+   "section_heading": "TECHNICAL SKILLS",
+   "entry_id": null,
+   "entry_title": null,
+   "kind": "line",
+   "text": "Languages: Python, JavaScript, SQL",
+   "page": null,
+   "line": 12,
+   "spans": [
+    {
+     "start": 11,
+     "end": 17,
+     "term": "Python",
+     "requirement_id": "R1"
+    },
+    {
+     "start": 19,
+     "end": 29,
+     "term": "JavaScript",
+     "requirement_id": "R15"
+    },
+    {
+     "start": 31,
+     "end": 34,
+     "term": "SQL",
+     "requirement_id": "R10"
+    }
+   ]
+  },
+  {
+   "id": "S13",
+   "section": "skills",
+   "section_heading": "TECHNICAL SKILLS",
+   "entry_id": null,
+   "entry_title": null,
+   "kind": "line",
+   "text": "Frameworks: Django, Bootstrap",
+   "page": null,
+   "line": 13,
+   "spans": [
+    {
+     "start": 12,
+     "end": 18,
+     "term": "Django",
+     "requirement_id": "R1"
+    },
+    {
+     "start": 12,
+     "end": 18,
+     "term": "Django",
+     "requirement_id": "R2"
+    },
+    {
+     "start": 12,
+     "end": 18,
+     "term": "Django",
+     "requirement_id": "R3"
+    },
+    {
+     "start": 12,
+     "end": 18,
+     "term": "Django",
+     "requirement_id": "R8"
+    },
+    {
+     "start": 20,
+     "end": 29,
+     "term": "Bootstrap",
+     "requirement_id": "R16"
+    },
+    {
+     "start": 20,
+     "end": 29,
+     "term": "Bootstrap",
+     "requirement_id": "R17"
+    }
+   ]
+  },
+  {
+   "id": "S14",
+   "section": "skills",
+   "section_heading": "TECHNICAL SKILLS",
+   "entry_id": null,
+   "entry_title": null,
+   "kind": "line",
+   "text": "Tools: Git, Linux, VS Code",
+   "page": null,
+   "line": 14,
+   "spans": [
+    {
+     "start": 7,
+     "end": 10,
+     "term": "Git",
+     "requirement_id": "R13"
+    },
+    {
+     "start": 12,
+     "end": 17,
+     "term": "Linux",
+     "requirement_id": "R24"
+    }
+   ]
+  },
+  {
+   "id": "S15",
+   "section": "skills",
+   "section_heading": "TECHNICAL SKILLS",
+   "entry_id": null,
+   "entry_title": null,
+   "kind": "line",
+   "text": "Databases: MySQL",
+   "page": null,
+   "line": 15,
+   "spans": [
+    {
+     "start": 11,
+     "end": 16,
+     "term": "MySQL",
+     "requirement_id": "R10"
+    },
+    {
+     "start": 11,
+     "end": 16,
+     "term": "MySQL",
+     "requirement_id": "R11"
+    },
+    {
+     "start": 11,
+     "end": 16,
+     "term": "MySQL",
+     "requirement_id": "R12"
+    }
+   ]
+  },
+  {
+   "id": "S16",
+   "section": "projects",
+   "section_heading": "PROJECTS",
+   "entry_id": null,
+   "entry_title": null,
+   "kind": "heading",
+   "text": "PROJECTS",
+   "page": null,
+   "line": 16,
+   "spans": []
+  },
+  {
+   "id": "S17",
+   "section": "projects",
+   "section_heading": "PROJECTS",
+   "entry_id": "E3",
+   "entry_title": "Smart Library Management System (Academic project)",
+   "kind": "title",
+   "text": "Smart Library Management System (Academic project)",
+   "page": null,
+   "line": 17,
+   "spans": []
+  },
+  {
+   "id": "S18",
+   "section": "projects",
+   "section_heading": "PROJECTS",
+   "entry_id": "E3",
+   "entry_title": "Smart Library Management System (Academic project)",
+   "kind": "bullet",
+   "text": "Developed a web application using Django and MySQL to manage book issues, returns and fines for the campus library.",
+   "page": null,
+   "line": 18,
+   "spans": [
+    {
+     "start": 12,
+     "end": 27,
+     "term": "web application",
+     "requirement_id": "R8"
+    },
+    {
+     "start": 34,
+     "end": 40,
+     "term": "Django",
+     "requirement_id": "R1"
+    },
+    {
+     "start": 34,
+     "end": 40,
+     "term": "Django",
+     "requirement_id": "R2"
+    },
+    {
+     "start": 34,
+     "end": 40,
+     "term": "Django",
+     "requirement_id": "R3"
+    },
+    {
+     "start": 45,
+     "end": 50,
+     "term": "MySQL",
+     "requirement_id": "R10"
+    },
+    {
+     "start": 45,
+     "end": 50,
+     "term": "MySQL",
+     "requirement_id": "R11"
+    },
+    {
+     "start": 45,
+     "end": 50,
+     "term": "MySQL",
+     "requirement_id": "R12"
+    }
+   ]
+  },
+  {
+   "id": "S19",
+   "section": "projects",
+   "section_heading": "PROJECTS",
+   "entry_id": "E3",
+   "entry_title": "Smart Library Management System (Academic project)",
+   "kind": "bullet",
+   "text": "Worked in a team of 4 and designed the database schema and the admin pages.",
+   "page": null,
+   "line": 19,
+   "spans": [
+    {
+     "start": 7,
+     "end": 21,
+     "term": "in a team of 4",
+     "requirement_id": "R5"
+    },
+    {
+     "start": 39,
+     "end": 54,
+     "term": "database schema",
+     "requirement_id": "R11"
+    }
+   ]
+  },
+  {
+   "id": "S20",
+   "section": "projects",
+   "section_heading": "PROJECTS",
+   "entry_id": "E3",
+   "entry_title": "Smart Library Management System (Academic project)",
+   "kind": "bullet",
+   "text": "Code: github.com/aarati-dev/smart-library",
+   "page": null,
+   "line": 20,
+   "spans": [
+    {
+     "start": 6,
+     "end": 12,
+     "term": "github",
+     "requirement_id": "R13"
+    },
+    {
+     "start": 6,
+     "end": 12,
+     "term": "github",
+     "requirement_id": "R14"
+    }
+   ]
+  },
+  {
+   "id": "S21",
+   "section": "projects",
+   "section_heading": "PROJECTS",
+   "entry_id": "E4",
+   "entry_title": "Student Performance Analysis",
+   "kind": "title",
+   "text": "Student Performance Analysis",
+   "page": null,
+   "line": 21,
+   "spans": []
+  },
+  {
+   "id": "S22",
+   "section": "projects",
+   "section_heading": "PROJECTS",
+   "entry_id": "E4",
+   "entry_title": "Student Performance Analysis",
+   "kind": "bullet",
+   "text": "Cleaned and analysed exam results of 1,200 students with Pandas and created charts with Matplotlib to compare semester trends.",
+   "page": null,
+   "line": 22,
+   "spans": [
+    {
+     "start": 57,
+     "end": 63,
+     "term": "Pandas",
+     "requirement_id": "R1"
+    },
+    {
+     "start": 88,
+     "end": 98,
+     "term": "Matplotlib",
+     "requirement_id": "R6"
+    }
+   ]
+  },
+  {
+   "id": "S23",
+   "section": "projects",
+   "section_heading": "PROJECTS",
+   "entry_id": "E4",
+   "entry_title": "Student Performance Analysis",
+   "kind": "bullet",
+   "text": "Presented the findings to the head of department.",
+   "page": null,
+   "line": 23,
+   "spans": [
+    {
+     "start": 0,
+     "end": 9,
+     "term": "Presented",
+     "requirement_id": "R18"
+    }
+   ]
+  },
+  {
+   "id": "S24",
+   "section": "projects",
+   "section_heading": "PROJECTS",
+   "entry_id": "E5",
+   "entry_title": "Weather API Integration",
+   "kind": "title",
+   "text": "Weather API Integration",
+   "page": null,
+   "line": 24,
+   "spans": []
+  },
+  {
+   "id": "S25",
+   "section": "projects",
+   "section_heading": "PROJECTS",
+   "entry_id": "E5",
+   "entry_title": "Weather API Integration",
+   "kind": "bullet",
+   "text": "REST API project.",
+   "page": null,
+   "line": 25,
+   "spans": [
+    {
+     "start": 0,
+     "end": 8,
+     "term": "REST API",
+     "requirement_id": "R9"
+    }
+   ]
+  },
+  {
+   "id": "S26",
+   "section": "certifications",
+   "section_heading": "CERTIFICATIONS",
+   "entry_id": null,
+   "entry_title": null,
+   "kind": "heading",
+   "text": "CERTIFICATIONS",
+   "page": null,
+   "line": 26,
+   "spans": []
+  },
+  {
+   "id": "S27",
+   "section": "certifications",
+   "section_heading": "CERTIFICATIONS",
+   "entry_id": "E6",
+   "entry_title": "Docker Essentials - IBM, Coursera (2024)",
+   "kind": "bullet",
+   "text": "Docker Essentials - IBM, Coursera (2024)",
+   "page": null,
+   "line": 27,
+   "spans": [
+    {
+     "start": 0,
+     "end": 6,
+     "term": "Docker",
+     "requirement_id": "R21"
+    },
+    {
+     "start": 25,
+     "end": 33,
+     "term": "Coursera",
+     "requirement_id": "R20"
+    }
+   ]
+  },
+  {
+   "id": "S28",
+   "section": "certifications",
+   "section_heading": "CERTIFICATIONS",
+   "entry_id": "E7",
+   "entry_title": "Python for Everybody - University of Michigan, Coursera (2023)",
+   "kind": "bullet",
+   "text": "Python for Everybody - University of Michigan, Coursera (2023)",
+   "page": null,
+   "line": 28,
+   "spans": [
+    {
+     "start": 0,
+     "end": 6,
+     "term": "Python",
+     "requirement_id": "R1"
+    },
+    {
+     "start": 47,
+     "end": 55,
+     "term": "Coursera",
+     "requirement_id": "R20"
+    }
+   ]
+  },
+  {
+   "id": "S29",
+   "section": "volunteer",
+   "section_heading": "VOLUNTEERING",
+   "entry_id": null,
+   "entry_title": null,
+   "kind": "heading",
+   "text": "VOLUNTEERING",
+   "page": null,
+   "line": 29,
+   "spans": []
+  },
+  {
+   "id": "S30",
+   "section": "volunteer",
+   "section_heading": "VOLUNTEERING",
+   "entry_id": "E8",
+   "entry_title": "Volunteer, Code Camp for School Students | 2023",
+   "kind": "title",
+   "text": "Volunteer, Code Camp for School Students | 2023",
+   "page": null,
+   "line": 30,
+   "spans": []
+  },
+  {
+   "id": "S31",
+   "section": "volunteer",
+   "section_heading": "VOLUNTEERING",
+   "entry_id": "E8",
+   "entry_title": "Volunteer, Code Camp for School Students | 2023",
+   "kind": "bullet",
+   "text": "Helped organise a two-day coding workshop for 60 school students and answered their questions.",
+   "page": null,
+   "line": 31,
+   "spans": []
+  },
+  {
+   "id": "S32",
+   "section": "languages",
+   "section_heading": "LANGUAGES",
+   "entry_id": null,
+   "entry_title": null,
+   "kind": "heading",
+   "text": "LANGUAGES",
+   "page": null,
+   "line": 32,
+   "spans": []
+  },
+  {
+   "id": "S33",
+   "section": "languages",
+   "section_heading": "LANGUAGES",
+   "entry_id": null,
+   "entry_title": null,
+   "kind": "line",
+   "text": "English, Nepali, Newari",
+   "page": null,
+   "line": 33,
+   "spans": []
+  }
+ ]
+}

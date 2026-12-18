@@ -158,10 +158,8 @@ Collections and indexes (`users`, `cvs`, `analyses`, `guests`) are created autom
 **2. Create the Vercel project**
 
 1. Push the repository to GitHub (or GitLab / Bitbucket).
-2. In Vercel, **Add New → Project** and import the repository. Set **Root Directory** to **`careerproof-np`** (click
-   *Edit* next to Root Directory and pick that folder): it is the folder that contains `vercel.json`, `main.py` and
-   `pyproject.toml`, and in this repository it sits one level below the repository root. (If you ever move the project to
-   the repository root, leave Root Directory empty instead.)
+2. In Vercel, **Add New → Project** and import the repository. Leave **Root Directory** empty: in this repository
+   `vercel.json`, `main.py` and `pyproject.toml` are at the repository root.
    Vercel then reads `vercel.json` and `pyproject.toml`, so no build settings need changing: the framework preset is
    **FastAPI**, the build command builds the frontend, and Python 3.14 comes from `.python-version`.
 3. **Settings → Environment Variables** (Production, and Preview if you use preview deployments):
@@ -178,8 +176,8 @@ Collections and indexes (`users`, `cvs`, `analyses`, `guests`) are created autom
 4. Deploy. Check `https://<your-app>.vercel.app/api/health` (`"status": "ok"`, `"database": {"mode": "mongodb"}`), then
    register an account and run an analysis.
 
-Or from a terminal with the [Vercel CLI](https://vercel.com/docs/cli), inside the `careerproof-np` folder (where
-`vercel.json` is):
+Or from a terminal with the [Vercel CLI](https://vercel.com/docs/cli), in the repository root (where `vercel.json`
+is):
 
 ```bash
 npx vercel env add MONGODB_URI

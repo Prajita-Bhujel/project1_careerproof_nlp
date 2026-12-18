@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+# Reports exist only in the visitor's own browser tab.
+Disallow: /report
+Disallow: /api/
